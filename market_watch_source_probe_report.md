@@ -1,6 +1,6 @@
 # Market Watch Source Probe
 
-Generated: 2026-11-28 17:59 UTC
+Generated: 2026-11-29 01:03 UTC
 Lookback window: last 7 days
 
 This dummy agent is for GitHub readiness testing only. It does not modify the daily report, publish files, or send email.
@@ -100,7 +100,6 @@ This dummy agent is for GitHub readiness testing only. It does not modify the da
 - Continental Resources to boost U.S. oil output as crude tops $100
 - Elevating support technology to enhance energy production
 - Energy NL: 2026 bid round is offshore Newfoundland’s most successful in years
-- Harbour Energy raises 2026 production guidance to 500,000 boed after record year
 - NMC Energy taps eserv digital twin technology for North Sea decommissioning
 - SCA wins first Brazil contract to supply two 5,000-t carousels for SURF facility
 - Azule Energy’s Greater PAJ project advances as Fugro finishes geophysical survey
@@ -112,7 +111,8 @@ This dummy agent is for GitHub readiness testing only. It does not modify the da
 - Water management: Water and oil do mix
 - MYCELX wins contract with Middle East producer to treat water during enhanced oil recovery
 - Aberdeen port chief: North Sea oil and gas activity falling faster, port diversifying
-- Endurance Energy drills subsea geothermal well, demonstrates net-positive power
+- Techouse to power Golar’s fourth FLNG unit
+- ExxonMobil to raise Rovuma LNG stake to 50%, Papua LNG to 34% as Guyana passes 1 Bbbl
 
 ### Oil & Gas Journal
 
@@ -162,14 +162,14 @@ This dummy agent is for GitHub readiness testing only. It does not modify the da
 - Scraping note: OK.
 - Source note: RSS source for daily crude and geopolitics coverage.
 
+- U.S. Builds Just 10% of Power Lines Needed to Meet Demand
+- Energy Fuels Shelves Rare Earths to Run a Million-Pound Uranium Campaign
 - OPEC+ Faces Growing Pressure As Iraq Pushes for Higher Quota
 - The Oil Glut Everyone Expected Is Looking Increasingly Elusive
 - Oil Surge Pushes Indonesia to Mull First Subsidized Fuel Price Hike in Years
 - U.S. Encouraged Iraq and Venezuela to Leave OPEC, Sources Say
 - South Sudan Readies Licensing Round to Boost Oil Production
 - Baghdad Moves to Seize Control of Kurdish Oil and Borders
-- Stockpiling Will Support Oil Prices in 2027, Energy Aspects Says
-- Iraq Boosts Oil Exports to 3.6 Million Barrels per Day
 
 ### Rigzone
 
