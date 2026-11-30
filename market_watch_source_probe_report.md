@@ -1,6 +1,6 @@
 # Market Watch Source Probe
 
-Generated: 2026-11-30 01:49 UTC
+Generated: 2026-11-30 23:09 UTC
 Lookback window: last 7 days
 
 This dummy agent is for GitHub readiness testing only. It does not modify the daily report, publish files, or send email.
@@ -11,12 +11,12 @@ This dummy agent is for GitHub readiness testing only. It does not modify the da
 |---|---:|---:|---:|---|
 | EIA Today in Energy | active | 200 | 9 | OK. |
 | IEA | excluded from daily report | 403 | 0 | Excluded from live daily report. Reason: Reachable source, but excluded from the live daily report because it often adds broader policy/transition coverage rather than short-cycle crude/products market signal. |
-| Energy Intelligence | active | 200 | 16 | OK. |
-| World Oil | active | 200 | 12 | OK. |
+| Energy Intelligence | active | 200 | 14 | OK. |
+| World Oil | active | 200 | 14 | OK. |
 | Oil & Gas Journal | active | 200 | 30 | OK. |
-| OilPrice.com | active | 200 | 8 | OK. |
-| Rigzone | active | 200 | 1 | OK. |
-| Offshore Magazine | active | 200 | 8 | OK. |
+| OilPrice.com | active | 200 | 10 | OK. |
+| Rigzone | active | 200 | 3 | OK. |
+| Offshore Magazine | active | 200 | 7 | OK. |
 
 ## Titles By Source
 
@@ -54,44 +54,44 @@ This dummy agent is for GitHub readiness testing only. It does not modify the da
 - Status: active
 - URL: https://www.energyintel.com/
 - HTTP status: 200
-- Relevant news count: 16
+- Relevant news count: 14
 - Scraping note: OK.
 
+- Dangote Refinery Supersizes Africa's Biggest IPO
+- YPF, Partners Take FID on $51 Billion Argentina LNG
+- Opec-Plus Defers Baseline Decision as Iraq Pushes for Higher Quota
 - Deadly Houthi Strike Hits Saudi Aramco’s Jizan Refinery
-- Petronas Green-Lights Suriname’s First FLNG Project
-- Lukoil International Sell-Off: Details Remain Elusive
 - Iraq Cobbles Together Oil Recovery as Crisis Drags On
 - Energy Sector Faces Exponential Rise in Cyber Threats
-- Mideast War Fogs Opec’s Future
-- Aramco Looks to Reboot Domestic LNG Terminal Plans
-- Russia May Extend Products Imports in 2027 Amid Strikes
+- Exxon Primed to Ride LNG Growth Wave
+- Refinery Additions Muted But Align With Energy Security Aims
+- High Spot LNG Prices Rattle Markets Ahead of Winter
 - Petronas CEO: 'Just in time' Cannot be Asia's Energy Policy
 - Equinor CEO: Mideast War Reinforces Europe's Energy Reliance on Norway
 - The Future of Oil in a Net-Zero World
-- Nvidia’s Upset and the Risks for Oil
-- Refinery Additions Muted But Align With Energy Security Aims
-- Abu Dhabi's XRG Poised for Canada LNG Deal: Sources
 - US-Led Group Agrees to Acquire Lukoil's International Assets
-- New Strikes Knock Out Over 60% of Russia’s Refining Capacity
+- Aramco Looks to Reboot Domestic LNG Terminal Plans
 
 ### World Oil
 
 - Status: active
 - URL: https://worldoil.com/
 - HTTP status: 200
-- Relevant news count: 12
+- Relevant news count: 14
 - Scraping note: OK.
 
+- Finder, TIMOR GAP take FID on Kuda Tasi and Jahal oil project offshore Timor-Leste
 - U.S.-led consortium agrees to acquire Lukoil's international portfolio in share-swap deal
-- Ibom LNG hires Afreximbank to help raise $1.5 billion for Nigeria LNG project
-- CB&I wins five-year North Sea well delivery, operatorship contract with Serica Energy
 - First Oil: Mid-term election results pose new challenge to U.S upstream sector
 - Azule Energy’s Greater PAJ project advances as Fugro finishes geophysical survey
 - Amplitude Energy spuds Nestor-1 gas exploration well offshore Australia
 - NMC Energy taps eserv digital twin technology for North Sea decommissioning
 - SCA wins first Brazil contract to supply two 5,000-t carousels for SURF facility
-- INPEX sanctions next offshore phase of Ichthys LNG
+- Argentina LNG reaches FID as partners commit to 12-MMtpa Vaca Muerta export project
+- Ibom LNG hires Afreximbank to help raise $1.5 billion for Nigeria LNG project
 - DNV, Wison Engineering sign cooperation agreement on energy project assurance
+- Baker Hughes wins liquefaction compression order for LNG Canada Phase 2
+- INPEX sanctions next offshore phase of Ichthys LNG
 - FlytBase launches Octane platform to scale oil and gas drone programs
 - Texas RRC warns of AI-fueled cyber threats to oil and gas infrastructure
 
@@ -106,25 +106,25 @@ This dummy agent is for GitHub readiness testing only. It does not modify the da
 - Phillips 66 advances Humber refinery’s gasoline-improvement project
 - FERC approves Sabine Pass LNG expansion, four other major gas projects
 - IEA sees potential for looser oil, LNG markets after Hormuz crisis
-- EIA: US crude oil inventories up 1.1 million bbl
-- Masirah Oil reaches TD in Block 50 well
-- Equinor signs 18-year natural gas supply contract with German VNG
+- Cheniere takes FID on Phase 1 of Sabine Pass LNG expansion
+- A graphic showing black oil drill of different sizes and OPEC logo in white against a background of blue.
+- OPEC+ defers 2027 output decision amid production capacity disputes
+- Permian basin natural gas gathering and processing infrastructure
 - Oil Prices Fall Despite Hostilities as Flows Increase
 - How NV5 Digital Twins Help Oil & Gas Facilities Reduce Downtime and Improve Safety
-- North American oil and gas firms report higher third-quarter earnings
+- YPF, Eni, XRG sanction 12-million tpy Argentina LNG project
+- EIA: US crude oil inventories up 1.1 million bbl
+- Equinor signs 18-year natural gas supply contract with German VNG
 - Daytime view of piping installations and distant processing towers bordered by purple flowers at Petrobras&apos; RPBC refinery.
 - Petrobras targets refining, renewable fuels growth in new 2027-31 business plan
-- Aerial view of oil and gas production assets offshore Norway
-- LNG carrier docked alongside shore in Western Australia
-- INPEX sanctions Ichthys LNG expansion project, awards contract
+- Two employees looking on to installations at bp JV&apos;s Castell&oacute;n refinery newly commissioned green hydrogen plant.
+- bp JV begins green hydrogen production at Castellón refinery
 - Nighttime aerial view of illuminated processing installations at DPRP&apos;s Lekki integrated refining complex.
 - Dangote awards contracts advancing Lekki refining complex expansion
-- Panoramic daytime view of processing towers and storage tanks at Repsol&apos;s Tarragona refining complex.
-- Repsol to add renewable hydrogen at Tarragona refining complex
+- Masirah Oil reaches TD in Block 50 well
 - An oil rig drilling in a field with a cloudy sky
 - Ground-level view of the the inner workings of an oil and gas drilling rig
 - Oil and gas drilling operations at dusk
-- Illustration of oil pump jacks on sunset sky background.
 - Outline of Angola blocks, including Block 15, where ExxonMobil will advance certain oil and gas projects.
 - Map showing location of oil and gas Block 5/06 offshore Angola
 - Venture Global moves up first-LNG date for CP2
@@ -139,44 +139,47 @@ This dummy agent is for GitHub readiness testing only. It does not modify the da
 - Status: active
 - URL: https://oilprice.com/rss/main
 - HTTP status: 200
-- Relevant news count: 8
+- Relevant news count: 10
 - Scraping note: OK.
 - Source note: RSS source for daily crude and geopolitics coverage.
 
-- Azerbaijan’s Oil Decline Is Changing Europe’s Favourite Barrel
-- Qatar’s LNG Recovery Falls Short as Winter Gas Demand Rises
-- Falklands Oil Boom Reignites Tensions Between Britain and Argentina
-- U.S. Builds Just 10% of Power Lines Needed to Meet Demand
-- Energy Fuels Shelves Rare Earths to Run a Million-Pound Uranium Campaign
-- OPEC+ Faces Growing Pressure As Iraq Pushes for Higher Quota
-- The Oil Glut Everyone Expected Is Looking Increasingly Elusive
-- Oil Surge Pushes Indonesia to Mull First Subsidized Fuel Price Hike in Years
+- Big Oil Turns Electricity Supplier to Big Tech
+- How Baghdad Just Killed Kurdistan’s Oil Dream -- And Why Trump Allowed It
+- Iraqi Panel Targets Kurdish Government, Oil Firms and Barzani's Son
+- Iraq Threatens to Quit OPEC After Fresh Dispute Over Oil Production Quotas
+- Niger Strips China’s CNPC of Undeveloped Oil Fields
+- IEA Warns Harsh Winter Could Send European Energy Bills Soaring
+- Japan Expects Little Change in Middle East Crude Share for 2027
+- 5 Oil Stocks to Watch as OPEC+ Leaves 2027 Wide Open
+- Iraq Weighs Freezing OPEC Membership After Saudi Snub
+- Dangote Refinery IPO Raises $2 Billion Amid Strong Interest
 
 ### Rigzone
 
 - Status: active
 - URL: https://www.rigzone.com/
 - HTTP status: 200
-- Relevant news count: 1
+- Relevant news count: 3
 - Scraping note: OK.
 - Source note: Source for drilling, output, and industry news.
 
-- Iran, Turkey Extend Natural Gas Deal
+- OPEC+ Buys Time but Market Won't Wait
+- YPF Moves Ahead With $24B LNG Plant
+- UK Energy Supply Chain Needs Greater Transparency
 
 ### Offshore Magazine
 
 - Status: active
 - URL: https://www.offshore-mag.com/
 - HTTP status: 200
-- Relevant news count: 8
+- Relevant news count: 7
 - Scraping note: OK.
 - Source note: Source for offshore projects and upstream developments.
 
 - Editorial Advisory Board: What will define the offshore energy industry in 2027?
 - Yinson COO and CFO detail how Agogo FPSO reached first oil four months early
+- Vår Energi starts up North Sea Balder Phase VI oil project
 - Offshore names its Top 5 oil and gas discoveries of the year
 - Brazil’s pre-salt boom makes it the world’s largest offshore oil producer
 - Offshore spending outlook: capex projections for oil, gas, wind, and CCS
 - Video: Promethean Energy CEO discusses offshore decommissioning and P&A challenges
-- Mocean Energy&apos;s Blue Star wave-energy device
-- Wave energy finds a route to market through subsea electrification and offshore AI
