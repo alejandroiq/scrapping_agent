@@ -1,6 +1,6 @@
 # Market Watch Source Probe
 
-Generated: 2026-11-29 18:33 UTC
+Generated: 2026-11-30 01:49 UTC
 Lookback window: last 7 days
 
 This dummy agent is for GitHub readiness testing only. It does not modify the daily report, publish files, or send email.
@@ -11,10 +11,10 @@ This dummy agent is for GitHub readiness testing only. It does not modify the da
 |---|---:|---:|---:|---|
 | EIA Today in Energy | active | 200 | 9 | OK. |
 | IEA | excluded from daily report | 403 | 0 | Excluded from live daily report. Reason: Reachable source, but excluded from the live daily report because it often adds broader policy/transition coverage rather than short-cycle crude/products market signal. |
-| Energy Intelligence | active | 200 | 17 | OK. |
-| World Oil | active | 200 | 11 | OK. |
+| Energy Intelligence | active | 200 | 16 | OK. |
+| World Oil | active | 200 | 12 | OK. |
 | Oil & Gas Journal | active | 200 | 30 | OK. |
-| OilPrice.com | active | 200 | 7 | OK. |
+| OilPrice.com | active | 200 | 8 | OK. |
 | Rigzone | active | 200 | 1 | OK. |
 | Offshore Magazine | active | 200 | 8 | OK. |
 
@@ -54,7 +54,7 @@ This dummy agent is for GitHub readiness testing only. It does not modify the da
 - Status: active
 - URL: https://www.energyintel.com/
 - HTTP status: 200
-- Relevant news count: 17
+- Relevant news count: 16
 - Scraping note: OK.
 
 - Deadly Houthi Strike Hits Saudi Aramco’s Jizan Refinery
@@ -67,7 +67,6 @@ This dummy agent is for GitHub readiness testing only. It does not modify the da
 - Russia May Extend Products Imports in 2027 Amid Strikes
 - Petronas CEO: 'Just in time' Cannot be Asia's Energy Policy
 - Equinor CEO: Mideast War Reinforces Europe's Energy Reliance on Norway
-- Oil Market Pathways: $80s Likely to Be Supported But Conflict/Inventory-Driven
 - The Future of Oil in a Net-Zero World
 - Nvidia’s Upset and the Risks for Oil
 - Refinery Additions Muted But Align With Energy Security Aims
@@ -80,18 +79,19 @@ This dummy agent is for GitHub readiness testing only. It does not modify the da
 - Status: active
 - URL: https://worldoil.com/
 - HTTP status: 200
-- Relevant news count: 11
+- Relevant news count: 12
 - Scraping note: OK.
 
 - U.S.-led consortium agrees to acquire Lukoil's international portfolio in share-swap deal
 - Ibom LNG hires Afreximbank to help raise $1.5 billion for Nigeria LNG project
 - CB&I wins five-year North Sea well delivery, operatorship contract with Serica Energy
 - First Oil: Mid-term election results pose new challenge to U.S upstream sector
+- Azule Energy’s Greater PAJ project advances as Fugro finishes geophysical survey
 - Amplitude Energy spuds Nestor-1 gas exploration well offshore Australia
 - NMC Energy taps eserv digital twin technology for North Sea decommissioning
 - SCA wins first Brazil contract to supply two 5,000-t carousels for SURF facility
-- DNV, Wison Engineering sign cooperation agreement on energy project assurance
 - INPEX sanctions next offshore phase of Ichthys LNG
+- DNV, Wison Engineering sign cooperation agreement on energy project assurance
 - FlytBase launches Octane platform to scale oil and gas drone programs
 - Texas RRC warns of AI-fueled cyber threats to oil and gas infrastructure
 
@@ -139,17 +139,18 @@ This dummy agent is for GitHub readiness testing only. It does not modify the da
 - Status: active
 - URL: https://oilprice.com/rss/main
 - HTTP status: 200
-- Relevant news count: 7
+- Relevant news count: 8
 - Scraping note: OK.
 - Source note: RSS source for daily crude and geopolitics coverage.
 
+- Azerbaijan’s Oil Decline Is Changing Europe’s Favourite Barrel
+- Qatar’s LNG Recovery Falls Short as Winter Gas Demand Rises
+- Falklands Oil Boom Reignites Tensions Between Britain and Argentina
 - U.S. Builds Just 10% of Power Lines Needed to Meet Demand
 - Energy Fuels Shelves Rare Earths to Run a Million-Pound Uranium Campaign
 - OPEC+ Faces Growing Pressure As Iraq Pushes for Higher Quota
 - The Oil Glut Everyone Expected Is Looking Increasingly Elusive
 - Oil Surge Pushes Indonesia to Mull First Subsidized Fuel Price Hike in Years
-- U.S. Encouraged Iraq and Venezuela to Leave OPEC, Sources Say
-- South Sudan Readies Licensing Round to Boost Oil Production
 
 ### Rigzone
 
