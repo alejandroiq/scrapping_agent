@@ -1,6 +1,6 @@
 # Market Watch Source Probe
 
-Generated: 2026-12-01 14:46 UTC
+Generated: 2026-12-02 15:57 UTC
 Lookback window: last 7 days
 
 This dummy agent is for GitHub readiness testing only. It does not modify the daily report, publish files, or send email.
@@ -9,14 +9,14 @@ This dummy agent is for GitHub readiness testing only. It does not modify the da
 
 | Source | Status | HTTP | Relevant News | Issue / Suggested Fix |
 |---|---:|---:|---:|---|
-| EIA Today in Energy | active | 200 | 10 | OK. |
+| EIA Today in Energy | active | 200 | 9 | OK. |
 | IEA | excluded from daily report | 403 | 0 | Excluded from live daily report. Reason: Reachable source, but excluded from the live daily report because it often adds broader policy/transition coverage rather than short-cycle crude/products market signal. |
-| Energy Intelligence | active | 200 | 15 | OK. |
-| World Oil | active | 200 | 13 | OK. |
+| Energy Intelligence | active | 200 | 18 | OK. |
+| World Oil | active | 200 | 12 | OK. |
 | Oil & Gas Journal | active | 200 | 30 | OK. |
-| OilPrice.com | active | 200 | 13 | OK. |
+| OilPrice.com | active | 200 | 10 | OK. |
 | Rigzone | active | 200 | 2 | OK. |
-| Offshore Magazine | active | 200 | 6 | OK. |
+| Offshore Magazine | active | 200 | 10 | OK. |
 
 ## Titles By Source
 
@@ -25,7 +25,7 @@ This dummy agent is for GitHub readiness testing only. It does not modify the da
 - Status: active
 - URL: https://www.eia.gov/todayinenergy/
 - HTTP status: 200
-- Relevant news count: 10
+- Relevant news count: 9
 - Scraping note: OK.
 
 - Hawaii imports fuel to supplement its lone oil refinery
@@ -37,7 +37,6 @@ This dummy agent is for GitHub readiness testing only. It does not modify the da
 - U.S. crude oil imports from Venezuela in July were highest since 2017
 - Refineries have shifted production away from gasoline to middle distillates
 - Global refinery inputs fell sharply in the second quarter of 2026 before modest recovery
-- LNG imports make up increasing share of Colombia’s natural gas supply
 
 ### IEA
 
@@ -55,44 +54,46 @@ This dummy agent is for GitHub readiness testing only. It does not modify the da
 - Status: active
 - URL: https://www.energyintel.com/
 - HTTP status: 200
-- Relevant news count: 15
+- Relevant news count: 18
 - Scraping note: OK.
 
-- Dangote Refinery Supersizes Africa's Biggest IPO
-- YPF, Partners Take FID on $51 Billion Argentina LNG
-- Opec-Plus Defers Baseline Decision as Iraq Pushes for Higher Quota
 - Japan Strikes Kuwait Crude Storage Deal as Inpex Expands Adnoc Offtake
 - India’s Bharat Advances $14B Refinery Complex on Resilient Demand
+- Russian Refining Plunges to 26-Year Low in November
+- Canada Energy Minister Bullish on Energy Infrastructure Build-Out
 - Deadly Houthi Strike Hits Saudi Aramco’s Jizan Refinery
-- Exxon Primed to Ride LNG Growth Wave
-- Refinery Additions Muted But Align With Energy Security Aims
-- High Spot LNG Prices Rattle Markets Ahead of Winter
-- Energy Sector Faces Exponential Rise in Cyber Threats
+- Iraq Cobbles Together Oil Recovery as Crisis Drags On
+- China's LNG Appetite Dampens Amid Underlying Structural Shifts
+- Consolidation, New Investors Shake Up Australia’s LNG Landscape
+- Argentina LNG: Engineering, Financing Challenges Remain for $51B Project
+- Major Energy Scenarios Include Limited Long-Term Hormuz Crisis Impacts
 - Petronas CEO: 'Just in time' Cannot be Asia's Energy Policy
 - Equinor CEO: Mideast War Reinforces Europe's Energy Reliance on Norway
 - Rebuilding Venezuela's Oil Industry
 - The Future of Oil in a Net-Zero World
+- Dangote Refinery Supersizes Africa's Biggest IPO
+- Refinery Additions Muted But Align With Energy Security Aims
 - US-Led Group Agrees to Acquire Lukoil's International Assets
+- YPF, Partners Take FID on $51 Billion Argentina LNG
 
 ### World Oil
 
 - Status: active
 - URL: https://worldoil.com/
 - HTTP status: 200
-- Relevant news count: 13
+- Relevant news count: 12
 - Scraping note: OK.
 
-- Finder, TIMOR GAP take FID on Kuda Tasi and Jahal oil project offshore Timor-Leste
-- U.S.-led consortium agrees to acquire Lukoil's international portfolio in share-swap deal
+- Shell begins water injection at Vito to boost deepwater oil recovery
 - First Oil: Mid-term election results pose new challenge to U.S upstream sector
 - SCA wins first Brazil contract to supply two 5,000-t carousels for SURF facility
 - Amplitude Energy spuds Nestor-1 gas exploration well offshore Australia
+- INPEX buys into Hidayah oil development offshore East Java
 - NMC Energy taps eserv digital twin technology for North Sea decommissioning
-- Baker Hughes wins liquefaction compression order for LNG Canada Phase 2
 - DNV, Wison Engineering sign cooperation agreement on energy project assurance
+- Baker Hughes wins liquefaction compression order for LNG Canada Phase 2
 - Argentina LNG reaches FID as partners commit to 12-MMtpa Vaca Muerta export project
 - Ibom LNG hires Afreximbank to help raise $1.5 billion for Nigeria LNG project
-- INPEX sanctions next offshore phase of Ichthys LNG
 - FlytBase launches Octane platform to scale oil and gas drone programs
 - Texas RRC warns of AI-fueled cyber threats to oil and gas infrastructure
 
@@ -106,57 +107,54 @@ This dummy agent is for GitHub readiness testing only. It does not modify the da
 
 - Phillips 66 advances Humber refinery’s gasoline-improvement project
 - FERC approves Sabine Pass LNG expansion, four other major gas projects
-- IEA sees potential for looser oil, LNG markets after Hormuz crisis
+- An aerial view of Chord Energy&apos;s Williston basin operations.
+- A bar chart showing US 2026 YTD monthly refinery utliization, distillate yields
+- North American refiners benefit from strong margins as distillate markets remain tight
 - Map indicating location of oil and gas block offshore Indonesia
-- Cheniere takes FID on Phase 1 of Sabine Pass LNG expansion
-- A graphic showing black oil drill of different sizes and OPEC logo in white against a background of blue.
-- OPEC+ defers 2027 output decision amid production capacity disputes
 - Oil Prices Fall Despite Hostilities as Flows Increase
 - How NV5 Digital Twins Help Oil & Gas Facilities Reduce Downtime and Improve Safety
 - YPF, Eni, XRG sanction 12-million tpy Argentina LNG project
+- shutterstock_2758412013
+- OGJ survey reveals an increase in global oil and gas reserves
+- A graphic showing black oil drill of different sizes and OPEC logo in white against a background of blue.
+- OPEC+ defers 2027 output decision amid production capacity disputes
 - Permian basin natural gas gathering and processing infrastructure
 - EIA: US crude oil inventories up 1.1 million bbl
-- Equinor signs 18-year natural gas supply contract with German VNG
+- Causal AI serves as essential complement to refining analytics
+- Man wearing reflective jacket and white hardhat looking at tablet with oil storage tank in background and concept drawing of digital blueprint in foreground
+- Aramco advances AI-based models to refinery planning
 - Two employees looking on to installations at bp JV&apos;s Castell&oacute;n refinery newly commissioned green hydrogen plant.
 - bp JV begins green hydrogen production at Castellón refinery
 - Daytime view of piping installations and distant processing towers bordered by purple flowers at Petrobras&apos; RPBC refinery.
 - Petrobras targets refining, renewable fuels growth in new 2027-31 business plan
-- Nighttime aerial view of illuminated processing installations at DPRP&apos;s Lekki integrated refining complex.
-- Dangote awards contracts advancing Lekki refining complex expansion
+- shutterstock_2537412323
 - Masirah Oil reaches TD in Block 50 well
 - An oil rig drilling in a field with a cloudy sky
-- Ground-level view of the the inner workings of an oil and gas drilling rig
 - Outline of Angola blocks, including Block 15, where ExxonMobil will advance certain oil and gas projects.
 - Map showing location of oil and gas Block 5/06 offshore Angola
 - Venture Global moves up first-LNG date for CP2
+- Cheniere takes FID on Phase 1 of Sabine Pass LNG expansion
 - Black and white 1950s photo of a vessel used for liquified natural gas sea trials.
-- Then & Now: The voyage that launched the LNG trade
-- Oil & Gas Journal ReEnterprised
-- Rendering of offshore LNG liquefaction and export plant
-- MARAD approves ST LNG’s deepwater port license application
 
 ### OilPrice.com
 
 - Status: active
 - URL: https://oilprice.com/rss/main
 - HTTP status: 200
-- Relevant news count: 13
+- Relevant news count: 10
 - Scraping note: OK.
 - Source note: RSS source for daily crude and geopolitics coverage.
 
-- Iran Boosts Gas Supply with New Projects
-- TTF Falls to $91 as Spot LNG Arbitrage Favors Europe Over Asia
-- Dangote Weighs New York Listing for Africa’s Biggest Refinery
-- India’s Central Bank Rolls Back Special Dollar Support for Oil Refiners
-- Rystad Warns of Massive 5 Million Bpd Oil Glut in 2027
-- Asia’s Crude Oil Imports Hit Record High as Middle Eastern Shipments Rebound
-- Iraq Rules Out OPEC Exit Despite Dispute Over Oil Production Quotas
-- Oil Prices Climb as Iran Intensifies Attacks on Tankers
-- Global Central Banks Hike Interest Rates Amid High Energy Prices
-- El Niño Is Spoiling the Party for Natural Gas Bulls
-- Big Oil Turns Electricity Supplier to Big Tech
-- How Baghdad Just Killed Kurdistan’s Oil Dream -- And Why Trump Allowed It
-- Iraqi Panel Targets Kurdish Government, Oil Firms and Barzani's Son
+- Oil Prices Climb Despite Crude Inventory Build
+- Iran War Spurs Gulf Exporters to Expand Overseas Oil Storage
+- Japan Boosts Coal Power Output Due to High LNG Prices
+- Vitol Says Hormuz Crisis Has Left a Lasting Risk Premium on LNG
+- The EU’s Russian LNG Import Bill Hits $11 Billion Ahead of Ban
+- U.S. House Passes Landmark Energy Permitting Reform Bill
+- Kenya Launches Oil Production After Nearly 15 Years of Waiting
+- Oil Prices Climb as Iran Intensifies Threats to Gulf Oil Exports
+- Argentina’s $51 Billion LNG Gamble Is a Bet on Asian Demand
+- LNG Glut Is Coming, But Not For A Few Years
 
 ### Rigzone
 
@@ -167,21 +165,25 @@ This dummy agent is for GitHub readiness testing only. It does not modify the da
 - Scraping note: OK.
 - Source note: Source for drilling, output, and industry news.
 
-- LA Earthquakes Trigger Chevron Refinery Safety System
-- ADNOC Report Finds Energy AI Investment, Adoption Accelerating
+- Diesel Major Russia Turns to Imports amid Refinery Strikes
+- Worker Dies Following Phra Khanong Refinery Fire
 
 ### Offshore Magazine
 
 - Status: active
 - URL: https://www.offshore-mag.com/
 - HTTP status: 200
-- Relevant news count: 6
+- Relevant news count: 10
 - Scraping note: OK.
 - Source note: Source for offshore projects and upstream developments.
 
-- Editorial Advisory Board: What will define the offshore energy industry in 2027?
+- View from aft vessel approaching FLNG
+- PETRONAS, Staatsolie approve FLNG for Suriname’s first deepwater gas development
+- Offshore energy activity across the North Sea and Europe continues to advance
+- Equinor, EnEarth and NextGeo advance offshore energy projects across Europe
 - Yinson COO and CFO detail how Agogo FPSO reached first oil four months early
+- Offshore spending outlook: capex projections for oil, gas, wind, and CCS
+- Editorial Advisory Board: What will define the offshore energy industry in 2027?
+- Video: Promethean Energy CEO discusses offshore decommissioning and P&A challenges
 - Argentina LNG offshore project reaches FID
 - Vår Energi starts up North Sea Balder Phase VI oil project
-- Offshore spending outlook: capex projections for oil, gas, wind, and CCS
-- Video: Promethean Energy CEO discusses offshore decommissioning and P&A challenges
