@@ -1,6 +1,6 @@
 # Market Watch Source Probe
 
-Generated: 2026-12-03 20:26 UTC
+Generated: 2026-12-04 13:09 UTC
 Lookback window: last 7 days
 
 This dummy agent is for GitHub readiness testing only. It does not modify the daily report, publish files, or send email.
@@ -11,12 +11,12 @@ This dummy agent is for GitHub readiness testing only. It does not modify the da
 |---|---:|---:|---:|---|
 | EIA Today in Energy | active | 200 | 10 | OK. |
 | IEA | excluded from daily report | 403 | 0 | Excluded from live daily report. Reason: Reachable source, but excluded from the live daily report because it often adds broader policy/transition coverage rather than short-cycle crude/products market signal. |
-| Energy Intelligence | active | 200 | 14 | OK. |
-| World Oil | active | 200 | 30 | OK. |
+| Energy Intelligence | active | 200 | 13 | OK. |
+| World Oil | active | 200 | 13 | OK. |
 | Oil & Gas Journal | active | 200 | 30 | OK. |
-| OilPrice.com | active | 200 | 8 | OK. |
-| Rigzone | active | 200 | 2 | OK. |
-| Offshore Magazine | active | 200 | 8 | OK. |
+| OilPrice.com | active | 200 | 11 | OK. |
+| Rigzone | active | 200 | 1 | OK. |
+| Offshore Magazine | active | 200 | 6 | OK. |
 
 ## Titles By Source
 
@@ -55,62 +55,44 @@ This dummy agent is for GitHub readiness testing only. It does not modify the da
 - Status: active
 - URL: https://www.energyintel.com/
 - HTTP status: 200
-- Relevant news count: 14
+- Relevant news count: 13
 - Scraping note: OK.
 
 - TotalEnergies in Talks With Global Buyers to Reroute Yamal LNG
 - Shell Takes FID on Sarawak Gas Projects Tied to Bintulu LNG
+- BP Sets Up Trust to Fund Last US Oil Spill Liabilities
+- Shipping Mideast Crude: What's the Real Cost?
+- Europe Turns Inward as Diesel Squeeze Continues
+- Jet Fuel Price Spike Claims Another Victim With Norse Collapse
 - Indian Refiners Eye Price Appeal of Mideast Gulf Crude
-- Japan Strikes Kuwait Crude Storage Deal as Inpex Expands Adnoc Offtake
-- India’s Bharat Advances $14B Refinery Complex on Resilient Demand
-- Lukoil to Keep Caspian Pipeline Stake, Eyes Global Comeback
-- Argentina LNG: Engineering, Financing Challenges Remain for $51B Project
-- New LNG Traders Could Struggle With Tight Margins During Supply Glut
+- Russia-Ukraine Stalemate Sees Energy Sector Costs Mount
 - Petronas CEO: 'Just in time' Cannot be Asia's Energy Policy
 - Equinor CEO: Mideast War Reinforces Europe's Energy Reliance on Norway
 - Why More Crude Will Not Solve the Diesel Squeeze
 - Rebuilding Venezuela's Oil Industry
 - Dangote Refinery Supersizes Africa's Biggest IPO
-- YPF, Partners Take FID on $51 Billion Argentina LNG
 
 ### World Oil
 
 - Status: active
 - URL: https://worldoil.com/
 - HTTP status: 200
-- Relevant news count: 30
+- Relevant news count: 13
 - Scraping note: OK.
 
+- Oil and gas groups hail BAAJA as "most consequential" energy law in a decade
 - First Oil: Mid-term election results pose new challenge to U.S upstream sector
-- Global land rig market to tighten as Middle East, Latin America drive demand, Westwood says
-- Sinopec Geophysical orders 80,000 Sercel land nodes for China exploration
-- Barnett-Woodford emerges as major Midland basin oil target with 6,400 locations
-- Comstock, SOCAR advance $1.65-billion Haynesville partnership with framework agreement
-- INEOS’ U.S. shale ethane supply chain reaches 10-year milestone
-- SM Energy to sell South Texas assets to Caturus Energy for $950 million
-- Interoil exits Argentina conventional assets as operators continue retreat from mature basins
-- ADNOC Drilling secures five-year, $800 million contract for oilfield services
-- BP Prudhoe Bay Royalty Trust offers overriding royalty in prolific Alaska oil field
-- U.S. shale producers move to boost output as oil surges past $100
-- Continental Resources to boost U.S. oil output as crude tops $100
-- Elevating support technology to enhance energy production
-- Techouse to power Golar’s fourth FLNG unit
-- Azule Energy’s Greater PAJ project advances as Fugro finishes geophysical survey
-- QatarEnergy to take 25% of Chevron-operated PEL 82 offshore Namibia
-- BW Energy pulls capex guidance as rig loss stalls Gabon drilling
-- EnerMech wins five-year Ithaca Energy North Sea crane contract
 - Shell begins water injection at Vito to boost deepwater oil recovery
 - SCA wins first Brazil contract to supply two 5,000-t carousels for SURF facility
-- Murphy Oil signs four production sharing contracts offshore Cameroon
-- Amplitude Energy spuds Nestor-1 gas exploration well offshore Australia
 - NMC Energy taps eserv digital twin technology for North Sea decommissioning
-- Veolia launches ToroJet™ to advance produced water treatment for oil and gas
-- Water management: Water and oil do mix
-- MYCELX wins contract with Middle East producer to treat water during enhanced oil recovery
-- Endurance Energy drills subsea geothermal well, demonstrates net-positive power
-- Aberdeen port chief: North Sea oil and gas activity falling faster, port diversifying
-- Woodside’s Scarborough hits 99% complete, first LNG on track for Q4
-- Pentagon clears wind projects as Trump courts votes for energy permitting bill
+- EnerMech wins five-year Ithaca Energy North Sea crane contract
+- Amplitude Energy spuds Nestor-1 gas exploration well offshore Australia
+- DNV, Wison Engineering sign cooperation agreement on energy project assurance
+- Baker Hughes wins liquefaction compression order for LNG Canada Phase 2
+- Argentina LNG reaches FID as partners commit to 12-MMtpa Vaca Muerta export project
+- Ibom LNG hires Afreximbank to help raise $1.5 billion for Nigeria LNG project
+- FlytBase launches Octane platform to scale oil and gas drone programs
+- Texas RRC warns of AI-fueled cyber threats to oil and gas infrastructure
 
 ### Oil & Gas Journal
 
@@ -156,45 +138,45 @@ This dummy agent is for GitHub readiness testing only. It does not modify the da
 - Status: active
 - URL: https://oilprice.com/rss/main
 - HTTP status: 200
-- Relevant news count: 8
+- Relevant news count: 11
 - Scraping note: OK.
 - Source note: RSS source for daily crude and geopolitics coverage.
 
-- Dangote Eyes Third Megarefinery as European Refiners Retreat
-- Energy Industry Faces a Costly Encryption Reset After NSA's AI Warning
-- Why U.S. Gasoline Prices Have Plunged by Nearly $1 Per Gallon
-- Trump's Diesel Deal With Putin Ends Without a Single Delivery
-- European Gas Prices Tumble 4.5% as LNG Flows Rise
-- EU Sanctions and Ukrainian Strikes Put Russia’s LNG Trade at Risk
-- Oil Falls More Than 2% as U.S. Stockpiles Grow
-- Russia-Owned Serbian Refinery Seeks Extension of U.S. Sanctions Waiver
+- Oil Markets Torn Between Tanker Attacks and Record U.S. Production
+- Saudi Arabia’s Oil Infrastructure Faces a Growing Houthi Threat
+- Macquarie Sees 3 Million Bpd Global Oil Surplus in 2027
+- Russia Ramps Up Arctic LNG Shipments to Asia Ahead of EU Ban
+- India’s Gasoline Benchmark Falls 28% but Pain at the Pump Persists
+- Argentina Targets Four More Firms Over Falklands Oil Development
+- Oil Prices Slide Despite Escalating Attacks on Gulf Energy Infrastructure
+- OPEC+ Is Fighting Over Market Share Before the Glut Even Arrives
+- The Permian's Next Oil Boom Lies Deeper
+- Britain Moves to Ban New North Sea Oil Licenses
+- Why Europe's New Energy Security Plan May Not Survive the Next Crisis
 
 ### Rigzone
 
 - Status: active
 - URL: https://www.rigzone.com/
 - HTTP status: 200
-- Relevant news count: 2
+- Relevant news count: 1
 - Scraping note: OK.
 - Source note: Source for drilling, output, and industry news.
 
-- Texas Oil Regulator Sounds Alarm on AI Cyber Threats
-- OPEC+ Risks Could Weaken Oil Price Floor
+- UK Power Grid Chief Quits amid Supply Scrutiny
 
 ### Offshore Magazine
 
 - Status: active
 - URL: https://www.offshore-mag.com/
 - HTTP status: 200
-- Relevant news count: 8
+- Relevant news count: 6
 - Scraping note: OK.
 - Source note: Source for offshore projects and upstream developments.
 
-- View from aft vessel approaching FLNG
+- Sarawak Shell sanctions Teja/Pepulut gas project offshore Malaysia
 - Offshore spending outlook: capex projections for oil, gas, wind, and CCS
+- View from aft vessel approaching FLNG
 - Editorial Advisory Board: What will define the offshore energy industry in 2027?
-- Yinson COO and CFO detail how Agogo FPSO reached first oil four months early
 - Video: Promethean Energy CEO discusses offshore decommissioning and P&A challenges
-- Offshore energy activity across the North Sea and Europe continues to advance
-- Equinor, EnEarth and NextGeo advance offshore energy projects across Europe
 - Argentina LNG offshore project reaches FID
