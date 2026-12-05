@@ -1,6 +1,6 @@
 # Market Watch Source Probe
 
-Generated: 2026-12-05 02:17 UTC
+Generated: 2026-12-05 18:39 UTC
 Lookback window: last 7 days
 
 This dummy agent is for GitHub readiness testing only. It does not modify the daily report, publish files, or send email.
@@ -14,7 +14,7 @@ This dummy agent is for GitHub readiness testing only. It does not modify the da
 | Energy Intelligence | active | 200 | 14 | OK. |
 | World Oil | active | 200 | 30 | OK. |
 | Oil & Gas Journal | active | 200 | 30 | OK. |
-| OilPrice.com | active | 200 | 8 | OK. |
+| OilPrice.com | active | 200 | 7 | OK. |
 | Rigzone | active | 200 | 2 | OK. |
 | Offshore Magazine | active | 200 | 6 | OK. |
 
@@ -104,13 +104,13 @@ This dummy agent is for GitHub readiness testing only. It does not modify the da
 - Water management: Water and oil do mix
 - MYCELX wins contract with Middle East producer to treat water during enhanced oil recovery
 - Aberdeen port chief: North Sea oil and gas activity falling faster, port diversifying
-- ADNOC signs 10-year LNG deal with India’s Gujarat Energy
+- INPEX sanctions next offshore phase of Ichthys LNG
+- Shell to sell North West Shelf LNG stake to ADNOC’s XRG for $1.45 billion
 - DNV, Wison Engineering sign cooperation agreement on energy project assurance
 - Pentagon clears wind projects as Trump courts votes for energy permitting bill
 - Endurance Energy drills subsea geothermal well, demonstrates net-positive power
 - Siemens Energy selects 1-MWh battery system for hybrid offshore vessel
 - Baker Hughes wins liquefaction compression order for LNG Canada Phase 2
-- Argentina LNG reaches FID as partners commit to 12-MMtpa Vaca Muerta export project
 
 ### Oil & Gas Journal
 
@@ -156,7 +156,7 @@ This dummy agent is for GitHub readiness testing only. It does not modify the da
 - Status: active
 - URL: https://oilprice.com/rss/main
 - HTTP status: 200
-- Relevant news count: 8
+- Relevant news count: 7
 - Scraping note: OK.
 - Source note: RSS source for daily crude and geopolitics coverage.
 
@@ -167,7 +167,6 @@ This dummy agent is for GitHub readiness testing only. It does not modify the da
 - Europe Targets Fuel Supply to Russia in Meeting on Shadow Fleet Deterrence
 - Oil Markets Torn Between Tanker Attacks and Record U.S. Production
 - Saudi Arabia’s Oil Infrastructure Faces a Growing Houthi Threat
-- Macquarie Sees 3 Million Bpd Global Oil Surplus in 2027
 
 ### Rigzone
 
