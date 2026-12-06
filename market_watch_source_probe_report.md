@@ -1,6 +1,6 @@
 # Market Watch Source Probe
 
-Generated: 2026-12-05 18:39 UTC
+Generated: 2026-12-06 01:31 UTC
 Lookback window: last 7 days
 
 This dummy agent is for GitHub readiness testing only. It does not modify the daily report, publish files, or send email.
@@ -12,9 +12,9 @@ This dummy agent is for GitHub readiness testing only. It does not modify the da
 | EIA Today in Energy | active | 200 | 10 | OK. |
 | IEA | excluded from daily report | 403 | 0 | Excluded from live daily report. Reason: Reachable source, but excluded from the live daily report because it often adds broader policy/transition coverage rather than short-cycle crude/products market signal. |
 | Energy Intelligence | active | 200 | 14 | OK. |
-| World Oil | active | 200 | 30 | OK. |
+| World Oil | active | 200 | 12 | OK. |
 | Oil & Gas Journal | active | 200 | 30 | OK. |
-| OilPrice.com | active | 200 | 7 | OK. |
+| OilPrice.com | active | 200 | 6 | OK. |
 | Rigzone | active | 200 | 2 | OK. |
 | Offshore Magazine | active | 200 | 6 | OK. |
 
@@ -78,39 +78,21 @@ This dummy agent is for GitHub readiness testing only. It does not modify the da
 - Status: active
 - URL: https://worldoil.com/
 - HTTP status: 200
-- Relevant news count: 30
+- Relevant news count: 12
 - Scraping note: OK.
 
 - Oil and gas groups hail BAAJA as "most consequential" energy law in a decade
 - First Oil: Mid-term election results pose new challenge to U.S upstream sector
-- Global land rig market to tighten as Middle East, Latin America drive demand, Westwood says
-- Sinopec Geophysical orders 80,000 Sercel land nodes for China exploration
-- Barnett-Woodford emerges as major Midland basin oil target with 6,400 locations
-- Comstock, SOCAR advance $1.65-billion Haynesville partnership with framework agreement
-- INEOS’ U.S. shale ethane supply chain reaches 10-year milestone
-- SM Energy to sell South Texas assets to Caturus Energy for $950 million
-- Interoil exits Argentina conventional assets as operators continue retreat from mature basins
-- ADNOC Drilling secures five-year, $800 million contract for oilfield services
-- BP Prudhoe Bay Royalty Trust offers overriding royalty in prolific Alaska oil field
-- U.S. shale producers move to boost output as oil surges past $100
-- Continental Resources to boost U.S. oil output as crude tops $100
-- Elevating support technology to enhance energy production
-- Eni begins drilling for Coral North FLNG offshore Mozambique, targets 2028 startup
+- NMC Energy taps eserv digital twin technology for North Sea decommissioning
 - Sierra Leone courts frontier exploration with Shell, Eni and Marginal Energy deals
 - Shell begins water injection at Vito to boost deepwater oil recovery
 - Amplitude Energy spuds Nestor-1 gas exploration well offshore Australia
-- NMC Energy taps eserv digital twin technology for North Sea decommissioning
-- Veolia launches ToroJet™ to advance produced water treatment for oil and gas
-- Water management: Water and oil do mix
-- MYCELX wins contract with Middle East producer to treat water during enhanced oil recovery
-- Aberdeen port chief: North Sea oil and gas activity falling faster, port diversifying
-- INPEX sanctions next offshore phase of Ichthys LNG
-- Shell to sell North West Shelf LNG stake to ADNOC’s XRG for $1.45 billion
+- Argentina LNG reaches FID as partners commit to 12-MMtpa Vaca Muerta export project
 - DNV, Wison Engineering sign cooperation agreement on energy project assurance
-- Pentagon clears wind projects as Trump courts votes for energy permitting bill
-- Endurance Energy drills subsea geothermal well, demonstrates net-positive power
-- Siemens Energy selects 1-MWh battery system for hybrid offshore vessel
 - Baker Hughes wins liquefaction compression order for LNG Canada Phase 2
+- Ibom LNG hires Afreximbank to help raise $1.5 billion for Nigeria LNG project
+- FlytBase launches Octane platform to scale oil and gas drone programs
+- Texas RRC warns of AI-fueled cyber threats to oil and gas infrastructure
 
 ### Oil & Gas Journal
 
@@ -156,17 +138,16 @@ This dummy agent is for GitHub readiness testing only. It does not modify the da
 - Status: active
 - URL: https://oilprice.com/rss/main
 - HTTP status: 200
-- Relevant news count: 7
+- Relevant news count: 6
 - Scraping note: OK.
 - Source note: RSS source for daily crude and geopolitics coverage.
 
+- Trump Officials Claim U.S. Could Get $3.5B from Bizarre Lukoil Deal
 - U.S. Oil, Gas Rig Count Still Stuck in the Mud
 - Britain’s Biggest Undeveloped Oilfield Faces Fresh Delays
 - Oil Prices Tumble as Demand Fears Overshadow Hormuz Risks
 - Iran Claims Three More Tankers Hit Mines in Hormuz
 - Europe Targets Fuel Supply to Russia in Meeting on Shadow Fleet Deterrence
-- Oil Markets Torn Between Tanker Attacks and Record U.S. Production
-- Saudi Arabia’s Oil Infrastructure Faces a Growing Houthi Threat
 
 ### Rigzone
 
