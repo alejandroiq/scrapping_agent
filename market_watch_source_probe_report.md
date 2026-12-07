@@ -1,6 +1,6 @@
 # Market Watch Source Probe
 
-Generated: 2026-12-07 01:45 UTC
+Generated: 2026-12-07 23:38 UTC
 Lookback window: last 7 days
 
 This dummy agent is for GitHub readiness testing only. It does not modify the daily report, publish files, or send email.
@@ -11,12 +11,12 @@ This dummy agent is for GitHub readiness testing only. It does not modify the da
 |---|---:|---:|---:|---|
 | EIA Today in Energy | active | 200 | 10 | OK. |
 | IEA | excluded from daily report | 403 | 0 | Excluded from live daily report. Reason: Reachable source, but excluded from the live daily report because it often adds broader policy/transition coverage rather than short-cycle crude/products market signal. |
-| Energy Intelligence | active | 200 | 14 | OK. |
-| World Oil | active | 200 | 30 | OK. |
-| Oil & Gas Journal | active | 200 | 30 | OK. |
-| OilPrice.com | active | 200 | 6 | OK. |
-| Rigzone | active | 200 | 2 | OK. |
-| Offshore Magazine | active | 200 | 6 | OK. |
+| Energy Intelligence | active | 200 | 13 | OK. |
+| World Oil | active | 200 | 16 | OK. |
+| Oil & Gas Journal | active | 200 | 29 | OK. |
+| OilPrice.com | active | 200 | 7 | OK. |
+| Rigzone | active | 200 | 1 | OK. |
+| Offshore Magazine | active | 200 | 8 | OK. |
 
 ## Titles By Source
 
@@ -28,6 +28,7 @@ This dummy agent is for GitHub readiness testing only. It does not modify the da
 - Relevant news count: 10
 - Scraping note: OK.
 
+- Pacific Northwest refineries supply transportation fuel across the West Coast
 - Natural gas generation set summer record as renewables gained market share
 - Hawaii imports fuel to supplement its lone oil refinery
 - Almost 60% of primary energy used for electricity is lost to conversion and transmission
@@ -37,7 +38,6 @@ This dummy agent is for GitHub readiness testing only. It does not modify the da
 - EIA forecasts Alaskan crude oil production to grow 13% in 2027
 - U.S. crude oil imports from Venezuela in July were highest since 2017
 - Refineries have shifted production away from gasoline to middle distillates
-- Global refinery inputs fell sharply in the second quarter of 2026 before modest recovery
 
 ### IEA
 
@@ -55,12 +55,11 @@ This dummy agent is for GitHub readiness testing only. It does not modify the da
 - Status: active
 - URL: https://www.energyintel.com/
 - HTTP status: 200
-- Relevant news count: 14
+- Relevant news count: 13
 - Scraping note: OK.
 
-- New Buyers of Lukoil's International Assets Head Into the Unknown
-- French-UK Summit Spotlights Russian Gasoline Trade, 'Shadow Fleet'
-- Edison Yet to Receive LNG Force Majeure Extension From Qatar
+- QatarEnergy Sees Further Delays to LNG Expansion, Seeks More US Supply
+- Saudi Arabia Widens Crude Discounts Eyeing Indian Market
 - Shipping Mideast Crude: What's the Real Cost?
 - Europe Turns Inward as Diesel Squeeze Continues
 - Jet Fuel Price Spike Claims Another Victim With Norse Collapse
@@ -71,74 +70,58 @@ This dummy agent is for GitHub readiness testing only. It does not modify the da
 - Why More Crude Will Not Solve the Diesel Squeeze
 - Rebuilding Venezuela's Oil Industry
 - TotalEnergies in Talks With Global Buyers to Reroute Yamal LNG
-- Dangote Refinery Supersizes Africa's Biggest IPO
+- New Buyers of Lukoil's International Assets Head Into the Unknown
 
 ### World Oil
 
 - Status: active
 - URL: https://worldoil.com/
 - HTTP status: 200
-- Relevant news count: 30
+- Relevant news count: 16
 - Scraping note: OK.
 
-- Oil and gas groups hail BAAJA as "most consequential" energy law in a decade
-- First Oil: Mid-term election results pose new challenge to U.S upstream sector
-- Global land rig market to tighten as Middle East, Latin America drive demand, Westwood says
-- Sinopec Geophysical orders 80,000 Sercel land nodes for China exploration
-- Barnett-Woodford emerges as major Midland basin oil target with 6,400 locations
-- Comstock, SOCAR advance $1.65-billion Haynesville partnership with framework agreement
-- INEOS’ U.S. shale ethane supply chain reaches 10-year milestone
-- SM Energy to sell South Texas assets to Caturus Energy for $950 million
-- Interoil exits Argentina conventional assets as operators continue retreat from mature basins
-- ADNOC Drilling secures five-year, $800 million contract for oilfield services
-- BP Prudhoe Bay Royalty Trust offers overriding royalty in prolific Alaska oil field
-- U.S. shale producers move to boost output as oil surges past $100
-- Continental Resources to boost U.S. oil output as crude tops $100
-- Elevating support technology to enhance energy production
-- Aberdeen port chief: North Sea oil and gas activity falling faster, port diversifying
-- Azule Energy’s Greater PAJ project advances as Fugro finishes geophysical survey
-- Amplitude Energy spuds Nestor-1 gas exploration well offshore Australia
+- Cenovus completes Athabasca Oil acquisition with C$4.3 billion in cash, 31.7 million shares
 - Sierra Leone courts frontier exploration with Shell, Eni and Marginal Energy deals
-- Shell begins water injection at Vito to boost deepwater oil recovery
+- Invictus Energy spuds Musuma-1 exploration well in Zimbabwe
+- Energy services hiring edges up in November, EWTC sees permitting reform as tailwind
+- First Oil: Mid-term election results pose new challenge to U.S upstream sector
+- Amplus Energy moves into delivery phase on KTJ FPSO project offshore Timor-Leste
 - NMC Energy taps eserv digital twin technology for North Sea decommissioning
-- Veolia launches ToroJet™ to advance produced water treatment for oil and gas
-- Water management: Water and oil do mix
-- MYCELX wins contract with Middle East producer to treat water during enhanced oil recovery
-- Shell to sell North West Shelf LNG stake to ADNOC’s XRG for $1.45 billion
-- ExxonMobil to raise Rovuma LNG stake to 50%, Papua LNG to 34% as Guyana passes 1 Bbbl
+- Shell begins water injection at Vito to boost deepwater oil recovery
+- Amplitude Energy spuds Nestor-1 gas exploration well offshore Australia
+- Ibom LNG hires Afreximbank to help raise $1.5 billion for Nigeria LNG project
+- INPEX sanctions next offshore phase of Ichthys LNG
 - DNV, Wison Engineering sign cooperation agreement on energy project assurance
-- Endurance Energy drills subsea geothermal well, demonstrates net-positive power
-- Siemens Energy selects 1-MWh battery system for hybrid offshore vessel
 - Baker Hughes wins liquefaction compression order for LNG Canada Phase 2
 - Argentina LNG reaches FID as partners commit to 12-MMtpa Vaca Muerta export project
+- Texas RRC warns of AI-fueled cyber threats to oil and gas infrastructure
+- FlytBase launches Octane platform to scale oil and gas drone programs
 
 ### Oil & Gas Journal
 
 - Status: active
 - URL: https://www.ogj.com/
 - HTTP status: 200
-- Relevant news count: 30
+- Relevant news count: 29
 - Scraping note: OK.
 
 - Phillips 66 advances Humber refinery’s gasoline-improvement project
+- BKV acquires last of SM Energy’s South Texas assets in $2 billion deal
+- Natural gas processing infrastructure
 - Oil drilling in Canada drives increase in North American rig count
-- Map with yellow line indicating proposed route of a natural gas pipeline project through North Dakota
-- WBI Energy files FERC application for Bakken East pipeline project
-- Illustration of oil and gas development. Cross section of ocean showing production platform, floating vessel, and subsea infrastructure
-- Construction activities at ExxonMobil&apos;s integrated refining and petrochemicals complex in Baytown, Tex.
 - How NV5 Digital Twins Help Oil & Gas Facilities Reduce Downtime and Improve Safety
 - Oil Prices Fall Despite Hostilities as Flows Increase
 - YPF, Eni, XRG sanction 12-million tpy Argentina LNG project
+- Map with yellow line indicating proposed route of a natural gas pipeline project through North Dakota
+- WBI Energy files FERC application for Bakken East pipeline project
+- Illustration of oil and gas development. Cross section of ocean showing production platform, floating vessel, and subsea infrastructure
 - US EPA limits state authority over water permits for energy infrastructure
 - Floating oil and gas production storage and offloading vessel in waters offshore Sengal
-- Oil &amp; Gas Journal Weekly Market Recap
-- EIA: US crude oil inventories up 3.3 million bbl
 - Oil & Gas Journal ReEnterprised
+- Construction activities at ExxonMobil&apos;s integrated refining and petrochemicals complex in Baytown, Tex.
 - An aerial nighttime view of illuminated installations and terminal operations at Bangchak Corp. Public Co. Ltd.&apos;s Phra Khanong refinery.
 - Bangchak takes Phra Khanong refinery offline in wake of fatal fire
 - Causal AI serves as essential complement to refining analytics
-- Man wearing reflective jacket and white hardhat looking at tablet with oil storage tank in background and concept drawing of digital blueprint in foreground
-- Aramco advances AI-based models to refinery planning
 - shutterstock_2537412323
 - Masirah Oil reaches TD in Block 50 well
 - Worker in yellow vest walking on offshore oil and gas platform
@@ -150,44 +133,47 @@ This dummy agent is for GitHub readiness testing only. It does not modify the da
 - Then & Now: The voyage that launched the LNG trade
 - US Federal Energy Regulatory Commission mission statement shown on smartphone in front of FERC logo on computer screen
 - FERC approves Sabine Pass LNG expansion, four other major gas projects
+- footer logo Oil & Gas Journal
 
 ### OilPrice.com
 
 - Status: active
 - URL: https://oilprice.com/rss/main
 - HTTP status: 200
-- Relevant news count: 6
+- Relevant news count: 7
 - Scraping note: OK.
 - Source note: RSS source for daily crude and geopolitics coverage.
 
-- Asia Turns to Coal as Europe Is Forced to Buy Expensive LNG
-- Europe Faces Its Toughest Winter Energy Test Since 2022
-- Trump Officials Claim U.S. Could Get $3.5B from Bizarre Lukoil Deal
-- U.S. Oil, Gas Rig Count Still Stuck in the Mud
-- Britain’s Biggest Undeveloped Oilfield Faces Fresh Delays
-- Oil Prices Tumble as Demand Fears Overshadow Hormuz Risks
+- Cyberattack Shuts Down LG Energy’s Entire Global Battery Production Network
+- How Qatar’s Latest LNG Deal Fits Into Trump’s New World Order
+- Why a Weaker OPEC Could Be Bad News for American Oil Producers
+- Tatneft Caps Fuel Sales as Ukrainian Drones Cripple Russian Supply
+- The Oil Lesson Warren Buffett Wrote in 1979
+- U.S. Diesel Prices Dip Below $5.50 for First Time Since August
+- U.S. Strikes Tanker Trying to Breach Blockade Against Iran
 
 ### Rigzone
 
 - Status: active
 - URL: https://www.rigzone.com/
 - HTTP status: 200
-- Relevant news count: 2
+- Relevant news count: 1
 - Scraping note: OK.
 - Source note: Source for drilling, output, and industry news.
 
-- China's Floating Stockpile of Iranian Oil Comes to an End
-- Gulf Coast Refinery Utilization Sets New Record
+- DOE Approves Over 15 Percent Increase in Corpus Christi LNG Volumes
 
 ### Offshore Magazine
 
 - Status: active
 - URL: https://www.offshore-mag.com/
 - HTTP status: 200
-- Relevant news count: 6
+- Relevant news count: 8
 - Scraping note: OK.
 - Source note: Source for offshore projects and upstream developments.
 
+- Amplitude Energy’s run of gas discoveries continues offshore SE Australia
+- Finder Energy and TIMOR GAP approve KTJ oil project offshore Timor-Leste
 - Senegalese government, Woodside to assess second-phase Sangomar oilfield development
 - PETRONAS, Staatsolie make fourth oil discovery on Block 52 offshore Suriname
 - Offshore spending outlook: capex projections for oil, gas, wind, and CCS
