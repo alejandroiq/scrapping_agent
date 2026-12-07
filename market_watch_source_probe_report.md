@@ -1,6 +1,6 @@
 # Market Watch Source Probe
 
-Generated: 2026-12-06 18:34 UTC
+Generated: 2026-12-07 01:45 UTC
 Lookback window: last 7 days
 
 This dummy agent is for GitHub readiness testing only. It does not modify the daily report, publish files, or send email.
@@ -14,7 +14,7 @@ This dummy agent is for GitHub readiness testing only. It does not modify the da
 | Energy Intelligence | active | 200 | 14 | OK. |
 | World Oil | active | 200 | 30 | OK. |
 | Oil & Gas Journal | active | 200 | 30 | OK. |
-| OilPrice.com | active | 200 | 5 | OK. |
+| OilPrice.com | active | 200 | 6 | OK. |
 | Rigzone | active | 200 | 2 | OK. |
 | Offshore Magazine | active | 200 | 6 | OK. |
 
@@ -83,8 +83,8 @@ This dummy agent is for GitHub readiness testing only. It does not modify the da
 
 - Oil and gas groups hail BAAJA as "most consequential" energy law in a decade
 - First Oil: Mid-term election results pose new challenge to U.S upstream sector
-- Sinopec Geophysical orders 80,000 Sercel land nodes for China exploration
 - Global land rig market to tighten as Middle East, Latin America drive demand, Westwood says
+- Sinopec Geophysical orders 80,000 Sercel land nodes for China exploration
 - Barnett-Woodford emerges as major Midland basin oil target with 6,400 locations
 - Comstock, SOCAR advance $1.65-billion Haynesville partnership with framework agreement
 - INEOS’ U.S. shale ethane supply chain reaches 10-year milestone
@@ -95,22 +95,22 @@ This dummy agent is for GitHub readiness testing only. It does not modify the da
 - U.S. shale producers move to boost output as oil surges past $100
 - Continental Resources to boost U.S. oil output as crude tops $100
 - Elevating support technology to enhance energy production
+- Aberdeen port chief: North Sea oil and gas activity falling faster, port diversifying
+- Azule Energy’s Greater PAJ project advances as Fugro finishes geophysical survey
+- Amplitude Energy spuds Nestor-1 gas exploration well offshore Australia
 - Sierra Leone courts frontier exploration with Shell, Eni and Marginal Energy deals
 - Shell begins water injection at Vito to boost deepwater oil recovery
-- Azule Energy’s Greater PAJ project advances as Fugro finishes geophysical survey
-- QatarEnergy to take 25% of Chevron-operated PEL 82 offshore Namibia
-- Eni begins drilling for Coral North FLNG offshore Mozambique, targets 2028 startup
-- Amplitude Energy spuds Nestor-1 gas exploration well offshore Australia
 - NMC Energy taps eserv digital twin technology for North Sea decommissioning
 - Veolia launches ToroJet™ to advance produced water treatment for oil and gas
 - Water management: Water and oil do mix
 - MYCELX wins contract with Middle East producer to treat water during enhanced oil recovery
-- Aberdeen port chief: North Sea oil and gas activity falling faster, port diversifying
-- ADNOC signs 10-year LNG deal with India’s Gujarat Energy
+- Shell to sell North West Shelf LNG stake to ADNOC’s XRG for $1.45 billion
+- ExxonMobil to raise Rovuma LNG stake to 50%, Papua LNG to 34% as Guyana passes 1 Bbbl
 - DNV, Wison Engineering sign cooperation agreement on energy project assurance
 - Endurance Energy drills subsea geothermal well, demonstrates net-positive power
 - Siemens Energy selects 1-MWh battery system for hybrid offshore vessel
 - Baker Hughes wins liquefaction compression order for LNG Canada Phase 2
+- Argentina LNG reaches FID as partners commit to 12-MMtpa Vaca Muerta export project
 
 ### Oil & Gas Journal
 
@@ -156,15 +156,16 @@ This dummy agent is for GitHub readiness testing only. It does not modify the da
 - Status: active
 - URL: https://oilprice.com/rss/main
 - HTTP status: 200
-- Relevant news count: 5
+- Relevant news count: 6
 - Scraping note: OK.
 - Source note: RSS source for daily crude and geopolitics coverage.
 
+- Asia Turns to Coal as Europe Is Forced to Buy Expensive LNG
+- Europe Faces Its Toughest Winter Energy Test Since 2022
 - Trump Officials Claim U.S. Could Get $3.5B from Bizarre Lukoil Deal
 - U.S. Oil, Gas Rig Count Still Stuck in the Mud
 - Britain’s Biggest Undeveloped Oilfield Faces Fresh Delays
 - Oil Prices Tumble as Demand Fears Overshadow Hormuz Risks
-- Iran Claims Three More Tankers Hit Mines in Hormuz
 
 ### Rigzone
 
