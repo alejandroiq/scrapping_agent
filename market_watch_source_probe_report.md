@@ -1,6 +1,6 @@
 # Market Watch Source Probe
 
-Generated: 2026-12-07 23:38 UTC
+Generated: 2026-12-08 10:06 UTC
 Lookback window: last 7 days
 
 This dummy agent is for GitHub readiness testing only. It does not modify the daily report, publish files, or send email.
@@ -12,11 +12,11 @@ This dummy agent is for GitHub readiness testing only. It does not modify the da
 | EIA Today in Energy | active | 200 | 10 | OK. |
 | IEA | excluded from daily report | 403 | 0 | Excluded from live daily report. Reason: Reachable source, but excluded from the live daily report because it often adds broader policy/transition coverage rather than short-cycle crude/products market signal. |
 | Energy Intelligence | active | 200 | 13 | OK. |
-| World Oil | active | 200 | 16 | OK. |
-| Oil & Gas Journal | active | 200 | 29 | OK. |
-| OilPrice.com | active | 200 | 7 | OK. |
+| World Oil | active | 200 | 30 | OK. |
+| Oil & Gas Journal | active | 200 | 28 | OK. |
+| OilPrice.com | active | 200 | 9 | OK. |
 | Rigzone | active | 200 | 1 | OK. |
-| Offshore Magazine | active | 200 | 8 | OK. |
+| Offshore Magazine | active | 200 | 7 | OK. |
 
 ## Titles By Source
 
@@ -77,53 +77,66 @@ This dummy agent is for GitHub readiness testing only. It does not modify the da
 - Status: active
 - URL: https://worldoil.com/
 - HTTP status: 200
-- Relevant news count: 16
+- Relevant news count: 30
 - Scraping note: OK.
 
-- Cenovus completes Athabasca Oil acquisition with C$4.3 billion in cash, 31.7 million shares
-- Sierra Leone courts frontier exploration with Shell, Eni and Marginal Energy deals
-- Invictus Energy spuds Musuma-1 exploration well in Zimbabwe
-- Energy services hiring edges up in November, EWTC sees permitting reform as tailwind
+- SM Energy to sell remaining South Texas assets to BKV for $2 billion
+- Chevron CEO Mike Wirth to become National Petroleum Council chair
 - First Oil: Mid-term election results pose new challenge to U.S upstream sector
-- Amplus Energy moves into delivery phase on KTJ FPSO project offshore Timor-Leste
+- Sinopec Geophysical orders 80,000 Sercel land nodes for China exploration
+- Global land rig market to tighten as Middle East, Latin America drive demand, Westwood says
+- Barnett-Woodford emerges as major Midland basin oil target with 6,400 locations
+- Comstock, SOCAR advance $1.65-billion Haynesville partnership with framework agreement
+- INEOS’ U.S. shale ethane supply chain reaches 10-year milestone
+- SM Energy to sell South Texas assets to Caturus Energy for $950 million
+- Interoil exits Argentina conventional assets as operators continue retreat from mature basins
+- ADNOC Drilling secures five-year, $800 million contract for oilfield services
+- BP Prudhoe Bay Royalty Trust offers overriding royalty in prolific Alaska oil field
+- U.S. shale producers move to boost output as oil surges past $100
+- Continental Resources to boost U.S. oil output as crude tops $100
+- Elevating support technology to enhance energy production
+- INPEX buys into Hidayah oil development offshore East Java
+- Energy NL: 2026 bid round is offshore Newfoundland’s most successful in years
+- Eni begins drilling for Coral North FLNG offshore Mozambique, targets 2028 startup
 - NMC Energy taps eserv digital twin technology for North Sea decommissioning
+- Amplus Energy moves into delivery phase on KTJ FPSO project offshore Timor-Leste
+- Sierra Leone courts frontier exploration with Shell, Eni and Marginal Energy deals
 - Shell begins water injection at Vito to boost deepwater oil recovery
 - Amplitude Energy spuds Nestor-1 gas exploration well offshore Australia
-- Ibom LNG hires Afreximbank to help raise $1.5 billion for Nigeria LNG project
-- INPEX sanctions next offshore phase of Ichthys LNG
-- DNV, Wison Engineering sign cooperation agreement on energy project assurance
-- Baker Hughes wins liquefaction compression order for LNG Canada Phase 2
+- Veolia launches ToroJet™ to advance produced water treatment for oil and gas
+- Water management: Water and oil do mix
+- MYCELX wins contract with Middle East producer to treat water during enhanced oil recovery
+- Aberdeen port chief: North Sea oil and gas activity falling faster, port diversifying
 - Argentina LNG reaches FID as partners commit to 12-MMtpa Vaca Muerta export project
-- Texas RRC warns of AI-fueled cyber threats to oil and gas infrastructure
-- FlytBase launches Octane platform to scale oil and gas drone programs
+- DNV, Wison Engineering sign cooperation agreement on energy project assurance
+- Endurance Energy drills subsea geothermal well, demonstrates net-positive power
 
 ### Oil & Gas Journal
 
 - Status: active
 - URL: https://www.ogj.com/
 - HTTP status: 200
-- Relevant news count: 29
+- Relevant news count: 28
 - Scraping note: OK.
 
 - Phillips 66 advances Humber refinery’s gasoline-improvement project
+- Insights: Can EOR unlock more shale oil?
+- Oil & Gas Journal ReEnterprised
 - BKV acquires last of SM Energy’s South Texas assets in $2 billion deal
 - Natural gas processing infrastructure
-- Oil drilling in Canada drives increase in North American rig count
-- How NV5 Digital Twins Help Oil & Gas Facilities Reduce Downtime and Improve Safety
-- Oil Prices Fall Despite Hostilities as Flows Increase
+- OGJ survey reveals an increase in global oil and gas reserves
 - YPF, Eni, XRG sanction 12-million tpy Argentina LNG project
 - Map with yellow line indicating proposed route of a natural gas pipeline project through North Dakota
 - WBI Energy files FERC application for Bakken East pipeline project
 - Illustration of oil and gas development. Cross section of ocean showing production platform, floating vessel, and subsea infrastructure
 - US EPA limits state authority over water permits for energy infrastructure
 - Floating oil and gas production storage and offloading vessel in waters offshore Sengal
-- Oil & Gas Journal ReEnterprised
 - Construction activities at ExxonMobil&apos;s integrated refining and petrochemicals complex in Baytown, Tex.
 - An aerial nighttime view of illuminated installations and terminal operations at Bangchak Corp. Public Co. Ltd.&apos;s Phra Khanong refinery.
 - Bangchak takes Phra Khanong refinery offline in wake of fatal fire
 - Causal AI serves as essential complement to refining analytics
+- Oil drilling in Canada drives increase in North American rig count
 - shutterstock_2537412323
-- Masirah Oil reaches TD in Block 50 well
 - Worker in yellow vest walking on offshore oil and gas platform
 - Map indicating location of oil and gas block offshore Indonesia
 - Outline of Angola blocks, including Block 15, where ExxonMobil will advance certain oil and gas projects.
@@ -140,17 +153,19 @@ This dummy agent is for GitHub readiness testing only. It does not modify the da
 - Status: active
 - URL: https://oilprice.com/rss/main
 - HTTP status: 200
-- Relevant news count: 7
+- Relevant news count: 9
 - Scraping note: OK.
 - Source note: RSS source for daily crude and geopolitics coverage.
 
+- Qatari LNG Tanker Ablaze After Strike in Strait of Hormuz
+- China’s Oil Imports Surge Above Pre-War Levels
+- Brent Crude Slips Below $90 as Traders Shrug Off Tanker Attacks
+- Libya’s Oil Revival Threatened by Spillover From the Ukraine War
+- Qatar LNG Squeeze to Extend into 2029
 - Cyberattack Shuts Down LG Energy’s Entire Global Battery Production Network
 - How Qatar’s Latest LNG Deal Fits Into Trump’s New World Order
 - Why a Weaker OPEC Could Be Bad News for American Oil Producers
 - Tatneft Caps Fuel Sales as Ukrainian Drones Cripple Russian Supply
-- The Oil Lesson Warren Buffett Wrote in 1979
-- U.S. Diesel Prices Dip Below $5.50 for First Time Since August
-- U.S. Strikes Tanker Trying to Breach Blockade Against Iran
 
 ### Rigzone
 
@@ -161,22 +176,21 @@ This dummy agent is for GitHub readiness testing only. It does not modify the da
 - Scraping note: OK.
 - Source note: Source for drilling, output, and industry news.
 
-- DOE Approves Over 15 Percent Increase in Corpus Christi LNG Volumes
+- Iran-Linked Gas Tankers Hit in Gulf of Oman
 
 ### Offshore Magazine
 
 - Status: active
 - URL: https://www.offshore-mag.com/
 - HTTP status: 200
-- Relevant news count: 8
+- Relevant news count: 7
 - Scraping note: OK.
 - Source note: Source for offshore projects and upstream developments.
 
+- Harbour Energy books Well-Safe rig for Calder P&A in the East Irish Sea
 - Amplitude Energy’s run of gas discoveries continues offshore SE Australia
 - Finder Energy and TIMOR GAP approve KTJ oil project offshore Timor-Leste
 - Senegalese government, Woodside to assess second-phase Sangomar oilfield development
-- PETRONAS, Staatsolie make fourth oil discovery on Block 52 offshore Suriname
 - Offshore spending outlook: capex projections for oil, gas, wind, and CCS
 - View from aft vessel approaching FLNG
-- Sarawak Shell sanctions Teja/Pepulut gas project offshore Malaysia
 - Argentina LNG offshore project reaches FID
