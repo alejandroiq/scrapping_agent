@@ -1,6 +1,6 @@
 # Market Watch Source Probe
 
-Generated: 2026-12-11 03:04 UTC
+Generated: 2026-12-12 03:04 UTC
 Lookback window: last 7 days
 
 This dummy agent is for GitHub readiness testing only. It does not modify the daily report, publish files, or send email.
@@ -11,12 +11,12 @@ This dummy agent is for GitHub readiness testing only. It does not modify the da
 |---|---:|---:|---:|---|
 | EIA Today in Energy | active | 200 | 9 | OK. |
 | IEA | excluded from daily report | 403 | 0 | Excluded from live daily report. Reason: Reachable source, but excluded from the live daily report because it often adds broader policy/transition coverage rather than short-cycle crude/products market signal. |
-| Energy Intelligence | active | 200 | 14 | OK. |
+| Energy Intelligence | active | 200 | 15 | OK. |
 | World Oil | active | 200 | 30 | OK. |
 | Oil & Gas Journal | active | 200 | 30 | OK. |
-| OilPrice.com | active | 200 | 9 | OK. |
+| OilPrice.com | active | 200 | 12 | OK. |
 | Rigzone | active | 200 | 2 | OK. |
-| Offshore Magazine | active | 200 | 11 | OK. |
+| Offshore Magazine | active | 200 | 13 | OK. |
 
 ## Titles By Source
 
@@ -54,23 +54,24 @@ This dummy agent is for GitHub readiness testing only. It does not modify the da
 - Status: active
 - URL: https://www.energyintel.com/
 - HTTP status: 200
-- Relevant news count: 14
+- Relevant news count: 15
 - Scraping note: OK.
 
-- Sinopec Says China’s Oil Demand Peaked in 2025
-- Vitol Eyes Stake in SK Innovation’s Refining, Petchem Unit
+- IEA Warns of Fragile Oil Supply Recovery as Risk Premium Unwinds
+- Grupo Carso Buys Out Lukoil's Mexican Offshore Stake
+- Barclays: E&P Spending Ramps Up as Higher Oil Loosens Grip
+- Belgium’s Fluxys to Remarket Novatek’s Zeebrugge LNG Capacity
+- Tokyo Gas Signs Brunei LNG Deal as Asian Buyers Pivot Closer to Home
+- Long-Duration Energy Storage Gains Policy Urgency
 - Refined Products Can't Keep Pace With Crude's Late 2026 Recovery
 - Iraq Races to Tighten Control and Seal Major US Oil Deals
 - IATA's 2027 Outlook Sees No Relief From High Jet Fuel Prices
-- India's November Fuel Demand Sends Mixed Signals
-- Kazakh Offshore Venture Excluded From Lukoil Assets Sale
+- Edison Set to Receive Qatari Cargo Amid Uptick in Exports
 - Petronas CEO: 'Just in time' Cannot be Asia's Energy Policy
 - A Diversified Global Energy Market Strengthens US Energy Security
 - Why More Crude Will Not Solve the Diesel Squeeze
-- New Buyers of Lukoil's International Assets Head Into the Unknown
-- Refinery Damage Prompts Russian Crude Export Jump
-- Edison Yet to Receive LNG Force Majeure Extension From Qatar
 - Saudi Arabia Widens Crude Discounts Eyeing Indian Market
+- LNG Prices Fall With Bearish Gas Hub Sentiment
 
 ### World Oil
 
@@ -82,8 +83,8 @@ This dummy agent is for GitHub readiness testing only. It does not modify the da
 
 - EWTC launches Power as a Service Committee as oilfield firms expand into power generation
 - First Oil: Mid-term election results pose new challenge to U.S upstream sector
-- Sinopec Geophysical orders 80,000 Sercel land nodes for China exploration
 - Global land rig market to tighten as Middle East, Latin America drive demand, Westwood says
+- Sinopec Geophysical orders 80,000 Sercel land nodes for China exploration
 - Barnett-Woodford emerges as major Midland basin oil target with 6,400 locations
 - Comstock, SOCAR advance $1.65-billion Haynesville partnership with framework agreement
 - INEOS’ U.S. shale ethane supply chain reaches 10-year milestone
@@ -94,7 +95,7 @@ This dummy agent is for GitHub readiness testing only. It does not modify the da
 - U.S. shale producers move to boost output as oil surges past $100
 - Continental Resources to boost U.S. oil output as crude tops $100
 - Elevating support technology to enhance energy production
-- Harbour Energy raises 2026 production guidance to 500,000 boed after record year
+- BW Energy pulls capex guidance as rig loss stalls Gabon drilling
 - Nestor-1 gas find adds supply to Amplitude's East Coast Supply Project
 - Amplus Energy moves into delivery phase on KTJ FPSO project offshore Timor-Leste
 - Shell begins water injection at Vito to boost deepwater oil recovery
@@ -105,8 +106,8 @@ This dummy agent is for GitHub readiness testing only. It does not modify the da
 - Water management: Water and oil do mix
 - MYCELX wins contract with Middle East producer to treat water during enhanced oil recovery
 - Aberdeen port chief: North Sea oil and gas activity falling faster, port diversifying
-- INPEX sanctions next offshore phase of Ichthys LNG
-- ExxonMobil to raise Rovuma LNG stake to 50%, Papua LNG to 34% as Guyana passes 1 Bbbl
+- Argentina LNG reaches FID as partners commit to 12-MMtpa Vaca Muerta export project
+- Techouse to power Golar’s fourth FLNG unit
 - DNV, Wison Engineering sign cooperation agreement on energy project assurance
 - Endurance Energy drills subsea geothermal well, demonstrates net-positive power
 - Siemens Energy selects 1-MWh battery system for hybrid offshore vessel
@@ -120,26 +121,26 @@ This dummy agent is for GitHub readiness testing only. It does not modify the da
 - Scraping note: OK.
 
 - US government watchdog calls for update of offshore oil spill regulations
+- Oil and gas drilling equipment on open acreage
+- Colorado, Wyoming oil and gas lease sale revenue falls 57%
+- Oil supply/demand balance chart
+- IEA cuts 2027 oil supply forecast as disruptions intensify
 - AI-generated image with China flag, oil barrels, an electric car charging, with a refinery and mountains in the background
 - Sinopec: China’s oil demand to post record decline in 2026
-- A daytime view of the Paradip refinery&apos;s storage, pipeline, processing, and production installations.
-- Indian Oil approves additional petrochemical integration projects for refineries
+- Crude markets ignore attacks, focus on surplus
+- YPF, Eni, XRG sanction 12-million tpy Argentina LNG project
 - AI-generated image that includes oil barrels, pumpjacks, an LNG vessel on water with a sunset background
 - Deloitte: Five trends could reshape oil and gas in 2027
 - Oil &amp; Gas Journal Weekly Market Recap
 - EIA: US crude oil inventories up 2.4 million bbl
-- Crude markets ignore attacks, focus on surplus
-- YPF, Eni, XRG sanction 12-million tpy Argentina LNG project
 - EIA: Brent to average $85/bbl in 2027 as global oil inventories build
 - A sunset view of illuminated processing and production installations at Valero&apos;s Houston refinery.
 - Valero closes deal for former LyondellBasell Houston refinery
-- BKV acquires last of SM Energy’s South Texas assets in $2 billion deal
+- A daytime view of the Paradip refinery&apos;s storage, pipeline, processing, and production installations.
+- Indian Oil approves additional petrochemical integration projects for refineries
 - Natural gas processing infrastructure
 - Oil & Gas Journal ReEnterprised
 - Construction activities at ExxonMobil&apos;s integrated refining and petrochemicals complex in Baytown, Tex.
-- An aerial nighttime view of illuminated installations and terminal operations at Bangchak Corp. Public Co. Ltd.&apos;s Phra Khanong refinery.
-- Bangchak takes Phra Khanong refinery offline in wake of fatal fire
-- Causal AI serves as essential complement to refining analytics
 - Insights: Can EOR unlock more shale oil?
 - Oil drilling in Canada drives increase in North American rig count
 - shutterstock_2537412323
@@ -155,19 +156,22 @@ This dummy agent is for GitHub readiness testing only. It does not modify the da
 - Status: active
 - URL: https://oilprice.com/rss/main
 - HTTP status: 200
-- Relevant news count: 9
+- Relevant news count: 12
 - Scraping note: OK.
 - Source note: RSS source for daily crude and geopolitics coverage.
 
-- Standard Chartered: Strategic Stockpiling Putting a Floor Under Oil in 2027
-- Five Oil Stocks to Watch as the 2027 Glut Forecasts Pile Up
-- Higher Costs Could Derail The Next U.S. LNG Expansion Wave
-- Azerbaijan Looks Beyond Oil in Its Bid to Become a Eurasian Middle Power
-- U.S. Claims Iran Has Lost $35 Billion in Oil Revenue
-- Venezuela Nears Deal to Hand Major Oilfield to Foreign Operators
-- Rystad Sees Global LNG Output Jumping 66 Million Tonnes in 2027
-- Russia’s Baltic Crude Oil Exports Rise 7.3% as Refining Slumps
-- Iran Shuts Down Public Institutions as Energy Crisis Deepens
+- The Harsh Economics Behind Venezuela’s Oil Comeback
+- U.S. Oil Drilling Inches Up Just as Prices Crash
+- Inside the New Law Designed to Unlock America’s Energy Potential
+- U.S. Oil Rig Count Inches Up Just as Prices Crash
+- China Is Past Peak Oil Demand, Top Refiner Sinopec Says
+- LNG Ships Gain an Edge as IMO Softens Net-Zero Framework
+- Iran’s Oil Trade Faces a Fresh Wave of U.S. Sanctions
+- Oil Prices Slide 7% as Peace Hopes Outrun Gulf Risks
+- Nigeria Is Selling More Oil but Still Pumping Well Short of 2 Million Bpd
+- South Africa Pitches LNG and Mineral Deals to Thaw U.S. Relations
+- IEA Tempers Forecast of 2027 Oil Glut as Supply Dips
+- Oil Prices Slide as Recovering Gulf Exports Ease Supply Fears
 
 ### Rigzone
 
@@ -178,26 +182,28 @@ This dummy agent is for GitHub readiness testing only. It does not modify the da
 - Scraping note: OK.
 - Source note: Source for drilling, output, and industry news.
 
-- What Does Fed Hike Mean for Energy Markets?
-- EIA Lowers 2026, 2027 USA Gasoline Price Forecasts
+- China Stockbuilding May Borrow Demand from 2027
+- Oil, Gas Prices See Contrasting Moves
 
 ### Offshore Magazine
 
 - Status: active
 - URL: https://www.offshore-mag.com/
 - HTTP status: 200
-- Relevant news count: 11
+- Relevant news count: 13
 - Scraping note: OK.
 - Source note: Source for offshore projects and upstream developments.
 
 - Offshore Oil &amp; Gas Executive Perspectives Special Report 2026
 - Offshore Oil & Gas Executive Perspectives Special Report 2026
+- Brunei Shell Petroleum&apos;s offshore production facilities in Brunei
+- Brunei Shell Petroleum awards five-year offshore maintenance contract
+- Offshore names its Top 5 oil and gas discoveries of the year
+- Offshore spending outlook: capex projections for oil, gas, wind, and CCS
+- Video: Offshore's Top 5 oil and gas discoveries of 2026
 - Energy island HVAC module moved to outdoor location
 - TotalEnergies and RWE merge three sites to create 5 GW wind energy hub offshore Germany
 - TotalEnergies and RWE merge three sites to create 5-GW wind energy hub offshore Germany
-- Offshore names its Top 5 oil and gas discoveries of the year
-- Offshore spending outlook: capex projections for oil, gas, wind, and CCS
-- View from aft vessel approaching FLNG
-- Video: Offshore's Top 5 oil and gas discoveries of 2026
 - Prima Energy starts up Malampaya Phase 4 gas development offshore the Philippines
+- View from aft vessel approaching FLNG
 - Argentina LNG offshore project reaches FID
