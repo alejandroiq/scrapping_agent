@@ -1,6 +1,6 @@
 # Market Watch Source Probe
 
-Generated: 2026-12-12 03:04 UTC
+Generated: 2026-12-13 01:50 UTC
 Lookback window: last 7 days
 
 This dummy agent is for GitHub readiness testing only. It does not modify the daily report, publish files, or send email.
@@ -14,8 +14,8 @@ This dummy agent is for GitHub readiness testing only. It does not modify the da
 | Energy Intelligence | active | 200 | 15 | OK. |
 | World Oil | active | 200 | 30 | OK. |
 | Oil & Gas Journal | active | 200 | 30 | OK. |
-| OilPrice.com | active | 200 | 12 | OK. |
-| Rigzone | active | 200 | 2 | OK. |
+| OilPrice.com | active | 200 | 10 | OK. |
+| Rigzone | active | 200 | 3 | OK. |
 | Offshore Magazine | active | 200 | 13 | OK. |
 
 ## Titles By Source
@@ -83,8 +83,8 @@ This dummy agent is for GitHub readiness testing only. It does not modify the da
 
 - EWTC launches Power as a Service Committee as oilfield firms expand into power generation
 - First Oil: Mid-term election results pose new challenge to U.S upstream sector
-- Global land rig market to tighten as Middle East, Latin America drive demand, Westwood says
 - Sinopec Geophysical orders 80,000 Sercel land nodes for China exploration
+- Global land rig market to tighten as Middle East, Latin America drive demand, Westwood says
 - Barnett-Woodford emerges as major Midland basin oil target with 6,400 locations
 - Comstock, SOCAR advance $1.65-billion Haynesville partnership with framework agreement
 - INEOS’ U.S. shale ethane supply chain reaches 10-year milestone
@@ -95,22 +95,22 @@ This dummy agent is for GitHub readiness testing only. It does not modify the da
 - U.S. shale producers move to boost output as oil surges past $100
 - Continental Resources to boost U.S. oil output as crude tops $100
 - Elevating support technology to enhance energy production
-- BW Energy pulls capex guidance as rig loss stalls Gabon drilling
-- Nestor-1 gas find adds supply to Amplitude's East Coast Supply Project
-- Amplus Energy moves into delivery phase on KTJ FPSO project offshore Timor-Leste
 - Shell begins water injection at Vito to boost deepwater oil recovery
 - Sierra Leone courts frontier exploration with Shell, Eni and Marginal Energy deals
 - Amplitude Energy spuds Nestor-1 gas exploration well offshore Australia
+- Nestor-1 gas find adds supply to Amplitude's East Coast Supply Project
+- Amplus Energy moves into delivery phase on KTJ FPSO project offshore Timor-Leste
 - NMC Energy taps eserv digital twin technology for North Sea decommissioning
 - Veolia launches ToroJet™ to advance produced water treatment for oil and gas
 - Water management: Water and oil do mix
 - MYCELX wins contract with Middle East producer to treat water during enhanced oil recovery
 - Aberdeen port chief: North Sea oil and gas activity falling faster, port diversifying
-- Argentina LNG reaches FID as partners commit to 12-MMtpa Vaca Muerta export project
-- Techouse to power Golar’s fourth FLNG unit
+- INPEX sanctions next offshore phase of Ichthys LNG
 - DNV, Wison Engineering sign cooperation agreement on energy project assurance
 - Endurance Energy drills subsea geothermal well, demonstrates net-positive power
 - Siemens Energy selects 1-MWh battery system for hybrid offshore vessel
+- Baker Hughes wins liquefaction compression order for LNG Canada Phase 2
+- Argentina LNG reaches FID as partners commit to 12-MMtpa Vaca Muerta export project
 
 ### Oil & Gas Journal
 
@@ -156,10 +156,11 @@ This dummy agent is for GitHub readiness testing only. It does not modify the da
 - Status: active
 - URL: https://oilprice.com/rss/main
 - HTTP status: 200
-- Relevant news count: 12
+- Relevant news count: 10
 - Scraping note: OK.
 - Source note: RSS source for daily crude and geopolitics coverage.
 
+- Spain’s Shift to the Right Could Transform Its Energy Future
 - The Harsh Economics Behind Venezuela’s Oil Comeback
 - U.S. Oil Drilling Inches Up Just as Prices Crash
 - Inside the New Law Designed to Unlock America’s Energy Potential
@@ -169,21 +170,19 @@ This dummy agent is for GitHub readiness testing only. It does not modify the da
 - Iran’s Oil Trade Faces a Fresh Wave of U.S. Sanctions
 - Oil Prices Slide 7% as Peace Hopes Outrun Gulf Risks
 - Nigeria Is Selling More Oil but Still Pumping Well Short of 2 Million Bpd
-- South Africa Pitches LNG and Mineral Deals to Thaw U.S. Relations
-- IEA Tempers Forecast of 2027 Oil Glut as Supply Dips
-- Oil Prices Slide as Recovering Gulf Exports Ease Supply Fears
 
 ### Rigzone
 
 - Status: active
 - URL: https://www.rigzone.com/
 - HTTP status: 200
-- Relevant news count: 2
+- Relevant news count: 3
 - Scraping note: OK.
 - Source note: Source for drilling, output, and industry news.
 
 - China Stockbuilding May Borrow Demand from 2027
 - Oil, Gas Prices See Contrasting Moves
+- IEA Sees Russian Refining at Decades Low
 
 ### Offshore Magazine
 
