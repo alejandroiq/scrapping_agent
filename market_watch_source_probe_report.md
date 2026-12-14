@@ -1,6 +1,6 @@
 # Market Watch Source Probe
 
-Generated: 2026-12-13 01:50 UTC
+Generated: 2026-12-14 01:36 UTC
 Lookback window: last 7 days
 
 This dummy agent is for GitHub readiness testing only. It does not modify the daily report, publish files, or send email.
@@ -83,8 +83,9 @@ This dummy agent is for GitHub readiness testing only. It does not modify the da
 
 - EWTC launches Power as a Service Committee as oilfield firms expand into power generation
 - First Oil: Mid-term election results pose new challenge to U.S upstream sector
-- Sinopec Geophysical orders 80,000 Sercel land nodes for China exploration
 - Global land rig market to tighten as Middle East, Latin America drive demand, Westwood says
+- Sinopec Geophysical orders 80,000 Sercel land nodes for China exploration
+- Gabon awards Mounda gas block to OilServ subsidiary to feed six power plants
 - Barnett-Woodford emerges as major Midland basin oil target with 6,400 locations
 - Comstock, SOCAR advance $1.65-billion Haynesville partnership with framework agreement
 - INEOS’ U.S. shale ethane supply chain reaches 10-year milestone
@@ -95,12 +96,14 @@ This dummy agent is for GitHub readiness testing only. It does not modify the da
 - U.S. shale producers move to boost output as oil surges past $100
 - Continental Resources to boost U.S. oil output as crude tops $100
 - Elevating support technology to enhance energy production
+- Energy NL: 2026 bid round is offshore Newfoundland’s most successful in years
+- Eni begins drilling for Coral North FLNG offshore Mozambique, targets 2028 startup
+- NMC Energy taps eserv digital twin technology for North Sea decommissioning
+- Nestor-1 gas find adds supply to Amplitude's East Coast Supply Project
+- Amplus Energy moves into delivery phase on KTJ FPSO project offshore Timor-Leste
 - Shell begins water injection at Vito to boost deepwater oil recovery
 - Sierra Leone courts frontier exploration with Shell, Eni and Marginal Energy deals
 - Amplitude Energy spuds Nestor-1 gas exploration well offshore Australia
-- Nestor-1 gas find adds supply to Amplitude's East Coast Supply Project
-- Amplus Energy moves into delivery phase on KTJ FPSO project offshore Timor-Leste
-- NMC Energy taps eserv digital twin technology for North Sea decommissioning
 - Veolia launches ToroJet™ to advance produced water treatment for oil and gas
 - Water management: Water and oil do mix
 - MYCELX wins contract with Middle East producer to treat water during enhanced oil recovery
@@ -108,9 +111,6 @@ This dummy agent is for GitHub readiness testing only. It does not modify the da
 - INPEX sanctions next offshore phase of Ichthys LNG
 - DNV, Wison Engineering sign cooperation agreement on energy project assurance
 - Endurance Energy drills subsea geothermal well, demonstrates net-positive power
-- Siemens Energy selects 1-MWh battery system for hybrid offshore vessel
-- Baker Hughes wins liquefaction compression order for LNG Canada Phase 2
-- Argentina LNG reaches FID as partners commit to 12-MMtpa Vaca Muerta export project
 
 ### Oil & Gas Journal
 
@@ -160,6 +160,9 @@ This dummy agent is for GitHub readiness testing only. It does not modify the da
 - Scraping note: OK.
 - Source note: RSS source for daily crude and geopolitics coverage.
 
+- Europe’s Energy Crisis Forces a Return to Fossil Fuels
+- Britain’s Energy Storage Push Risks Deepening Dependence on China
+- Germany’s Renewable Energy Boom Enters a Critical New Phase
 - Spain’s Shift to the Right Could Transform Its Energy Future
 - The Harsh Economics Behind Venezuela’s Oil Comeback
 - U.S. Oil Drilling Inches Up Just as Prices Crash
@@ -167,9 +170,6 @@ This dummy agent is for GitHub readiness testing only. It does not modify the da
 - U.S. Oil Rig Count Inches Up Just as Prices Crash
 - China Is Past Peak Oil Demand, Top Refiner Sinopec Says
 - LNG Ships Gain an Edge as IMO Softens Net-Zero Framework
-- Iran’s Oil Trade Faces a Fresh Wave of U.S. Sanctions
-- Oil Prices Slide 7% as Peace Hopes Outrun Gulf Risks
-- Nigeria Is Selling More Oil but Still Pumping Well Short of 2 Million Bpd
 
 ### Rigzone
 
@@ -197,7 +197,7 @@ This dummy agent is for GitHub readiness testing only. It does not modify the da
 - Offshore Oil & Gas Executive Perspectives Special Report 2026
 - Brunei Shell Petroleum&apos;s offshore production facilities in Brunei
 - Brunei Shell Petroleum awards five-year offshore maintenance contract
-- Offshore names its Top 5 oil and gas discoveries of the year
+- Brazil’s pre-salt boom makes it the world’s largest offshore oil producer
 - Offshore spending outlook: capex projections for oil, gas, wind, and CCS
 - Video: Offshore's Top 5 oil and gas discoveries of 2026
 - Energy island HVAC module moved to outdoor location
