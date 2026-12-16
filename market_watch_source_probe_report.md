@@ -1,6 +1,6 @@
 # Market Watch Source Probe
 
-Generated: 2026-12-16 04:40 UTC
+Generated: 2026-12-16 19:48 UTC
 Lookback window: last 7 days
 
 This dummy agent is for GitHub readiness testing only. It does not modify the daily report, publish files, or send email.
@@ -11,11 +11,11 @@ This dummy agent is for GitHub readiness testing only. It does not modify the da
 |---|---:|---:|---:|---|
 | EIA Today in Energy | active | 200 | 9 | OK. |
 | IEA | excluded from daily report | 403 | 0 | Excluded from live daily report. Reason: Reachable source, but excluded from the live daily report because it often adds broader policy/transition coverage rather than short-cycle crude/products market signal. |
-| Energy Intelligence | active | 200 | 12 | OK. |
+| Energy Intelligence | active | 200 | 15 | OK. |
 | World Oil | active | 200 | 30 | OK. |
 | Oil & Gas Journal | active | 200 | 30 | OK. |
-| OilPrice.com | active | 200 | 9 | OK. |
-| Rigzone | active | 200 | 2 | OK. |
+| OilPrice.com | active | 200 | 10 | OK. |
+| Rigzone | active | 200 | 1 | OK. |
 | Offshore Magazine | active | 200 | 10 | OK. |
 
 ## Titles By Source
@@ -54,18 +54,21 @@ This dummy agent is for GitHub readiness testing only. It does not modify the da
 - Status: active
 - URL: https://www.energyintel.com/
 - HTTP status: 200
-- Relevant news count: 12
+- Relevant news count: 15
 - Scraping note: OK.
 
 - QatarEnergy May Spread LNG Supply Cuts Across Buyers
-- PetroChina Signs Up for Venture Global LNG Volumes
-- Oil Speculators Turn Increasingly Bearish on 2027 Outlook
-- Refined Products Can't Keep Pace With Crude's Late 2026 Recovery
-- Western Canada Attracts Another Trio of LNG Export Proposals
+- Hormuz Crude Flows Slump as Iran Ups Attacks
+- Japan Ties LNG Project Finance to Emergency Supplies
+- Eni Secures Gas for French Market via Equinor Supply Deal
 - QatarEnergy, Adnoc Tap US LNG in Resilience Play
-- India's City Gas Growth Depends on LNG Prices, Alternative Fuels
+- Syria’s Oil Reboot Faces Critical Phase
 - Opec-Plus: Output Eases in November But Poised for Strong Q4
 - Demand: Restocking Expected to Buoy Crude Purchases in 2027
+- Inventories: Oil at Sea Remains Near Record Levels, Signals Rising Supply
+- IEA Warns of Fragile Oil Supply Recovery as Risk Premium Unwinds
+- Greece’s Aktor LNG Sees Opportunity in Russian Gas Phaseout
+- Greek LNG Player Eyes Growth After EU Bans Russian Gas
 - Petronas CEO: 'Just in time' Cannot be Asia's Energy Policy
 - Annual Outlook: What to Watch in Oil in 2027
 - A Diversified Global Energy Market Strengthens US Energy Security
@@ -94,8 +97,9 @@ This dummy agent is for GitHub readiness testing only. It does not modify the da
 - U.S. shale producers move to boost output as oil surges past $100
 - Continental Resources to boost U.S. oil output as crude tops $100
 - Elevating support technology to enhance energy production
-- Aquaterra Energy moves to management ownership with HSBC backing
+- Eni begins drilling for Coral North FLNG offshore Mozambique, targets 2028 startup
 - Shell begins water injection at Vito to boost deepwater oil recovery
+- Golar refinances FLNG Hilli for $960 million, extends maturity to 2038
 - SLB OneSubsea to supply 55 km of umbilicals for ExxonMobil's Longtail development
 - Sierra Leone courts frontier exploration with Shell, Eni and Marginal Energy deals
 - Amplitude Energy spuds Nestor-1 gas exploration well offshore Australia
@@ -104,10 +108,9 @@ This dummy agent is for GitHub readiness testing only. It does not modify the da
 - Water management: Water and oil do mix
 - MYCELX wins contract with Middle East producer to treat water during enhanced oil recovery
 - Aberdeen port chief: North Sea oil and gas activity falling faster, port diversifying
-- Argentina LNG reaches FID as partners commit to 12-MMtpa Vaca Muerta export project
-- Ibom LNG hires Afreximbank to help raise $1.5 billion for Nigeria LNG project
+- Shell to sell North West Shelf LNG stake to ADNOC’s XRG for $1.45 billion
+- Techouse to power Golar’s fourth FLNG unit
 - DNV, Wison Engineering sign cooperation agreement on energy project assurance
-- Endurance Energy drills subsea geothermal well, demonstrates net-positive power
 
 ### Oil & Gas Journal
 
@@ -153,31 +156,31 @@ This dummy agent is for GitHub readiness testing only. It does not modify the da
 - Status: active
 - URL: https://oilprice.com/rss/main
 - HTTP status: 200
-- Relevant news count: 9
+- Relevant news count: 10
 - Scraping note: OK.
 - Source note: RSS source for daily crude and geopolitics coverage.
 
-- Soaring LNG Prices Are Forcing South Korea to Rethink Its Coal Exit
-- US Crude Oil Inventories Drop Despite Expected Build
-- Russian Crude at Sea Hits Record 155 Million Barrels
-- Mild Weather and U.S. LNG Send European Gas Prices Tumbling
-- UK Hits Russia With New Sanctions Over Energy Cyberattack
-- China’s Massive Oil Stock Build May Not Be Sustainable
-- Brent Buckles Under the Weight of 2027 Oversupply Fears
-- Qatar Restarts All Undamaged LNG Production Units
-- Energy and Tech Deals Drive Eurasian Investment Push at Miami G20
+- Dallas Fed: America's Oil Patch Is No Longer Chasing Higher Prices
+- Argentina's Shale Boom Leaves Its Refineries Short of Heavy Crude
+- Canadian Oil and Gas M&A Hits Highest Level Since 2014
+- US Oil Inventory Rise Falters
+- India’s Crude Oil Imports Slump 16% to Three-Month Low
+- Rebounding Gulf Exports Keep Oil Prices Near 4-Month Low
+- High LNG Prices Keep Asia Hooked on Coal
+- Asian Coal Prices Hit Three-Year High as China’s Cold Snap Boosts Demand
+- Goldman Sachs Predicts Global Energy Investment Boom After Hormuz Crisis
+- Russia Finds New Buyers for Diesel Rejected by the U.S.
 
 ### Rigzone
 
 - Status: active
 - URL: https://www.rigzone.com/
 - HTTP status: 200
-- Relevant news count: 2
+- Relevant news count: 1
 - Scraping note: OK.
 - Source note: Source for drilling, output, and industry news.
 
-- USA to Take Bigger Slice of Crude Oil Output Pie in 2026
-- November Sees Biggest Ever Monthly Oil Price Drop
+- USA, Mideast Oil States Discuss Unlocking Sanctioned Tankers
 
 ### Offshore Magazine
 
