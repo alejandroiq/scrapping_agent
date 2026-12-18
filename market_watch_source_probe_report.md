@@ -1,6 +1,6 @@
 # Market Watch Source Probe
 
-Generated: 2026-12-17 23:22 UTC
+Generated: 2026-12-18 04:18 UTC
 Lookback window: last 7 days
 
 This dummy agent is for GitHub readiness testing only. It does not modify the daily report, publish files, or send email.
@@ -12,11 +12,11 @@ This dummy agent is for GitHub readiness testing only. It does not modify the da
 | EIA Today in Energy | active | 200 | 9 | OK. |
 | IEA | excluded from daily report | 403 | 0 | Excluded from live daily report. Reason: Reachable source, but excluded from the live daily report because it often adds broader policy/transition coverage rather than short-cycle crude/products market signal. |
 | Energy Intelligence | active | 200 | 14 | OK. |
-| World Oil | active | 200 | 16 | OK. |
+| World Oil | active | 200 | 30 | OK. |
 | Oil & Gas Journal | active | 200 | 30 | OK. |
-| OilPrice.com | active | 200 | 4 | OK. |
+| OilPrice.com | active | 200 | 5 | OK. |
 | Rigzone | active | 200 | 2 | OK. |
-| Offshore Magazine | active | 200 | 14 | OK. |
+| Offshore Magazine | active | 200 | 13 | OK. |
 
 ## Titles By Source
 
@@ -60,8 +60,8 @@ This dummy agent is for GitHub readiness testing only. It does not modify the da
 - Exxon-Led Partners Green-Light Long-Delayed Papua LNG Project
 - Mideast Refinery Repairs Advance, Constraints Remain
 - Europe's Jet, Diesel Imports Hit Mideast War High
-- India's City Gas Growth Depends on LNG Prices, Alternative Fuels
-- Russian Oil Output to Fall 3% in 2026 as War Takes Toll
+- Africa's Refining Push Could Squeeze Out Capacity Elsewhere
+- Latest Deal For Lukoil's Foreign Assets Raises More Questions
 - Shift in Qatar's LNG Supply Strategy, Risk Appetite Boost Flows
 - Crude Markets Well Supplied for Now, But Product Concerns Linger
 - Greece’s Aktor LNG Sees Opportunity in Russian Gas Phaseout
@@ -77,25 +77,39 @@ This dummy agent is for GitHub readiness testing only. It does not modify the da
 - Status: active
 - URL: https://worldoil.com/
 - HTTP status: 200
-- Relevant news count: 16
+- Relevant news count: 30
 - Scraping note: OK.
 
 - ExxonMobil, TotalEnergies take FID on $14-billion Papua LNG project
 - Golar refinances FLNG Hilli for $960 million, extends maturity to 2038
 - First Oil: Mid-term election results pose new challenge to U.S upstream sector
 - Gabon awards Mounda gas block to OilServ subsidiary to feed six power plants
-- Finder taps AGR for well engineering on Timor-Leste's KTJ oil development
+- Sinopec Geophysical orders 80,000 Sercel land nodes for China exploration
+- Global land rig market to tighten as Middle East, Latin America drive demand, Westwood says
+- Barnett-Woodford emerges as major Midland basin oil target with 6,400 locations
+- Comstock, SOCAR advance $1.65-billion Haynesville partnership with framework agreement
+- INEOS’ U.S. shale ethane supply chain reaches 10-year milestone
+- SM Energy to sell South Texas assets to Caturus Energy for $950 million
+- Interoil exits Argentina conventional assets as operators continue retreat from mature basins
+- ADNOC Drilling secures five-year, $800 million contract for oilfield services
+- BP Prudhoe Bay Royalty Trust offers overriding royalty in prolific Alaska oil field
+- U.S. shale producers move to boost output as oil surges past $100
+- Continental Resources to boost U.S. oil output as crude tops $100
+- Elevating support technology to enhance energy production
+- Amplus Energy moves into delivery phase on KTJ FPSO project offshore Timor-Leste
 - Shell begins water injection at Vito to boost deepwater oil recovery
-- Amplitude Energy spuds Nestor-1 gas exploration well offshore Australia
+- QatarEnergy to take 25% of Chevron-operated PEL 82 offshore Namibia
+- Harbour Energy raises 2026 production guidance to 500,000 boed after record year
 - Masirah Oil starts production from new well at Oman's Yumna field
 - SLB OneSubsea to supply 55 km of umbilicals for ExxonMobil's Longtail development
 - Sierra Leone courts frontier exploration with Shell, Eni and Marginal Energy deals
+- Amplitude Energy spuds Nestor-1 gas exploration well offshore Australia
 - NMC Energy taps eserv digital twin technology for North Sea decommissioning
-- Ibom LNG hires Afreximbank to help raise $1.5 billion for Nigeria LNG project
-- Venture Global signs 20-year LNG supply deal with PetroChina
-- DNV, Wison Engineering sign cooperation agreement on energy project assurance
-- Texas RRC warns of AI-fueled cyber threats to oil and gas infrastructure
-- FlytBase launches Octane platform to scale oil and gas drone programs
+- Veolia launches ToroJet™ to advance produced water treatment for oil and gas
+- Water management: Water and oil do mix
+- MYCELX wins contract with Middle East producer to treat water during enhanced oil recovery
+- Aberdeen port chief: North Sea oil and gas activity falling faster, port diversifying
+- INPEX sanctions next offshore phase of Ichthys LNG
 
 ### Oil & Gas Journal
 
@@ -141,10 +155,11 @@ This dummy agent is for GitHub readiness testing only. It does not modify the da
 - Status: active
 - URL: https://oilprice.com/rss/main
 - HTTP status: 200
-- Relevant news count: 4
+- Relevant news count: 5
 - Scraping note: OK.
 - Source note: RSS source for daily crude and geopolitics coverage.
 
+- Oil's Wildest Trading Days of 2026
 - Britain’s Five-Day Gas Buffer Leaves It Exposed to a Winter Energy Shock
 - America’s AI Ambitions Depend on Winning the Nuclear Energy Race
 - EU Targets 735 Shadow Fleet Vessels in New Russia Sanctions Package
@@ -167,10 +182,11 @@ This dummy agent is for GitHub readiness testing only. It does not modify the da
 - Status: active
 - URL: https://www.offshore-mag.com/
 - HTTP status: 200
-- Relevant news count: 14
+- Relevant news count: 13
 - Scraping note: OK.
 - Source note: Source for offshore projects and upstream developments.
 
+- Subsea7, Kistos and ABB advance North Sea energy projects
 - Wood wins $68-million O&amp;M contract for Spirit Energy&apos;s Morecambe Hub
 - Wood wins $68-million O&M contract for Spirit Energy's Morecambe Hub
 - Map showing the Papua LNG development
@@ -183,5 +199,3 @@ This dummy agent is for GitHub readiness testing only. It does not modify the da
 - View from aft vessel approaching FLNG
 - ScottishPower Renewables and Abu Dhabi Future Energy Company PJSC &ndash; Masdar have delivered the first power from the East Anglia THREE offshore wind farm in the southern North Sea to the UK grid.
 - Energy island HVAC module moved to outdoor location
-- TotalEnergies and RWE merge three sites to create 5 GW wind energy hub offshore Germany
-- TotalEnergies and RWE merge three sites to create 5-GW wind energy hub offshore Germany
