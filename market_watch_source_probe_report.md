@@ -1,6 +1,6 @@
 # Market Watch Source Probe
 
-Generated: 2026-12-18 04:18 UTC
+Generated: 2026-12-18 16:05 UTC
 Lookback window: last 7 days
 
 This dummy agent is for GitHub readiness testing only. It does not modify the daily report, publish files, or send email.
@@ -11,11 +11,11 @@ This dummy agent is for GitHub readiness testing only. It does not modify the da
 |---|---:|---:|---:|---|
 | EIA Today in Energy | active | 200 | 9 | OK. |
 | IEA | excluded from daily report | 403 | 0 | Excluded from live daily report. Reason: Reachable source, but excluded from the live daily report because it often adds broader policy/transition coverage rather than short-cycle crude/products market signal. |
-| Energy Intelligence | active | 200 | 14 | OK. |
-| World Oil | active | 200 | 30 | OK. |
+| Energy Intelligence | active | 200 | 12 | OK. |
+| World Oil | active | 200 | 16 | OK. |
 | Oil & Gas Journal | active | 200 | 30 | OK. |
-| OilPrice.com | active | 200 | 5 | OK. |
-| Rigzone | active | 200 | 2 | OK. |
+| OilPrice.com | active | 200 | 11 | OK. |
+| Rigzone | active | 200 | 3 | OK. |
 | Offshore Magazine | active | 200 | 13 | OK. |
 
 ## Titles By Source
@@ -54,7 +54,7 @@ This dummy agent is for GitHub readiness testing only. It does not modify the da
 - Status: active
 - URL: https://www.energyintel.com/
 - HTTP status: 200
-- Relevant news count: 14
+- Relevant news count: 12
 - Scraping note: OK.
 
 - Exxon-Led Partners Green-Light Long-Delayed Papua LNG Project
@@ -68,48 +68,32 @@ This dummy agent is for GitHub readiness testing only. It does not modify the da
 - Greek LNG Player Eyes Growth After EU Bans Russian Gas
 - Petronas CEO: 'Just in time' Cannot be Asia's Energy Policy
 - Annual Outlook: What to Watch in Oil in 2027
-- A Diversified Global Energy Market Strengthens US Energy Security
 - QatarEnergy May Spread LNG Supply Cuts Across Buyers
-- Western Canada Attracts Another Trio of LNG Export Proposals
 
 ### World Oil
 
 - Status: active
 - URL: https://worldoil.com/
 - HTTP status: 200
-- Relevant news count: 30
+- Relevant news count: 16
 - Scraping note: OK.
 
 - ExxonMobil, TotalEnergies take FID on $14-billion Papua LNG project
 - Golar refinances FLNG Hilli for $960 million, extends maturity to 2038
 - First Oil: Mid-term election results pose new challenge to U.S upstream sector
 - Gabon awards Mounda gas block to OilServ subsidiary to feed six power plants
-- Sinopec Geophysical orders 80,000 Sercel land nodes for China exploration
-- Global land rig market to tighten as Middle East, Latin America drive demand, Westwood says
-- Barnett-Woodford emerges as major Midland basin oil target with 6,400 locations
-- Comstock, SOCAR advance $1.65-billion Haynesville partnership with framework agreement
-- INEOS’ U.S. shale ethane supply chain reaches 10-year milestone
-- SM Energy to sell South Texas assets to Caturus Energy for $950 million
-- Interoil exits Argentina conventional assets as operators continue retreat from mature basins
-- ADNOC Drilling secures five-year, $800 million contract for oilfield services
-- BP Prudhoe Bay Royalty Trust offers overriding royalty in prolific Alaska oil field
-- U.S. shale producers move to boost output as oil surges past $100
-- Continental Resources to boost U.S. oil output as crude tops $100
-- Elevating support technology to enhance energy production
-- Amplus Energy moves into delivery phase on KTJ FPSO project offshore Timor-Leste
-- Shell begins water injection at Vito to boost deepwater oil recovery
-- QatarEnergy to take 25% of Chevron-operated PEL 82 offshore Namibia
-- Harbour Energy raises 2026 production guidance to 500,000 boed after record year
+- Azule Energy’s Greater PAJ project advances as Fugro finishes geophysical survey
+- NMC Energy taps eserv digital twin technology for North Sea decommissioning
 - Masirah Oil starts production from new well at Oman's Yumna field
+- Shell begins water injection at Vito to boost deepwater oil recovery
 - SLB OneSubsea to supply 55 km of umbilicals for ExxonMobil's Longtail development
 - Sierra Leone courts frontier exploration with Shell, Eni and Marginal Energy deals
 - Amplitude Energy spuds Nestor-1 gas exploration well offshore Australia
-- NMC Energy taps eserv digital twin technology for North Sea decommissioning
-- Veolia launches ToroJet™ to advance produced water treatment for oil and gas
-- Water management: Water and oil do mix
-- MYCELX wins contract with Middle East producer to treat water during enhanced oil recovery
-- Aberdeen port chief: North Sea oil and gas activity falling faster, port diversifying
-- INPEX sanctions next offshore phase of Ichthys LNG
+- Ibom LNG hires Afreximbank to help raise $1.5 billion for Nigeria LNG project
+- DNV, Wison Engineering sign cooperation agreement on energy project assurance
+- Venture Global signs 20-year LNG supply deal with PetroChina
+- Texas RRC warns of AI-fueled cyber threats to oil and gas infrastructure
+- FlytBase launches Octane platform to scale oil and gas drone programs
 
 ### Oil & Gas Journal
 
@@ -122,6 +106,8 @@ This dummy agent is for GitHub readiness testing only. It does not modify the da
 - Oil prices rise on renewed tanker attacks
 - Serica Energy to acquire bp North Sea business for up to $3.6 billion
 - Phillips 66 boosts 2027 spending for pipeline, refining works
+- Construction work on natural gas liquefaction infrastructure including multiple yellow construction cranes.
+- NextDecade, TotalEnergies to jointly develop new LNG trains in Texas
 - Processing and production installations at SOCAR&apos;s existing Heydar Aliyev oil refinery in Baku.
 - SOCAR taps Fluor to support Baku refinery replacement project
 - EU expands sanctions on Russian energy sector, shadow fleet
@@ -147,35 +133,40 @@ This dummy agent is for GitHub readiness testing only. It does not modify the da
 - Insights: Can EOR unlock more shale oil?
 - Oil & Gas Journal ReEnterprised
 - Oil drilling in Canada drives increase in North American rig count
-- shutterstock_2537412323
-- Papua LNG project asset locations on Papua New Guinea map.
 
 ### OilPrice.com
 
 - Status: active
 - URL: https://oilprice.com/rss/main
 - HTTP status: 200
-- Relevant news count: 5
+- Relevant news count: 11
 - Scraping note: OK.
 - Source note: RSS source for daily crude and geopolitics coverage.
 
+- Angola’s Oil Production Dips Below Government Target
+- Why Cheaper Oil Won’t Bring Down Your Electricity Bill
+- China and India Want Escape Clauses in 2027 Gulf Oil Contracts
+- Tanker Attacks Put Iraq’s Oil Lifeline in the Crosshairs
+- Oil Prices Surge Above $80 as Iran Strikes Eight Tankers
+- TotalEnergies Bets on U.S. LNG Exports with Rio Grande Expansion
+- China-Bound Tankers Carrying 1.3 Million Barrels of Venezuelan Oil Make U-Turn
+- Goldman Sachs Warns of Prolonged Pain for Oil Shippers
+- Why Oil Prices Could Remain Stubbornly High in 2027
+- Oil Prices Set for 5% Weekly Gain as Iran Escalates Tanker Attacks
 - Oil's Wildest Trading Days of 2026
-- Britain’s Five-Day Gas Buffer Leaves It Exposed to a Winter Energy Shock
-- America’s AI Ambitions Depend on Winning the Nuclear Energy Race
-- EU Targets 735 Shadow Fleet Vessels in New Russia Sanctions Package
-- IEA: India's Coal Demand to Top 1.6 Billion Tons by 2031
 
 ### Rigzone
 
 - Status: active
 - URL: https://www.rigzone.com/
 - HTTP status: 200
-- Relevant news count: 2
+- Relevant news count: 3
 - Scraping note: OK.
 - Source note: Source for drilling, output, and industry news.
 
-- Iran Widens Tanker Attacks
-- Recovering Refinery Throughput to Boost Brent Demand
+- Analysts Look at Oil, Gas Price Divergence
+- Global Oil Imports at Record High on Gulf Flows
+- USA Crude Oil Stocks Drop Over 2MM Barrels Week on Week
 
 ### Offshore Magazine
 
