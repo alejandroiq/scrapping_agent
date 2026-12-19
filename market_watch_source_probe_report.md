@@ -1,6 +1,6 @@
 # Market Watch Source Probe
 
-Generated: 2026-12-19 04:13 UTC
+Generated: 2026-12-19 15:23 UTC
 Lookback window: last 7 days
 
 This dummy agent is for GitHub readiness testing only. It does not modify the daily report, publish files, or send email.
@@ -86,19 +86,19 @@ This dummy agent is for GitHub readiness testing only. It does not modify the da
 - Continental Resources to boost U.S. oil output as crude tops $100
 - Elevating support technology to enhance energy production
 - Sierra Leone courts frontier exploration with Shell, Eni and Marginal Energy deals
-- SLB OneSubsea to supply 55 km of umbilicals for ExxonMobil's Longtail development
-- QatarEnergy to take 25% of Chevron-operated PEL 82 offshore Namibia
 - Harbour Energy raises 2026 production guidance to 500,000 boed after record year
 - Masirah Oil starts production from new well at Oman's Yumna field
 - Shell begins water injection at Vito to boost deepwater oil recovery
+- SLB OneSubsea to supply 55 km of umbilicals for ExxonMobil's Longtail development
 - NMC Energy taps eserv digital twin technology for North Sea decommissioning
 - Veolia launches ToroJet™ to advance produced water treatment for oil and gas
 - Water management: Water and oil do mix
 - MYCELX wins contract with Middle East producer to treat water during enhanced oil recovery
 - Aberdeen port chief: North Sea oil and gas activity falling faster, port diversifying
-- Baker Hughes wins liquefaction compression order for LNG Canada Phase 2
+- Venture Global signs 20-year LNG supply deal with PetroChina
 - DNV, Wison Engineering sign cooperation agreement on energy project assurance
 - Endurance Energy drills subsea geothermal well, demonstrates net-positive power
+- Siemens Energy selects 1-MWh battery system for hybrid offshore vessel
 
 ### Oil & Gas Journal
 
