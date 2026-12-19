@@ -1,6 +1,6 @@
 # Market Watch Source Probe
 
-Generated: 2026-12-18 23:24 UTC
+Generated: 2026-12-19 04:13 UTC
 Lookback window: last 7 days
 
 This dummy agent is for GitHub readiness testing only. It does not modify the daily report, publish files, or send email.
@@ -72,8 +72,8 @@ This dummy agent is for GitHub readiness testing only. It does not modify the da
 - ExxonMobil, TotalEnergies take FID on $14-billion Papua LNG project
 - Golar refinances FLNG Hilli for $960 million, extends maturity to 2038
 - First Oil: Mid-term election results pose new challenge to U.S upstream sector
-- Gabon awards Mounda gas block to OilServ subsidiary to feed six power plants
 - Sinopec Geophysical orders 80,000 Sercel land nodes for China exploration
+- Gabon awards Mounda gas block to OilServ subsidiary to feed six power plants
 - Global land rig market to tighten as Middle East, Latin America drive demand, Westwood says
 - Barnett-Woodford emerges as major Midland basin oil target with 6,400 locations
 - Comstock, SOCAR advance $1.65-billion Haynesville partnership with framework agreement
@@ -85,12 +85,12 @@ This dummy agent is for GitHub readiness testing only. It does not modify the da
 - U.S. shale producers move to boost output as oil surges past $100
 - Continental Resources to boost U.S. oil output as crude tops $100
 - Elevating support technology to enhance energy production
-- Shell begins water injection at Vito to boost deepwater oil recovery
-- SLB OneSubsea to supply 55 km of umbilicals for ExxonMobil's Longtail development
-- Energy NL: 2026 bid round is offshore Newfoundland’s most successful in years
 - Sierra Leone courts frontier exploration with Shell, Eni and Marginal Energy deals
-- Amplitude Energy spuds Nestor-1 gas exploration well offshore Australia
+- SLB OneSubsea to supply 55 km of umbilicals for ExxonMobil's Longtail development
+- QatarEnergy to take 25% of Chevron-operated PEL 82 offshore Namibia
+- Harbour Energy raises 2026 production guidance to 500,000 boed after record year
 - Masirah Oil starts production from new well at Oman's Yumna field
+- Shell begins water injection at Vito to boost deepwater oil recovery
 - NMC Energy taps eserv digital twin technology for North Sea decommissioning
 - Veolia launches ToroJet™ to advance produced water treatment for oil and gas
 - Water management: Water and oil do mix
