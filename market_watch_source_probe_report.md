@@ -1,6 +1,6 @@
 # Market Watch Source Probe
 
-Generated: 2026-12-19 15:23 UTC
+Generated: 2026-12-19 22:49 UTC
 Lookback window: last 7 days
 
 This dummy agent is for GitHub readiness testing only. It does not modify the daily report, publish files, or send email.
@@ -12,9 +12,9 @@ This dummy agent is for GitHub readiness testing only. It does not modify the da
 | EIA Today in Energy | active | 403 | 0 | Access blocked or forbidden. Possible solutions: use an official RSS/API if available, replace with a public source, or keep this source as optional. |
 | IEA | excluded from daily report | 403 | 0 | Excluded from live daily report. Reason: Reachable source, but excluded from the live daily report because it often adds broader policy/transition coverage rather than short-cycle crude/products market signal. |
 | Energy Intelligence | active | 200 | 11 | OK. |
-| World Oil | active | 200 | 30 | OK. |
+| World Oil | active | 200 | 14 | OK. |
 | Oil & Gas Journal | active | 200 | 30 | OK. |
-| OilPrice.com | active | 200 | 8 | OK. |
+| OilPrice.com | active | 200 | 6 | OK. |
 | Rigzone | active | 200 | 2 | OK. |
 | Offshore Magazine | active | 200 | 12 | OK. |
 
@@ -66,39 +66,23 @@ This dummy agent is for GitHub readiness testing only. It does not modify the da
 - Status: active
 - URL: https://worldoil.com/
 - HTTP status: 200
-- Relevant news count: 30
+- Relevant news count: 14
 - Scraping note: OK.
 
 - ExxonMobil, TotalEnergies take FID on $14-billion Papua LNG project
 - Golar refinances FLNG Hilli for $960 million, extends maturity to 2038
 - First Oil: Mid-term election results pose new challenge to U.S upstream sector
-- Sinopec Geophysical orders 80,000 Sercel land nodes for China exploration
 - Gabon awards Mounda gas block to OilServ subsidiary to feed six power plants
-- Global land rig market to tighten as Middle East, Latin America drive demand, Westwood says
-- Barnett-Woodford emerges as major Midland basin oil target with 6,400 locations
-- Comstock, SOCAR advance $1.65-billion Haynesville partnership with framework agreement
-- INEOS’ U.S. shale ethane supply chain reaches 10-year milestone
-- SM Energy to sell South Texas assets to Caturus Energy for $950 million
-- Interoil exits Argentina conventional assets as operators continue retreat from mature basins
-- ADNOC Drilling secures five-year, $800 million contract for oilfield services
-- BP Prudhoe Bay Royalty Trust offers overriding royalty in prolific Alaska oil field
-- U.S. shale producers move to boost output as oil surges past $100
-- Continental Resources to boost U.S. oil output as crude tops $100
-- Elevating support technology to enhance energy production
-- Sierra Leone courts frontier exploration with Shell, Eni and Marginal Energy deals
-- Harbour Energy raises 2026 production guidance to 500,000 boed after record year
-- Masirah Oil starts production from new well at Oman's Yumna field
 - Shell begins water injection at Vito to boost deepwater oil recovery
+- Masirah Oil starts production from new well at Oman's Yumna field
 - SLB OneSubsea to supply 55 km of umbilicals for ExxonMobil's Longtail development
+- Sierra Leone courts frontier exploration with Shell, Eni and Marginal Energy deals
 - NMC Energy taps eserv digital twin technology for North Sea decommissioning
-- Veolia launches ToroJet™ to advance produced water treatment for oil and gas
-- Water management: Water and oil do mix
-- MYCELX wins contract with Middle East producer to treat water during enhanced oil recovery
-- Aberdeen port chief: North Sea oil and gas activity falling faster, port diversifying
 - Venture Global signs 20-year LNG supply deal with PetroChina
 - DNV, Wison Engineering sign cooperation agreement on energy project assurance
-- Endurance Energy drills subsea geothermal well, demonstrates net-positive power
-- Siemens Energy selects 1-MWh battery system for hybrid offshore vessel
+- TotalEnergies to take 25% of three new Rio Grande LNG trains with NextDecade
+- FlytBase launches Octane platform to scale oil and gas drone programs
+- Texas RRC warns of AI-fueled cyber threats to oil and gas infrastructure
 
 ### Oil & Gas Journal
 
@@ -144,7 +128,7 @@ This dummy agent is for GitHub readiness testing only. It does not modify the da
 - Status: active
 - URL: https://oilprice.com/rss/main
 - HTTP status: 200
-- Relevant news count: 8
+- Relevant news count: 6
 - Scraping note: OK.
 - Source note: RSS source for daily crude and geopolitics coverage.
 
@@ -154,8 +138,6 @@ This dummy agent is for GitHub readiness testing only. It does not modify the da
 - Iran’s Escalation Threatens to Send Oil Prices Even Higher
 - Angola’s Oil Production Dips Below Government Target
 - Why Cheaper Oil Won’t Bring Down Your Electricity Bill
-- China and India Want Escape Clauses in 2027 Gulf Oil Contracts
-- Tanker Attacks Put Iraq’s Oil Lifeline in the Crosshairs
 
 ### Rigzone
 
@@ -179,10 +161,10 @@ This dummy agent is for GitHub readiness testing only. It does not modify the da
 - Source note: Source for offshore projects and upstream developments.
 
 - Subsea7, Kistos and ABB advance North Sea energy projects
-- Wood wins $68-million O&amp;M contract for Spirit Energy&apos;s Morecambe Hub
-- Wood wins $68-million O&M contract for Spirit Energy's Morecambe Hub
 - Offshore spending outlook: capex projections for oil, gas, wind, and CCS
 - Video: Offshore's Top 5 oil and gas discoveries of 2026
+- Wood wins $68-million O&amp;M contract for Spirit Energy&apos;s Morecambe Hub
+- Wood wins $68-million O&M contract for Spirit Energy's Morecambe Hub
 - Alfa Laval secures LNG cold boxes for Delfin LNG project
 - Offshore oil and gas production facilities in the Gulf of Thailand
 - Map showing the Papua LNG development
