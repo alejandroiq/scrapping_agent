@@ -1,6 +1,6 @@
 # Market Watch Source Probe
 
-Generated: 2026-12-20 15:34 UTC
+Generated: 2026-12-20 23:08 UTC
 Lookback window: last 7 days
 
 This dummy agent is for GitHub readiness testing only. It does not modify the daily report, publish files, or send email.
@@ -14,7 +14,7 @@ This dummy agent is for GitHub readiness testing only. It does not modify the da
 | Energy Intelligence | active | 200 | 11 | OK. |
 | World Oil | active | 200 | 30 | OK. |
 | Oil & Gas Journal | active | 200 | 30 | OK. |
-| OilPrice.com | active | 200 | 5 | OK. |
+| OilPrice.com | active | 200 | 4 | OK. |
 | Rigzone | active | 200 | 2 | OK. |
 | Offshore Magazine | active | 200 | 12 | OK. |
 
@@ -71,8 +71,8 @@ This dummy agent is for GitHub readiness testing only. It does not modify the da
 
 - TotalEnergies to take 25% of three new Rio Grande LNG trains with NextDecade
 - First Oil: Mid-term election results pose new challenge to U.S upstream sector
-- Sinopec Geophysical orders 80,000 Sercel land nodes for China exploration
 - Gabon awards Mounda gas block to OilServ subsidiary to feed six power plants
+- Sinopec Geophysical orders 80,000 Sercel land nodes for China exploration
 - Global land rig market to tighten as Middle East, Latin America drive demand, Westwood says
 - Barnett-Woodford emerges as major Midland basin oil target with 6,400 locations
 - Comstock, SOCAR advance $1.65-billion Haynesville partnership with framework agreement
@@ -84,21 +84,21 @@ This dummy agent is for GitHub readiness testing only. It does not modify the da
 - U.S. shale producers move to boost output as oil surges past $100
 - Continental Resources to boost U.S. oil output as crude tops $100
 - Elevating support technology to enhance energy production
-- Aquaterra Energy moves to management ownership with HSBC backing
+- Golar refinances FLNG Hilli for $960 million, extends maturity to 2038
 - Shell begins water injection at Vito to boost deepwater oil recovery
 - SLB OneSubsea to supply 55 km of umbilicals for ExxonMobil's Longtail development
-- QatarEnergy to take 25% of Chevron-operated PEL 82 offshore Namibia
 - Amplitude Energy spuds Nestor-1 gas exploration well offshore Australia
 - Sierra Leone courts frontier exploration with Shell, Eni and Marginal Energy deals
 - NMC Energy taps eserv digital twin technology for North Sea decommissioning
 - Veolia launches ToroJet™ to advance produced water treatment for oil and gas
 - Water management: Water and oil do mix
 - MYCELX wins contract with Middle East producer to treat water during enhanced oil recovery
-- Aberdeen port chief: North Sea oil and gas activity falling faster, port diversifying
-- ADNOC signs 10-year LNG deal with India’s Gujarat Energy
-- Ibom LNG hires Afreximbank to help raise $1.5 billion for Nigeria LNG project
+- Venture Global signs 20-year LNG supply deal with PetroChina
 - DNV, Wison Engineering sign cooperation agreement on energy project assurance
+- Aberdeen port chief: North Sea oil and gas activity falling faster, port diversifying
 - Endurance Energy drills subsea geothermal well, demonstrates net-positive power
+- Siemens Energy selects 1-MWh battery system for hybrid offshore vessel
+- ExxonMobil, TotalEnergies take FID on $14-billion Papua LNG project
 
 ### Oil & Gas Journal
 
@@ -144,15 +144,14 @@ This dummy agent is for GitHub readiness testing only. It does not modify the da
 - Status: active
 - URL: https://oilprice.com/rss/main
 - HTTP status: 200
-- Relevant news count: 5
+- Relevant news count: 4
 - Scraping note: OK.
 - Source note: RSS source for daily crude and geopolitics coverage.
 
+- How the Hormuz Crisis Is Redrawing India’s Energy Map
 - Houthis Claim Attacks on Two Saudi Oil Refineries
 - The Question Man’s Uncomfortable Truths About the Future of Energy
 - U.S. Oil Drilling Continues to Increase
-- Iran’s Escalation Threatens to Send Oil Prices Even Higher
-- Angola’s Oil Production Dips Below Government Target
 
 ### Rigzone
 
