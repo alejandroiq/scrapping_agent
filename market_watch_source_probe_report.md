@@ -1,6 +1,6 @@
 # Market Watch Source Probe
 
-Generated: 2026-12-20 03:57 UTC
+Generated: 2026-12-20 15:34 UTC
 Lookback window: last 7 days
 
 This dummy agent is for GitHub readiness testing only. It does not modify the daily report, publish files, or send email.
@@ -12,7 +12,7 @@ This dummy agent is for GitHub readiness testing only. It does not modify the da
 | EIA Today in Energy | active | 403 | 0 | Access blocked or forbidden. Possible solutions: use an official RSS/API if available, replace with a public source, or keep this source as optional. |
 | IEA | excluded from daily report | 403 | 0 | Excluded from live daily report. Reason: Reachable source, but excluded from the live daily report because it often adds broader policy/transition coverage rather than short-cycle crude/products market signal. |
 | Energy Intelligence | active | 200 | 11 | OK. |
-| World Oil | active | 200 | 16 | OK. |
+| World Oil | active | 200 | 30 | OK. |
 | Oil & Gas Journal | active | 200 | 30 | OK. |
 | OilPrice.com | active | 200 | 5 | OK. |
 | Rigzone | active | 200 | 2 | OK. |
@@ -66,25 +66,39 @@ This dummy agent is for GitHub readiness testing only. It does not modify the da
 - Status: active
 - URL: https://worldoil.com/
 - HTTP status: 200
-- Relevant news count: 16
+- Relevant news count: 30
 - Scraping note: OK.
 
-- ExxonMobil, TotalEnergies take FID on $14-billion Papua LNG project
-- Golar refinances FLNG Hilli for $960 million, extends maturity to 2038
+- TotalEnergies to take 25% of three new Rio Grande LNG trains with NextDecade
 - First Oil: Mid-term election results pose new challenge to U.S upstream sector
+- Sinopec Geophysical orders 80,000 Sercel land nodes for China exploration
 - Gabon awards Mounda gas block to OilServ subsidiary to feed six power plants
+- Global land rig market to tighten as Middle East, Latin America drive demand, Westwood says
+- Barnett-Woodford emerges as major Midland basin oil target with 6,400 locations
+- Comstock, SOCAR advance $1.65-billion Haynesville partnership with framework agreement
+- INEOS’ U.S. shale ethane supply chain reaches 10-year milestone
+- SM Energy to sell South Texas assets to Caturus Energy for $950 million
+- Interoil exits Argentina conventional assets as operators continue retreat from mature basins
+- ADNOC Drilling secures five-year, $800 million contract for oilfield services
+- BP Prudhoe Bay Royalty Trust offers overriding royalty in prolific Alaska oil field
+- U.S. shale producers move to boost output as oil surges past $100
+- Continental Resources to boost U.S. oil output as crude tops $100
+- Elevating support technology to enhance energy production
+- Aquaterra Energy moves to management ownership with HSBC backing
 - Shell begins water injection at Vito to boost deepwater oil recovery
-- SCA wins first Brazil contract to supply two 5,000-t carousels for SURF facility
-- Masirah Oil starts production from new well at Oman's Yumna field
 - SLB OneSubsea to supply 55 km of umbilicals for ExxonMobil's Longtail development
+- QatarEnergy to take 25% of Chevron-operated PEL 82 offshore Namibia
+- Amplitude Energy spuds Nestor-1 gas exploration well offshore Australia
 - Sierra Leone courts frontier exploration with Shell, Eni and Marginal Energy deals
 - NMC Energy taps eserv digital twin technology for North Sea decommissioning
-- Venture Global signs 20-year LNG supply deal with PetroChina
-- Baker Hughes wins liquefaction compression order for LNG Canada Phase 2
+- Veolia launches ToroJet™ to advance produced water treatment for oil and gas
+- Water management: Water and oil do mix
+- MYCELX wins contract with Middle East producer to treat water during enhanced oil recovery
+- Aberdeen port chief: North Sea oil and gas activity falling faster, port diversifying
+- ADNOC signs 10-year LNG deal with India’s Gujarat Energy
+- Ibom LNG hires Afreximbank to help raise $1.5 billion for Nigeria LNG project
 - DNV, Wison Engineering sign cooperation agreement on energy project assurance
-- TotalEnergies to take 25% of three new Rio Grande LNG trains with NextDecade
-- Texas RRC warns of AI-fueled cyber threats to oil and gas infrastructure
-- FlytBase launches Octane platform to scale oil and gas drone programs
+- Endurance Energy drills subsea geothermal well, demonstrates net-positive power
 
 ### Oil & Gas Journal
 
