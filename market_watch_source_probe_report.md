@@ -1,6 +1,6 @@
 # Market Watch Source Probe
 
-Generated: 2026-12-19 22:49 UTC
+Generated: 2026-12-20 03:57 UTC
 Lookback window: last 7 days
 
 This dummy agent is for GitHub readiness testing only. It does not modify the daily report, publish files, or send email.
@@ -12,9 +12,9 @@ This dummy agent is for GitHub readiness testing only. It does not modify the da
 | EIA Today in Energy | active | 403 | 0 | Access blocked or forbidden. Possible solutions: use an official RSS/API if available, replace with a public source, or keep this source as optional. |
 | IEA | excluded from daily report | 403 | 0 | Excluded from live daily report. Reason: Reachable source, but excluded from the live daily report because it often adds broader policy/transition coverage rather than short-cycle crude/products market signal. |
 | Energy Intelligence | active | 200 | 11 | OK. |
-| World Oil | active | 200 | 14 | OK. |
+| World Oil | active | 200 | 16 | OK. |
 | Oil & Gas Journal | active | 200 | 30 | OK. |
-| OilPrice.com | active | 200 | 6 | OK. |
+| OilPrice.com | active | 200 | 5 | OK. |
 | Rigzone | active | 200 | 2 | OK. |
 | Offshore Magazine | active | 200 | 12 | OK. |
 
@@ -66,7 +66,7 @@ This dummy agent is for GitHub readiness testing only. It does not modify the da
 - Status: active
 - URL: https://worldoil.com/
 - HTTP status: 200
-- Relevant news count: 14
+- Relevant news count: 16
 - Scraping note: OK.
 
 - ExxonMobil, TotalEnergies take FID on $14-billion Papua LNG project
@@ -74,15 +74,17 @@ This dummy agent is for GitHub readiness testing only. It does not modify the da
 - First Oil: Mid-term election results pose new challenge to U.S upstream sector
 - Gabon awards Mounda gas block to OilServ subsidiary to feed six power plants
 - Shell begins water injection at Vito to boost deepwater oil recovery
+- SCA wins first Brazil contract to supply two 5,000-t carousels for SURF facility
 - Masirah Oil starts production from new well at Oman's Yumna field
 - SLB OneSubsea to supply 55 km of umbilicals for ExxonMobil's Longtail development
 - Sierra Leone courts frontier exploration with Shell, Eni and Marginal Energy deals
 - NMC Energy taps eserv digital twin technology for North Sea decommissioning
 - Venture Global signs 20-year LNG supply deal with PetroChina
+- Baker Hughes wins liquefaction compression order for LNG Canada Phase 2
 - DNV, Wison Engineering sign cooperation agreement on energy project assurance
 - TotalEnergies to take 25% of three new Rio Grande LNG trains with NextDecade
-- FlytBase launches Octane platform to scale oil and gas drone programs
 - Texas RRC warns of AI-fueled cyber threats to oil and gas infrastructure
+- FlytBase launches Octane platform to scale oil and gas drone programs
 
 ### Oil & Gas Journal
 
@@ -128,7 +130,7 @@ This dummy agent is for GitHub readiness testing only. It does not modify the da
 - Status: active
 - URL: https://oilprice.com/rss/main
 - HTTP status: 200
-- Relevant news count: 6
+- Relevant news count: 5
 - Scraping note: OK.
 - Source note: RSS source for daily crude and geopolitics coverage.
 
@@ -137,7 +139,6 @@ This dummy agent is for GitHub readiness testing only. It does not modify the da
 - U.S. Oil Drilling Continues to Increase
 - Iran’s Escalation Threatens to Send Oil Prices Even Higher
 - Angola’s Oil Production Dips Below Government Target
-- Why Cheaper Oil Won’t Bring Down Your Electricity Bill
 
 ### Rigzone
 
