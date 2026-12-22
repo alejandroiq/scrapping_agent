@@ -1,6 +1,6 @@
 # Market Watch Source Probe
 
-Generated: 2026-12-21 19:41 UTC
+Generated: 2026-12-22 01:58 UTC
 Lookback window: last 7 days
 
 This dummy agent is for GitHub readiness testing only. It does not modify the daily report, publish files, or send email.
@@ -14,7 +14,7 @@ This dummy agent is for GitHub readiness testing only. It does not modify the da
 | Energy Intelligence | active | 200 | 13 | OK. |
 | World Oil | active | 200 | 30 | OK. |
 | Oil & Gas Journal | active | 200 | 30 | OK. |
-| OilPrice.com | active | 200 | 8 | OK. |
+| OilPrice.com | active | 200 | 7 | OK. |
 | Rigzone | active | 200 | 3 | OK. |
 | Offshore Magazine | active | 200 | 12 | OK. |
 
@@ -52,7 +52,7 @@ This dummy agent is for GitHub readiness testing only. It does not modify the da
 - Annual Outlook: What to Watch in Oil in 2027
 - China’s Crude Imports Rebound on Record Saudi Flows
 - Russia Says Diesel Exports Hinge on Domestic Market Needs
-- China Reemerges as Top US LNG Buyer as Qatari Supply Dries Up
+- Africa's Refining Push Could Squeeze Out Capacity Elsewhere
 - US Investor Kimmeridge Looks to Mideast Gulf for Gas, LNG Deals
 - Shift in Qatar's LNG Supply Strategy, Risk Appetite Boost Flows
 - Mideast Refinery Repairs Advance, Constraints Remain
@@ -86,21 +86,21 @@ This dummy agent is for GitHub readiness testing only. It does not modify the da
 - U.S. shale producers move to boost output as oil surges past $100
 - Continental Resources to boost U.S. oil output as crude tops $100
 - Elevating support technology to enhance energy production
-- Mubadala Energy takes FID on Tangkulo deepwater gas development offshore Indonesia
-- QatarEnergy to take 25% of Chevron-operated PEL 82 offshore Namibia
-- Wood wins $68-million late-life services contract at Spirit Energy's Morecambe Hub
-- JAPEX to buy Norwegian offshore stakes from Harbour Energy for $25 million
+- EnerMech wins five-year Ithaca Energy North Sea crane contract
 - Shell begins water injection at Vito to boost deepwater oil recovery
+- Energy NL: 2026 bid round is offshore Newfoundland’s most successful in years
+- Wood wins $68-million late-life services contract at Spirit Energy's Morecambe Hub
+- Eureka wins COOEC subcontract for QatarEnergy's Bul Hanine offshore oilfield redevelopment
+- JAPEX to buy Norwegian offshore stakes from Harbour Energy for $25 million
+- Mubadala Energy takes FID on Tangkulo deepwater gas development offshore Indonesia
 - SLB OneSubsea to supply 55 km of umbilicals for ExxonMobil's Longtail development
 - Sierra Leone courts frontier exploration with Shell, Eni and Marginal Energy deals
 - NMC Energy taps eserv digital twin technology for North Sea decommissioning
 - Veolia launches ToroJet™ to advance produced water treatment for oil and gas
 - Water management: Water and oil do mix
 - MYCELX wins contract with Middle East producer to treat water during enhanced oil recovery
+- Ibom LNG hires Afreximbank to help raise $1.5 billion for Nigeria LNG project
 - DNV, Wison Engineering sign cooperation agreement on energy project assurance
-- Aberdeen port chief: North Sea oil and gas activity falling faster, port diversifying
-- Endurance Energy drills subsea geothermal well, demonstrates net-positive power
-- Siemens Energy selects 1-MWh battery system for hybrid offshore vessel
 
 ### Oil & Gas Journal
 
@@ -146,18 +146,17 @@ This dummy agent is for GitHub readiness testing only. It does not modify the da
 - Status: active
 - URL: https://oilprice.com/rss/main
 - HTTP status: 200
-- Relevant news count: 8
+- Relevant news count: 7
 - Scraping note: OK.
 - Source note: RSS source for daily crude and geopolitics coverage.
 
+- Saudi Arabia Overtakes Russia as China’s Top Oil Supplier in November
+- Big Oil Resists Spending Spree Despite Record 2026 Windfall
+- Can NABEP’s Oil Expansion Help Revive Venezuela?
 - Saudi Arabia Pumps More Crude Than in January but Exports Less
 - Washington Moves Against Cuba's Solar Supply
 - Russia’s LNG Output Remains Flat at 32.9 Million Tons as EU Ban Looms
 - Australia’s Gas Earnings to Top Gold Exports as LNG Prices Soar
-- Libyan Firm Boasts More Oil and Gas at Al-Khair Field
-- European Gas Prices Crash 5% On Record LNG Influx
-- Goldman Sachs Sees Upside Risk for Oil After $30 Price Crash
-- Canada Says New Oil Pipeline Is Critical to National Security
 
 ### Rigzone
 
