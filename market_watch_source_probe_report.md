@@ -1,6 +1,6 @@
 # Market Watch Source Probe
 
-Generated: 2026-12-24 05:51 UTC
+Generated: 2026-12-24 17:04 UTC
 Lookback window: last 7 days
 
 This dummy agent is for GitHub readiness testing only. It does not modify the daily report, publish files, or send email.
@@ -11,12 +11,12 @@ This dummy agent is for GitHub readiness testing only. It does not modify the da
 |---|---:|---:|---:|---|
 | EIA Today in Energy | active | 403 | 0 | Access blocked or forbidden. Possible solutions: use an official RSS/API if available, replace with a public source, or keep this source as optional. |
 | IEA | excluded from daily report | 403 | 0 | Excluded from live daily report. Reason: Reachable source, but excluded from the live daily report because it often adds broader policy/transition coverage rather than short-cycle crude/products market signal. |
-| Energy Intelligence | active | 200 | 18 | OK. |
-| World Oil | active | 200 | 20 | OK. |
+| Energy Intelligence | active | 200 | 19 | OK. |
+| World Oil | active | 200 | 30 | OK. |
 | Oil & Gas Journal | active | 200 | 30 | OK. |
 | OilPrice.com | active | 200 | 9 | OK. |
 | Rigzone | active | 200 | 2 | OK. |
-| Offshore Magazine | active | 200 | 10 | OK. |
+| Offshore Magazine | active | 200 | 11 | OK. |
 
 ## Titles By Source
 
@@ -46,12 +46,13 @@ This dummy agent is for GitHub readiness testing only. It does not modify the da
 - Status: active
 - URL: https://www.energyintel.com/
 - HTTP status: 200
-- Relevant news count: 18
+- Relevant news count: 19
 - Scraping note: OK.
 
 - Annual Outlook: What to Watch in Oil in 2027
-- Nigeria Reaches FID on First Floating LNG Export Project
-- Woodside Turns to Shareholder Payouts as Scarborough Ships First LNG
+- Tanker Attacks Snarl Iraq Oil Shipments Near Basrah
+- EU Gas Market Braces for Russian LNG Ban, Low Storage
+- XRG Buys $400 Million Browse Stake, Bolsters NWS LNG Alignment
 - Venture Global Signs LNG Supply Deal With Thailand's PTT
 - Coal Set to Decline While Challenging Gas and Oil
 - Moscow Warns of Serious Response to New EU Sanctions
@@ -73,29 +74,39 @@ This dummy agent is for GitHub readiness testing only. It does not modify the da
 - Status: active
 - URL: https://worldoil.com/
 - HTTP status: 200
-- Relevant news count: 20
+- Relevant news count: 30
 - Scraping note: OK.
 
 - First Oil: U.S. oil output growth brings 2026 to a close on a higher note
 - Policy issues dominate outlook for energy activity on the UKCS
 - Well control has left drilling: Why workover, intervention and P&A now demand drilling-level preparedness
 - Gabon awards Mounda gas block to OilServ subsidiary to feed six power plants
-- Nestor-1 gas find adds supply to Amplitude's East Coast Supply Project
+- Sinopec Geophysical orders 80,000 Sercel land nodes for China exploration
+- Global land rig market to tighten as Middle East, Latin America drive demand, Westwood says
+- Barnett-Woodford emerges as major Midland basin oil target with 6,400 locations
+- Comstock, SOCAR advance $1.65-billion Haynesville partnership with framework agreement
+- INEOS’ U.S. shale ethane supply chain reaches 10-year milestone
+- SM Energy to sell South Texas assets to Caturus Energy for $950 million
+- Interoil exits Argentina conventional assets as operators continue retreat from mature basins
+- ADNOC Drilling secures five-year, $800 million contract for oilfield services
+- BP Prudhoe Bay Royalty Trust offers overriding royalty in prolific Alaska oil field
+- U.S. shale producers move to boost output as oil surges past $100
+- Continental Resources to boost U.S. oil output as crude tops $100
+- Elevating support technology to enhance energy production
 - Mubadala Energy takes FID on Tangkulo deepwater gas development offshore Indonesia
 - Sierra Leone courts frontier exploration with Shell, Eni and Marginal Energy deals
 - NMC Energy taps eserv digital twin technology for North Sea decommissioning
+- Wood wins $68-million late-life services contract at Spirit Energy's Morecambe Hub
 - Woodside ships first LNG cargo from Scarborough Energy Project
 - Eureka wins COOEC subcontract for QatarEnergy's Bul Hanine offshore oilfield redevelopment
 - Shell begins water injection at Vito to boost deepwater oil recovery
 - SLB OneSubsea to supply 55 km of umbilicals for ExxonMobil's Longtail development
-- Wood wins $68-million late-life services contract at Spirit Energy's Morecambe Hub
-- INPEX sanctions next offshore phase of Ichthys LNG
+- Veolia launches ToroJet™ to advance produced water treatment for oil and gas
+- Water management: Water and oil do mix
+- MYCELX wins contract with Middle East producer to treat water during enhanced oil recovery
+- Argentina LNG reaches FID as partners commit to 12-MMtpa Vaca Muerta export project
 - DNV, Wison Engineering sign cooperation agreement on energy project assurance
-- TotalEnergies to take 25% of three new Rio Grande LNG trains with NextDecade
-- ExxonMobil, TotalEnergies take FID on $14-billion Papua LNG project
-- Golar refinances FLNG Hilli for $960 million, extends maturity to 2038
-- FlytBase launches Octane platform to scale oil and gas drone programs
-- Texas RRC warns of AI-fueled cyber threats to oil and gas infrastructure
+- Aberdeen port chief: North Sea oil and gas activity falling faster, port diversifying
 
 ### Oil & Gas Journal
 
@@ -145,15 +156,15 @@ This dummy agent is for GitHub readiness testing only. It does not modify the da
 - Scraping note: OK.
 - Source note: RSS source for daily crude and geopolitics coverage.
 
+- Syria’s Energy Comeback Threatens Russia’s Middle Eastern Ambitions
+- Oil Gives Back War Premium After Tanker Attacks Spark Rally
+- Gas Demand After 2027 Depends on Whether Will AI Pay for Itself
 - $320 Billion LNG Investment Boom Revives Oversupply Fears
 - LNG Glut Pushed Back as Qatar’s Export Disruptions Drag Into 2027
 - China Makes New Inroads Into Central Asia’s Energy and Mining Sectors
 - Russia’s Oil Revenue Heads for Six-Year Low Despite Price Surge
 - U.S. Oil Rig Count Continues to Creep Up
 - EIA Shows US Petroleum Inventories Resume Their Climb
-- Iran's Oil Blockade Could Reignite the War, DBS Warns
-- Goldman: Middle East Oil Exports Hold Up Despite Hormuz Slowdown
-- European Gas Prices Jump as Two LNG Tankers Are Hit Near Hormuz
 
 ### Rigzone
 
@@ -164,20 +175,21 @@ This dummy agent is for GitHub readiness testing only. It does not modify the da
 - Scraping note: OK.
 - Source note: Source for drilling, output, and industry news.
 
-- Oil Drops as Trump Turns Softer on Iran
-- Oil, Gas Cos Rue Volatility, Uncertainty
+- US Expects $45B LNG Sales to Europe Long Term
+- KMG Brings Chevron, Shell, China Oil Majors to Probe Pre-Caspian Potential
 
 ### Offshore Magazine
 
 - Status: active
 - URL: https://www.offshore-mag.com/
 - HTTP status: 200
-- Relevant news count: 10
+- Relevant news count: 11
 - Scraping note: OK.
 - Source note: Source for offshore projects and upstream developments.
 
 - UTM FLNG, NNPC take FID on $2.5-billion FLNG project
 - Mubadala sanctions first deepwater gas project offshore Indonesia
+- Brazil’s pre-salt boom makes it the world’s largest offshore oil producer
 - Video: Offshore's Top 5 oil and gas discoveries of 2026
 - Wood wins $68-million O&amp;M contract for Spirit Energy&apos;s Morecambe Hub
 - Wood wins $68-million O&M contract for Spirit Energy's Morecambe Hub
