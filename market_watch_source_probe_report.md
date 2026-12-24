@@ -1,6 +1,6 @@
 # Market Watch Source Probe
 
-Generated: 2026-12-23 23:59 UTC
+Generated: 2026-12-24 05:51 UTC
 Lookback window: last 7 days
 
 This dummy agent is for GitHub readiness testing only. It does not modify the daily report, publish files, or send email.
@@ -11,7 +11,7 @@ This dummy agent is for GitHub readiness testing only. It does not modify the da
 |---|---:|---:|---:|---|
 | EIA Today in Energy | active | 403 | 0 | Access blocked or forbidden. Possible solutions: use an official RSS/API if available, replace with a public source, or keep this source as optional. |
 | IEA | excluded from daily report | 403 | 0 | Excluded from live daily report. Reason: Reachable source, but excluded from the live daily report because it often adds broader policy/transition coverage rather than short-cycle crude/products market signal. |
-| Energy Intelligence | active | 200 | 17 | OK. |
+| Energy Intelligence | active | 200 | 18 | OK. |
 | World Oil | active | 200 | 20 | OK. |
 | Oil & Gas Journal | active | 200 | 30 | OK. |
 | OilPrice.com | active | 200 | 9 | OK. |
@@ -46,14 +46,15 @@ This dummy agent is for GitHub readiness testing only. It does not modify the da
 - Status: active
 - URL: https://www.energyintel.com/
 - HTTP status: 200
-- Relevant news count: 17
+- Relevant news count: 18
 - Scraping note: OK.
 
 - Annual Outlook: What to Watch in Oil in 2027
 - Nigeria Reaches FID on First Floating LNG Export Project
 - Woodside Turns to Shareholder Payouts as Scarborough Ships First LNG
 - Venture Global Signs LNG Supply Deal With Thailand's PTT
-- Indonesia: Bontang LNG Export Revival Capped by Domestic Demand
+- Coal Set to Decline While Challenging Gas and Oil
+- Moscow Warns of Serious Response to New EU Sanctions
 - India Doubles Down on Fossil Fuels in Energy Security Drive
 - Mideast Crisis: Oil Flows Improve But Remain Below Prewar Levels
 - Energy Targeting Widens in Houthi-Saudi Conflict
@@ -75,25 +76,25 @@ This dummy agent is for GitHub readiness testing only. It does not modify the da
 - Relevant news count: 20
 - Scraping note: OK.
 
-- Mubadala Energy takes FID on Tangkulo deepwater gas development offshore Indonesia
-- Wood wins $68-million late-life services contract at Spirit Energy's Morecambe Hub
-- JAPEX to buy Norwegian offshore stakes from Harbour Energy for $25 million
-- Eureka wins COOEC subcontract for QatarEnergy's Bul Hanine offshore oilfield redevelopment
-- First Oil: Mid-term election results pose new challenge to U.S upstream sector
-- Gabon awards Mounda gas block to OilServ subsidiary to feed six power plants
-- Amplitude Energy spuds Nestor-1 gas exploration well offshore Australia
-- Sierra Leone courts frontier exploration with Shell, Eni and Marginal Energy deals
+- First Oil: U.S. oil output growth brings 2026 to a close on a higher note
 - Policy issues dominate outlook for energy activity on the UKCS
+- Well control has left drilling: Why workover, intervention and P&A now demand drilling-level preparedness
+- Gabon awards Mounda gas block to OilServ subsidiary to feed six power plants
+- Nestor-1 gas find adds supply to Amplitude's East Coast Supply Project
+- Mubadala Energy takes FID on Tangkulo deepwater gas development offshore Indonesia
+- Sierra Leone courts frontier exploration with Shell, Eni and Marginal Energy deals
+- NMC Energy taps eserv digital twin technology for North Sea decommissioning
 - Woodside ships first LNG cargo from Scarborough Energy Project
+- Eureka wins COOEC subcontract for QatarEnergy's Bul Hanine offshore oilfield redevelopment
 - Shell begins water injection at Vito to boost deepwater oil recovery
 - SLB OneSubsea to supply 55 km of umbilicals for ExxonMobil's Longtail development
-- Ibom LNG hires Afreximbank to help raise $1.5 billion for Nigeria LNG project
+- Wood wins $68-million late-life services contract at Spirit Energy's Morecambe Hub
+- INPEX sanctions next offshore phase of Ichthys LNG
 - DNV, Wison Engineering sign cooperation agreement on energy project assurance
 - TotalEnergies to take 25% of three new Rio Grande LNG trains with NextDecade
 - ExxonMobil, TotalEnergies take FID on $14-billion Papua LNG project
 - Golar refinances FLNG Hilli for $960 million, extends maturity to 2038
 - FlytBase launches Octane platform to scale oil and gas drone programs
-- NMC Energy taps eserv digital twin technology for North Sea decommissioning
 - Texas RRC warns of AI-fueled cyber threats to oil and gas infrastructure
 
 ### Oil & Gas Journal
