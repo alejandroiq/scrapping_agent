@@ -1,6 +1,6 @@
 # Market Watch Source Probe
 
-Generated: 2026-12-25 17:05 UTC
+Generated: 2026-12-25 23:44 UTC
 Lookback window: last 7 days
 
 This dummy agent is for GitHub readiness testing only. It does not modify the daily report, publish files, or send email.
@@ -64,9 +64,9 @@ This dummy agent is for GitHub readiness testing only. It does not modify the da
 - Petronas CEO: 'Just in time' Cannot be Asia's Energy Policy
 - LNG Market Evolution Quarterly, Q4'26
 - The Supply Risk Behind the Energy and Compute Build-Out
-- QatarEnergy Extends Force Majeure on Italy’s Edison Until May
 - Yamal LNG Buyers Unclear on Resales as EU Ban Looms
 - China’s Crude Imports Rebound on Record Saudi Flows
+- Energy Targeting Widens in Houthi-Saudi Conflict
 
 ### World Oil
 
@@ -79,8 +79,8 @@ This dummy agent is for GitHub readiness testing only. It does not modify the da
 - First Oil: U.S. oil output growth brings 2026 to a close on a higher note
 - Policy issues dominate outlook for energy activity on the UKCS
 - Well control has left drilling: Why workover, intervention and P&A now demand drilling-level preparedness
-- Gabon awards Mounda gas block to OilServ subsidiary to feed six power plants
 - Sinopec Geophysical orders 80,000 Sercel land nodes for China exploration
+- Gabon awards Mounda gas block to OilServ subsidiary to feed six power plants
 - Global land rig market to tighten as Middle East, Latin America drive demand, Westwood says
 - Barnett-Woodford emerges as major Midland basin oil target with 6,400 locations
 - Comstock, SOCAR advance $1.65-billion Haynesville partnership with framework agreement
@@ -92,20 +92,20 @@ This dummy agent is for GitHub readiness testing only. It does not modify the da
 - U.S. shale producers move to boost output as oil surges past $100
 - Continental Resources to boost U.S. oil output as crude tops $100
 - Elevating support technology to enhance energy production
-- Shell begins water injection at Vito to boost deepwater oil recovery
-- Sierra Leone courts frontier exploration with Shell, Eni and Marginal Energy deals
-- Wood wins $68-million late-life services contract at Spirit Energy's Morecambe Hub
+- JAPEX to buy Norwegian offshore stakes from Harbour Energy for $25 million
+- Amplitude Energy spuds Nestor-1 gas exploration well offshore Australia
 - Woodside ships first LNG cargo from Scarborough Energy Project
 - Eureka wins COOEC subcontract for QatarEnergy's Bul Hanine offshore oilfield redevelopment
 - Mubadala Energy takes FID on Tangkulo deepwater gas development offshore Indonesia
+- Shell begins water injection at Vito to boost deepwater oil recovery
 - SLB OneSubsea to supply 55 km of umbilicals for ExxonMobil's Longtail development
+- Sierra Leone courts frontier exploration with Shell, Eni and Marginal Energy deals
+- Wood wins $68-million late-life services contract at Spirit Energy's Morecambe Hub
 - Veolia launches ToroJet™ to advance produced water treatment for oil and gas
 - Water management: Water and oil do mix
 - MYCELX wins contract with Middle East producer to treat water during enhanced oil recovery
-- Venture Global signs 20-year LNG supply deal with PetroChina
-- Argentina LNG reaches FID as partners commit to 12-MMtpa Vaca Muerta export project
-- DNV, Wison Engineering sign cooperation agreement on energy project assurance
-- Aberdeen port chief: North Sea oil and gas activity falling faster, port diversifying
+- INPEX sanctions next offshore phase of Ichthys LNG
+- Ibom LNG hires Afreximbank to help raise $1.5 billion for Nigeria LNG project
 
 ### Oil & Gas Journal
 
@@ -155,7 +155,7 @@ This dummy agent is for GitHub readiness testing only. It does not modify the da
 - Scraping note: OK.
 - Source note: RSS source for daily crude and geopolitics coverage.
 
-- These Zombie Energy Projects Are Rising From the Dead
+- Can Nigeria Become an Oil Powerhouse and a Clean Energy Leader?
 - Syria’s Energy Comeback Threatens Russia’s Middle Eastern Ambitions
 - Oil Gives Back War Premium After Tanker Attacks Spark Rally
 - Gas Demand After 2027 Depends on Whether Will AI Pay for Itself
