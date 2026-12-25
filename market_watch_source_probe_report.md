@@ -1,6 +1,6 @@
 # Market Watch Source Probe
 
-Generated: 2026-12-24 23:56 UTC
+Generated: 2026-12-25 05:23 UTC
 Lookback window: last 7 days
 
 This dummy agent is for GitHub readiness testing only. It does not modify the daily report, publish files, or send email.
@@ -11,8 +11,8 @@ This dummy agent is for GitHub readiness testing only. It does not modify the da
 |---|---:|---:|---:|---|
 | EIA Today in Energy | active | 403 | 0 | Access blocked or forbidden. Possible solutions: use an official RSS/API if available, replace with a public source, or keep this source as optional. |
 | IEA | excluded from daily report | 403 | 0 | Excluded from live daily report. Reason: Reachable source, but excluded from the live daily report because it often adds broader policy/transition coverage rather than short-cycle crude/products market signal. |
-| Energy Intelligence | active | 200 | 21 | OK. |
-| World Oil | active | 200 | 19 | OK. |
+| Energy Intelligence | active | 200 | 18 | OK. |
+| World Oil | active | 200 | 22 | OK. |
 | Oil & Gas Journal | active | 200 | 30 | OK. |
 | OilPrice.com | active | 200 | 10 | OK. |
 | Rigzone | active | 200 | 2 | OK. |
@@ -46,17 +46,15 @@ This dummy agent is for GitHub readiness testing only. It does not modify the da
 - Status: active
 - URL: https://www.energyintel.com/
 - HTTP status: 200
-- Relevant news count: 21
+- Relevant news count: 18
 - Scraping note: OK.
 
-- Annual Outlook: What to Watch in Oil in 2027
 - Tanker Attacks Snarl Iraq Oil Shipments Near Basrah
 - EU Gas Market Braces for Russian LNG Ban, Low Storage
 - XRG Buys $400 Million Browse Stake, Bolsters NWS LNG Alignment
 - Venture Global Signs LNG Deal With Japan's Marubeni
 - Traders Rebuild Some Risk Premium in Oil Prices
-- Coal Set to Decline While Challenging Gas and Oil
-- Moscow Warns of Serious Response to New EU Sanctions
+- Mideast Crisis: Oil Flows Improve But Remain Below Prewar Levels
 - UAE Positions for More Oil, Gas Growth in 2027
 - Trading Heavyweights Help Keep Oil Flowing Through Hormuz
 - Oil Markets Enter 2027 Amply Supplied But Highly Uncertain
@@ -69,35 +67,37 @@ This dummy agent is for GitHub readiness testing only. It does not modify the da
 - QatarEnergy Extends Force Majeure on Italy’s Edison Until May
 - Yamal LNG Buyers Unclear on Resales as EU Ban Looms
 - China’s Crude Imports Rebound on Record Saudi Flows
-- Mideast Crisis: Oil Flows Improve But Remain Below Prewar Levels
 
 ### World Oil
 
 - Status: active
 - URL: https://worldoil.com/
 - HTTP status: 200
-- Relevant news count: 19
+- Relevant news count: 22
 - Scraping note: OK.
 
 - First Oil: U.S. oil output growth brings 2026 to a close on a higher note
 - Policy issues dominate outlook for energy activity on the UKCS
 - Well control has left drilling: Why workover, intervention and P&A now demand drilling-level preparedness
 - Gabon awards Mounda gas block to OilServ subsidiary to feed six power plants
+- INPEX buys into Hidayah oil development offshore East Java
 - Shell begins water injection at Vito to boost deepwater oil recovery
-- SLB OneSubsea to supply 55 km of umbilicals for ExxonMobil's Longtail development
+- Azule Energy’s Greater PAJ project advances as Fugro finishes geophysical survey
+- Amplitude Energy spuds Nestor-1 gas exploration well offshore Australia
 - Woodside ships first LNG cargo from Scarborough Energy Project
 - Eureka wins COOEC subcontract for QatarEnergy's Bul Hanine offshore oilfield redevelopment
 - Mubadala Energy takes FID on Tangkulo deepwater gas development offshore Indonesia
+- SLB OneSubsea to supply 55 km of umbilicals for ExxonMobil's Longtail development
 - Sierra Leone courts frontier exploration with Shell, Eni and Marginal Energy deals
 - Wood wins $68-million late-life services contract at Spirit Energy's Morecambe Hub
-- Baker Hughes wins liquefaction compression order for LNG Canada Phase 2
-- DNV, Wison Engineering sign cooperation agreement on energy project assurance
 - TotalEnergies to take 25% of three new Rio Grande LNG trains with NextDecade
+- INPEX sanctions next offshore phase of Ichthys LNG
+- DNV, Wison Engineering sign cooperation agreement on energy project assurance
 - ExxonMobil, TotalEnergies take FID on $14-billion Papua LNG project
 - Golar refinances FLNG Hilli for $960 million, extends maturity to 2038
 - NMC Energy taps eserv digital twin technology for North Sea decommissioning
-- Texas RRC warns of AI-fueled cyber threats to oil and gas infrastructure
 - FlytBase launches Octane platform to scale oil and gas drone programs
+- Texas RRC warns of AI-fueled cyber threats to oil and gas infrastructure
 
 ### Oil & Gas Journal
 
