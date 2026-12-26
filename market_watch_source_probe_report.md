@@ -1,6 +1,6 @@
 # Market Watch Source Probe
 
-Generated: 2026-12-26 16:02 UTC
+Generated: 2026-12-26 23:25 UTC
 Lookback window: last 7 days
 
 This dummy agent is for GitHub readiness testing only. It does not modify the daily report, publish files, or send email.
@@ -12,9 +12,9 @@ This dummy agent is for GitHub readiness testing only. It does not modify the da
 | EIA Today in Energy | active | 403 | 0 | Access blocked or forbidden. Possible solutions: use an official RSS/API if available, replace with a public source, or keep this source as optional. |
 | IEA | excluded from daily report | 403 | 0 | Excluded from live daily report. Reason: Reachable source, but excluded from the live daily report because it often adds broader policy/transition coverage rather than short-cycle crude/products market signal. |
 | Energy Intelligence | active | 200 | 18 | OK. |
-| World Oil | active | 200 | 20 | OK. |
+| World Oil | active | 200 | 19 | OK. |
 | Oil & Gas Journal | active | 200 | 30 | OK. |
-| OilPrice.com | active | 200 | 11 | OK. |
+| OilPrice.com | active | 200 | 10 | OK. |
 | Rigzone | active | 200 | 2 | OK. |
 | Offshore Magazine | active | 200 | 11 | OK. |
 
@@ -73,7 +73,7 @@ This dummy agent is for GitHub readiness testing only. It does not modify the da
 - Status: active
 - URL: https://worldoil.com/
 - HTTP status: 200
-- Relevant news count: 20
+- Relevant news count: 19
 - Scraping note: OK.
 
 - First Oil: U.S. oil output growth brings 2026 to a close on a higher note
@@ -82,20 +82,19 @@ This dummy agent is for GitHub readiness testing only. It does not modify the da
 - Gabon awards Mounda gas block to OilServ subsidiary to feed six power plants
 - Shell begins water injection at Vito to boost deepwater oil recovery
 - Amplitude Energy spuds Nestor-1 gas exploration well offshore Australia
-- NMC Energy taps eserv digital twin technology for North Sea decommissioning
 - Woodside ships first LNG cargo from Scarborough Energy Project
 - Eureka wins COOEC subcontract for QatarEnergy's Bul Hanine offshore oilfield redevelopment
 - Mubadala Energy takes FID on Tangkulo deepwater gas development offshore Indonesia
 - SLB OneSubsea to supply 55 km of umbilicals for ExxonMobil's Longtail development
 - Sierra Leone courts frontier exploration with Shell, Eni and Marginal Energy deals
 - Wood wins $68-million late-life services contract at Spirit Energy's Morecambe Hub
-- Argentina LNG reaches FID as partners commit to 12-MMtpa Vaca Muerta export project
-- TotalEnergies to take 25% of three new Rio Grande LNG trains with NextDecade
-- DNV, Wison Engineering sign cooperation agreement on energy project assurance
 - ExxonMobil, TotalEnergies take FID on $14-billion Papua LNG project
 - Golar refinances FLNG Hilli for $960 million, extends maturity to 2038
-- Texas RRC warns of AI-fueled cyber threats to oil and gas infrastructure
+- DNV, Wison Engineering sign cooperation agreement on energy project assurance
+- TotalEnergies to take 25% of three new Rio Grande LNG trains with NextDecade
+- NMC Energy taps eserv digital twin technology for North Sea decommissioning
 - FlytBase launches Octane platform to scale oil and gas drone programs
+- Texas RRC warns of AI-fueled cyber threats to oil and gas infrastructure
 
 ### Oil & Gas Journal
 
@@ -141,7 +140,7 @@ This dummy agent is for GitHub readiness testing only. It does not modify the da
 - Status: active
 - URL: https://oilprice.com/rss/main
 - HTTP status: 200
-- Relevant news count: 11
+- Relevant news count: 10
 - Scraping note: OK.
 - Source note: RSS source for daily crude and geopolitics coverage.
 
@@ -155,7 +154,6 @@ This dummy agent is for GitHub readiness testing only. It does not modify the da
 - China Makes New Inroads Into Central Asia’s Energy and Mining Sectors
 - Russia’s Oil Revenue Heads for Six-Year Low Despite Price Surge
 - U.S. Oil Rig Count Continues to Creep Up
-- EIA Shows US Petroleum Inventories Resume Their Climb
 
 ### Rigzone
 
