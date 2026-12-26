@@ -1,6 +1,6 @@
 # Market Watch Source Probe
 
-Generated: 2026-12-25 23:44 UTC
+Generated: 2026-12-26 04:55 UTC
 Lookback window: last 7 days
 
 This dummy agent is for GitHub readiness testing only. It does not modify the daily report, publish files, or send email.
@@ -79,8 +79,8 @@ This dummy agent is for GitHub readiness testing only. It does not modify the da
 - First Oil: U.S. oil output growth brings 2026 to a close on a higher note
 - Policy issues dominate outlook for energy activity on the UKCS
 - Well control has left drilling: Why workover, intervention and P&A now demand drilling-level preparedness
-- Sinopec Geophysical orders 80,000 Sercel land nodes for China exploration
 - Gabon awards Mounda gas block to OilServ subsidiary to feed six power plants
+- Sinopec Geophysical orders 80,000 Sercel land nodes for China exploration
 - Global land rig market to tighten as Middle East, Latin America drive demand, Westwood says
 - Barnett-Woodford emerges as major Midland basin oil target with 6,400 locations
 - Comstock, SOCAR advance $1.65-billion Haynesville partnership with framework agreement
@@ -92,8 +92,9 @@ This dummy agent is for GitHub readiness testing only. It does not modify the da
 - U.S. shale producers move to boost output as oil surges past $100
 - Continental Resources to boost U.S. oil output as crude tops $100
 - Elevating support technology to enhance energy production
-- JAPEX to buy Norwegian offshore stakes from Harbour Energy for $25 million
-- Amplitude Energy spuds Nestor-1 gas exploration well offshore Australia
+- EnerMech wins five-year Ithaca Energy North Sea crane contract
+- Golar refinances FLNG Hilli for $960 million, extends maturity to 2038
+- Azule Energy’s Greater PAJ project advances as Fugro finishes geophysical survey
 - Woodside ships first LNG cargo from Scarborough Energy Project
 - Eureka wins COOEC subcontract for QatarEnergy's Bul Hanine offshore oilfield redevelopment
 - Mubadala Energy takes FID on Tangkulo deepwater gas development offshore Indonesia
@@ -104,8 +105,7 @@ This dummy agent is for GitHub readiness testing only. It does not modify the da
 - Veolia launches ToroJet™ to advance produced water treatment for oil and gas
 - Water management: Water and oil do mix
 - MYCELX wins contract with Middle East producer to treat water during enhanced oil recovery
-- INPEX sanctions next offshore phase of Ichthys LNG
-- Ibom LNG hires Afreximbank to help raise $1.5 billion for Nigeria LNG project
+- Baker Hughes wins liquefaction compression order for LNG Canada Phase 2
 
 ### Oil & Gas Journal
 
