@@ -1,6 +1,6 @@
 # Market Watch Source Probe
 
-Generated: 2026-12-27 04:42 UTC
+Generated: 2026-12-27 16:49 UTC
 Lookback window: last 7 days
 
 This dummy agent is for GitHub readiness testing only. It does not modify the daily report, publish files, or send email.
@@ -15,7 +15,7 @@ This dummy agent is for GitHub readiness testing only. It does not modify the da
 | World Oil | active | 200 | 30 | OK. |
 | Oil & Gas Journal | active | 200 | 30 | OK. |
 | OilPrice.com | active | 200 | 10 | OK. |
-| Rigzone | active | 200 | 2 | OK. |
+| Rigzone | active | 200 | 1 | OK. |
 | Offshore Magazine | active | 200 | 11 | OK. |
 
 ## Titles By Source
@@ -92,17 +92,17 @@ This dummy agent is for GitHub readiness testing only. It does not modify the da
 - U.S. shale producers move to boost output as oil surges past $100
 - Continental Resources to boost U.S. oil output as crude tops $100
 - Elevating support technology to enhance energy production
-- Shell begins water injection at Vito to boost deepwater oil recovery
+- Sierra Leone courts frontier exploration with Shell, Eni and Marginal Energy deals
+- Amplitude Energy spuds Nestor-1 gas exploration well offshore Australia
 - Woodside ships first LNG cargo from Scarborough Energy Project
 - Eureka wins COOEC subcontract for QatarEnergy's Bul Hanine offshore oilfield redevelopment
 - Mubadala Energy takes FID on Tangkulo deepwater gas development offshore Indonesia
+- Shell begins water injection at Vito to boost deepwater oil recovery
 - SLB OneSubsea to supply 55 km of umbilicals for ExxonMobil's Longtail development
-- Sierra Leone courts frontier exploration with Shell, Eni and Marginal Energy deals
 - Wood wins $68-million late-life services contract at Spirit Energy's Morecambe Hub
 - Veolia launches ToroJet™ to advance produced water treatment for oil and gas
 - Water management: Water and oil do mix
 - MYCELX wins contract with Middle East producer to treat water during enhanced oil recovery
-- Golar refinances FLNG Hilli for $960 million, extends maturity to 2038
 - DNV, Wison Engineering sign cooperation agreement on energy project assurance
 - Aberdeen port chief: North Sea oil and gas activity falling faster, port diversifying
 - Endurance Energy drills subsea geothermal well, demonstrates net-positive power
@@ -171,12 +171,11 @@ This dummy agent is for GitHub readiness testing only. It does not modify the da
 - Status: active
 - URL: https://www.rigzone.com/
 - HTTP status: 200
-- Relevant news count: 2
+- Relevant news count: 1
 - Scraping note: OK.
 - Source note: Source for drilling, output, and industry news.
 
 - Woodside Ships First LNG From $12.5B Project
-- IRH to Invest $1.25B in Essar Energy Business
 
 ### Offshore Magazine
 
