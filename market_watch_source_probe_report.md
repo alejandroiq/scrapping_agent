@@ -1,6 +1,6 @@
 # Market Watch Source Probe
 
-Generated: 2026-12-26 23:25 UTC
+Generated: 2026-12-27 04:42 UTC
 Lookback window: last 7 days
 
 This dummy agent is for GitHub readiness testing only. It does not modify the daily report, publish files, or send email.
@@ -12,7 +12,7 @@ This dummy agent is for GitHub readiness testing only. It does not modify the da
 | EIA Today in Energy | active | 403 | 0 | Access blocked or forbidden. Possible solutions: use an official RSS/API if available, replace with a public source, or keep this source as optional. |
 | IEA | excluded from daily report | 403 | 0 | Excluded from live daily report. Reason: Reachable source, but excluded from the live daily report because it often adds broader policy/transition coverage rather than short-cycle crude/products market signal. |
 | Energy Intelligence | active | 200 | 18 | OK. |
-| World Oil | active | 200 | 19 | OK. |
+| World Oil | active | 200 | 30 | OK. |
 | Oil & Gas Journal | active | 200 | 30 | OK. |
 | OilPrice.com | active | 200 | 10 | OK. |
 | Rigzone | active | 200 | 2 | OK. |
@@ -73,28 +73,39 @@ This dummy agent is for GitHub readiness testing only. It does not modify the da
 - Status: active
 - URL: https://worldoil.com/
 - HTTP status: 200
-- Relevant news count: 19
+- Relevant news count: 30
 - Scraping note: OK.
 
 - First Oil: U.S. oil output growth brings 2026 to a close on a higher note
 - Policy issues dominate outlook for energy activity on the UKCS
 - Well control has left drilling: Why workover, intervention and P&A now demand drilling-level preparedness
 - Gabon awards Mounda gas block to OilServ subsidiary to feed six power plants
+- Sinopec Geophysical orders 80,000 Sercel land nodes for China exploration
+- Global land rig market to tighten as Middle East, Latin America drive demand, Westwood says
+- Barnett-Woodford emerges as major Midland basin oil target with 6,400 locations
+- Comstock, SOCAR advance $1.65-billion Haynesville partnership with framework agreement
+- INEOS’ U.S. shale ethane supply chain reaches 10-year milestone
+- SM Energy to sell South Texas assets to Caturus Energy for $950 million
+- Interoil exits Argentina conventional assets as operators continue retreat from mature basins
+- ADNOC Drilling secures five-year, $800 million contract for oilfield services
+- BP Prudhoe Bay Royalty Trust offers overriding royalty in prolific Alaska oil field
+- U.S. shale producers move to boost output as oil surges past $100
+- Continental Resources to boost U.S. oil output as crude tops $100
+- Elevating support technology to enhance energy production
 - Shell begins water injection at Vito to boost deepwater oil recovery
-- Amplitude Energy spuds Nestor-1 gas exploration well offshore Australia
 - Woodside ships first LNG cargo from Scarborough Energy Project
 - Eureka wins COOEC subcontract for QatarEnergy's Bul Hanine offshore oilfield redevelopment
 - Mubadala Energy takes FID on Tangkulo deepwater gas development offshore Indonesia
 - SLB OneSubsea to supply 55 km of umbilicals for ExxonMobil's Longtail development
 - Sierra Leone courts frontier exploration with Shell, Eni and Marginal Energy deals
 - Wood wins $68-million late-life services contract at Spirit Energy's Morecambe Hub
-- ExxonMobil, TotalEnergies take FID on $14-billion Papua LNG project
+- Veolia launches ToroJet™ to advance produced water treatment for oil and gas
+- Water management: Water and oil do mix
+- MYCELX wins contract with Middle East producer to treat water during enhanced oil recovery
 - Golar refinances FLNG Hilli for $960 million, extends maturity to 2038
 - DNV, Wison Engineering sign cooperation agreement on energy project assurance
-- TotalEnergies to take 25% of three new Rio Grande LNG trains with NextDecade
-- NMC Energy taps eserv digital twin technology for North Sea decommissioning
-- FlytBase launches Octane platform to scale oil and gas drone programs
-- Texas RRC warns of AI-fueled cyber threats to oil and gas infrastructure
+- Aberdeen port chief: North Sea oil and gas activity falling faster, port diversifying
+- Endurance Energy drills subsea geothermal well, demonstrates net-positive power
 
 ### Oil & Gas Journal
 
@@ -144,9 +155,9 @@ This dummy agent is for GitHub readiness testing only. It does not modify the da
 - Scraping note: OK.
 - Source note: RSS source for daily crude and geopolitics coverage.
 
+- Inside The U.S. Oil Play Unlocking Iraq’s 12 Million Bpd Megafield Reset
 - 7 Commodities That Could Choke the Clean Energy Boom
 - Can Nigeria Become an Oil Powerhouse and a Clean Energy Leader?
-- Syria’s Energy Comeback Threatens Russia’s Middle Eastern Ambitions
 - Oil Gives Back War Premium After Tanker Attacks Spark Rally
 - Gas Demand After 2027 Depends on Whether Will AI Pay for Itself
 - $320 Billion LNG Investment Boom Revives Oversupply Fears
