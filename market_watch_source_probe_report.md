@@ -1,6 +1,6 @@
 # Market Watch Source Probe
 
-Generated: 2026-12-27 23:31 UTC
+Generated: 2026-12-28 05:07 UTC
 Lookback window: last 7 days
 
 This dummy agent is for GitHub readiness testing only. It does not modify the daily report, publish files, or send email.
@@ -15,7 +15,7 @@ This dummy agent is for GitHub readiness testing only. It does not modify the da
 | World Oil | active | 200 | 19 | OK. |
 | Oil & Gas Journal | active | 200 | 30 | OK. |
 | OilPrice.com | active | 200 | 10 | OK. |
-| Rigzone | active | n/a | 0 | Request timed out. Possible solutions: keep a short timeout, retry once, or use cached headlines when this source is slow. |
+| Rigzone | active | 200 | 1 | OK. |
 | Offshore Magazine | active | 200 | 11 | OK. |
 
 ## Titles By Source
@@ -80,20 +80,20 @@ This dummy agent is for GitHub readiness testing only. It does not modify the da
 - Policy issues dominate outlook for energy activity on the UKCS
 - Well control has left drilling: Why workover, intervention and P&A now demand drilling-level preparedness
 - Gabon awards Mounda gas block to OilServ subsidiary to feed six power plants
-- Shell begins water injection at Vito to boost deepwater oil recovery
-- Wood wins $68-million late-life services contract at Spirit Energy's Morecambe Hub
+- Sierra Leone courts frontier exploration with Shell, Eni and Marginal Energy deals
 - Woodside ships first LNG cargo from Scarborough Energy Project
 - Eureka wins COOEC subcontract for QatarEnergy's Bul Hanine offshore oilfield redevelopment
 - Mubadala Energy takes FID on Tangkulo deepwater gas development offshore Indonesia
+- Shell begins water injection at Vito to boost deepwater oil recovery
 - SLB OneSubsea to supply 55 km of umbilicals for ExxonMobil's Longtail development
-- Sierra Leone courts frontier exploration with Shell, Eni and Marginal Energy deals
+- Wood wins $68-million late-life services contract at Spirit Energy's Morecambe Hub
 - INPEX sanctions next offshore phase of Ichthys LNG
 - DNV, Wison Engineering sign cooperation agreement on energy project assurance
 - TotalEnergies to take 25% of three new Rio Grande LNG trains with NextDecade
 - ExxonMobil, TotalEnergies take FID on $14-billion Papua LNG project
 - Golar refinances FLNG Hilli for $960 million, extends maturity to 2038
-- NMC Energy taps eserv digital twin technology for North Sea decommissioning
 - FlytBase launches Octane platform to scale oil and gas drone programs
+- NMC Energy taps eserv digital twin technology for North Sea decommissioning
 - Texas RRC warns of AI-fueled cyber threats to oil and gas infrastructure
 
 ### Oil & Gas Journal
@@ -159,12 +159,12 @@ This dummy agent is for GitHub readiness testing only. It does not modify the da
 
 - Status: active
 - URL: https://www.rigzone.com/
-- HTTP status: n/a
-- Relevant news count: 0
-- Scraping note: Request timed out. Possible solutions: keep a short timeout, retry once, or use cached headlines when this source is slow.
+- HTTP status: 200
+- Relevant news count: 1
+- Scraping note: OK.
 - Source note: Source for drilling, output, and industry news.
 
-- No relevant titles detected.
+- Woodside Ships First LNG From $12.5B Project
 
 ### Offshore Magazine
 
