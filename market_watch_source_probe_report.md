@@ -1,6 +1,6 @@
 # Market Watch Source Probe
 
-Generated: 2026-12-29 06:14 UTC
+Generated: 2026-12-29 17:45 UTC
 Lookback window: last 7 days
 
 This dummy agent is for GitHub readiness testing only. It does not modify the daily report, publish files, or send email.
@@ -11,10 +11,10 @@ This dummy agent is for GitHub readiness testing only. It does not modify the da
 |---|---:|---:|---:|---|
 | EIA Today in Energy | active | 403 | 0 | Access blocked or forbidden. Possible solutions: use an official RSS/API if available, replace with a public source, or keep this source as optional. |
 | IEA | excluded from daily report | 403 | 0 | Excluded from live daily report. Reason: Reachable source, but excluded from the live daily report because it often adds broader policy/transition coverage rather than short-cycle crude/products market signal. |
-| Energy Intelligence | active | 200 | 20 | OK. |
-| World Oil | active | 200 | 20 | OK. |
+| Energy Intelligence | active | 200 | 22 | OK. |
+| World Oil | active | 200 | 30 | OK. |
 | Oil & Gas Journal | active | 200 | 30 | OK. |
-| OilPrice.com | active | 200 | 11 | OK. |
+| OilPrice.com | active | 200 | 10 | OK. |
 | Rigzone | active | 200 | 3 | OK. |
 | Offshore Magazine | active | 200 | 12 | OK. |
 
@@ -46,21 +46,21 @@ This dummy agent is for GitHub readiness testing only. It does not modify the da
 - Status: active
 - URL: https://www.energyintel.com/
 - HTTP status: 200
-- Relevant news count: 20
+- Relevant news count: 22
 - Scraping note: OK.
 
-- US Strikes Cuba, Linking Action to Gulf Coast Energy Security
+- US Links Cuba Strike to Gulf Coast Energy Security
 - Russia Sees LNG Exports, Domestic Fuel Supply Overcoming Challenges
 - Vietnam's PV Gas Breaks Ground on New LNG Terminal
-- Exports Resume at Mexico's First LNG Terminal
-- Iraq Eyes Oil Revenue Funding for Projects With Turkey
+- Oman LNG Advances Power Grid Link to Free Up Gas for Export
+- Syria Restarts Russian Oil Imports
 - India Doubles Down on Fossil Fuels in Energy Security Drive
 - Amazon's Nuclear Bet on X-energy Faces Financing, Ownership Tests
+- Iraq Eyes Oil Revenue Funding for Projects With Turkey
 - UAE Positions for More Oil, Gas Growth in 2027
 - Trading Heavyweights Help Keep Oil Flowing Through Hormuz
 - Oil Markets Enter 2027 Amply Supplied But Highly Uncertain
 - Iraq's Key Basrah Oil Exports Halt As Iran Steps Up Tanker Attacks
-- Mideast Crisis: Oil Flows Improve But Remain Below Prewar Levels
 - Greece’s Aktor LNG Sees Opportunity in Russian Gas Phaseout
 - Greek LNG Player Eyes Growth After EU Bans Russian Gas
 - Petronas CEO: 'Just in time' Cannot be Asia's Energy Policy
@@ -68,14 +68,16 @@ This dummy agent is for GitHub readiness testing only. It does not modify the da
 - The Supply Risk Behind the Energy and Compute Build-Out
 - Europe Fears Cold Winter Amid Russian LNG Ban, Low Gas Storage
 - Traders Rebuild Some Risk Premium in Oil Prices
+- Mideast Crisis: Oil Flows Improve But Remain Below Prewar Levels
 - Energy Targeting Widens in Houthi-Saudi Conflict
+- Exports Resume at Mexico's First LNG Terminal
 
 ### World Oil
 
 - Status: active
 - URL: https://worldoil.com/
 - HTTP status: 200
-- Relevant news count: 20
+- Relevant news count: 30
 - Scraping note: OK.
 
 - U.S. attacks on Havana’s military facilities bring into focus Cuba’s oil situation
@@ -84,20 +86,30 @@ This dummy agent is for GitHub readiness testing only. It does not modify the da
 - Policy issues dominate outlook for energy activity on the UKCS
 - Well control has left drilling: Why workover, intervention and P&A now demand drilling-level preparedness
 - Gabon awards Mounda gas block to OilServ subsidiary to feed six power plants
-- INPEX sanctions next offshore phase of Ichthys LNG
-- Shell begins water injection at Vito to boost deepwater oil recovery
+- Sinopec Geophysical orders 80,000 Sercel land nodes for China exploration
+- Global land rig market to tighten as Middle East, Latin America drive demand, Westwood says
+- Barnett-Woodford emerges as major Midland basin oil target with 6,400 locations
+- Comstock, SOCAR advance $1.65-billion Haynesville partnership with framework agreement
+- INEOS’ U.S. shale ethane supply chain reaches 10-year milestone
+- SM Energy to sell South Texas assets to Caturus Energy for $950 million
+- Interoil exits Argentina conventional assets as operators continue retreat from mature basins
+- ADNOC Drilling secures five-year, $800 million contract for oilfield services
+- BP Prudhoe Bay Royalty Trust offers overriding royalty in prolific Alaska oil field
+- U.S. shale producers move to boost output as oil surges past $100
+- Continental Resources to boost U.S. oil output as crude tops $100
+- Elevating support technology to enhance energy production
+- Sierra Leone courts frontier exploration with Shell, Eni and Marginal Energy deals
+- Amplitude Energy spuds Nestor-1 gas exploration well offshore Australia
 - Mubadala Energy takes FID on Tangkulo deepwater gas development offshore Indonesia
+- Shell begins water injection at Vito to boost deepwater oil recovery
 - Paratus Energy's Seagems receives conditional Brazil subsea award for Jade
 - SLB OneSubsea to supply 55 km of umbilicals for ExxonMobil's Longtail development
-- Sierra Leone courts frontier exploration with Shell, Eni and Marginal Energy deals
 - Wood wins $68-million late-life services contract at Spirit Energy's Morecambe Hub
-- DNV, Wison Engineering sign cooperation agreement on energy project assurance
-- TotalEnergies to take 25% of three new Rio Grande LNG trains with NextDecade
-- ExxonMobil, TotalEnergies take FID on $14-billion Papua LNG project
-- Golar refinances FLNG Hilli for $960 million, extends maturity to 2038
-- FlytBase launches Octane platform to scale oil and gas drone programs
-- NMC Energy taps eserv digital twin technology for North Sea decommissioning
-- Texas RRC warns of AI-fueled cyber threats to oil and gas infrastructure
+- Veolia launches ToroJet™ to advance produced water treatment for oil and gas
+- Water management: Water and oil do mix
+- MYCELX wins contract with Middle East producer to treat water during enhanced oil recovery
+- Baker Hughes wins liquefaction compression order for LNG Canada Phase 2
+- Ibom LNG hires Afreximbank to help raise $1.5 billion for Nigeria LNG project
 
 ### Oil & Gas Journal
 
@@ -143,21 +155,20 @@ This dummy agent is for GitHub readiness testing only. It does not modify the da
 - Status: active
 - URL: https://oilprice.com/rss/main
 - HTTP status: 200
-- Relevant news count: 11
+- Relevant news count: 10
 - Scraping note: OK.
 - Source note: RSS source for daily crude and geopolitics coverage.
 
-- Why Iraq Won't Leave OPEC in 2027
-- Europe’s Russian LNG Ban Arrives With Gas Storage at Five-Year Low
-- Patagonia Wants a Share of Argentina’s $51 Billion LNG Boom
-- U.S. Goods Trade Deficit Hits Record as Gulf Coast Crude Exports Slump
-- India Adds Record Renewable Energy Capacity in 2026
-- Trump’s LNG Play to Pull Iraq Out of Iran’s Orbit
-- War and Sanctions Are Driving Iran Into the Arms of the Taliban
-- Rare Earth Stocks Climb as Trump Lets China Chip Bill Pass
-- U.S. Oil Reserve Sinks to 255.7 Million Barrels, Lowest Since 1982
-- The 10 Biggest Energy Stories of 2026
-- Asia Bargains for Better Term Oil Supply Deals for 2027
+- Brent Near $90, Russian Oil Below $50 as Discounts Hit Records
+- Dangote Refinery Increasingly Relies on Domestic Nigerian Crude
+- Hormuz Tensions Keep Brent Above $90 Into Year-End
+- UAE’s Economy to Surge 9.4% in 2027 as Oil Output Jumps
+- Iraq Trucks Crude to Syria as Hormuz Attacks Mount
+- Tanker Giants Rake In $27 Billion as Hormuz Crisis Sends Rates Soaring
+- Experts Question Trump’s Claim That Cuba Threatened U.S. Oil Refineries
+- Argentina Set to Resume Oil Imports Despite Record Production
+- Another Qatari LNG Carrier Hit in the Strait of Hormuz
+- Oil Prices Rise as Fresh Tanker Attacks Rock the Strait of Hormuz
 
 ### Rigzone
 
@@ -168,9 +179,9 @@ This dummy agent is for GitHub readiness testing only. It does not modify the da
 - Scraping note: OK.
 - Source note: Source for drilling, output, and industry news.
 
-- Analysts Explain USA Natural Gas Price Drop
-- Oil Prices Shrug Off Cuba Strikes
-- US DOE Proposes Rule Restricting Power Grid Equipment Imports
+- There's No Longer a Single Most Likely Future for Energy
+- JPM Launches USA Natural Gas Coverage
+- New Fortress Restarts Mexican LNG Facility after Malfunction
 
 ### Offshore Magazine
 
