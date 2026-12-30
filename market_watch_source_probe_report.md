@@ -1,6 +1,6 @@
 # Market Watch Source Probe
 
-Generated: 2026-12-30 01:13 UTC
+Generated: 2026-12-30 17:29 UTC
 Lookback window: last 7 days
 
 This dummy agent is for GitHub readiness testing only. It does not modify the daily report, publish files, or send email.
@@ -11,11 +11,11 @@ This dummy agent is for GitHub readiness testing only. It does not modify the da
 |---|---:|---:|---:|---|
 | EIA Today in Energy | active | 403 | 0 | Access blocked or forbidden. Possible solutions: use an official RSS/API if available, replace with a public source, or keep this source as optional. |
 | IEA | excluded from daily report | 403 | 0 | Excluded from live daily report. Reason: Reachable source, but excluded from the live daily report because it often adds broader policy/transition coverage rather than short-cycle crude/products market signal. |
-| Energy Intelligence | active | 200 | 17 | OK. |
-| World Oil | active | 200 | 30 | OK. |
+| Energy Intelligence | active | 200 | 16 | OK. |
+| World Oil | active | 200 | 21 | OK. |
 | Oil & Gas Journal | active | 200 | 30 | OK. |
-| OilPrice.com | active | 200 | 8 | OK. |
-| Rigzone | active | 200 | 3 | OK. |
+| OilPrice.com | active | 200 | 9 | OK. |
+| Rigzone | active | 200 | 2 | OK. |
 | Offshore Magazine | active | 200 | 11 | OK. |
 
 ## Titles By Source
@@ -46,13 +46,12 @@ This dummy agent is for GitHub readiness testing only. It does not modify the da
 - Status: active
 - URL: https://www.energyintel.com/
 - HTTP status: 200
-- Relevant news count: 17
+- Relevant news count: 16
 - Scraping note: OK.
 
-- Oman LNG Advances Power Grid Link to Free Up Gas for Export
-- Syria Restarts Russian Oil Imports
-- Turkey Reexports LNG to Spain Ahead of EU's Russian LNG Ban
-- Canadian E&P New Stratus Nabs Venezuela Oil Stakes
+- Houthis Threaten Saudi Red Sea Ports as Tanker Hit
+- Russian Oil and Gas Revenues to Drop 7% in 2026
+- Japan, South Korea Crude Imports Diverge in November
 - Oil Markets Enter 2027 Amply Supplied But Highly Uncertain
 - Iraq Eyes Oil Revenue Funding for Projects With Turkey
 - UAE Positions for More Oil, Gas Growth in 2027
@@ -61,10 +60,10 @@ This dummy agent is for GitHub readiness testing only. It does not modify the da
 - Greece’s Aktor LNG Sees Opportunity in Russian Gas Phaseout
 - Greek LNG Player Eyes Growth After EU Bans Russian Gas
 - Petronas CEO: 'Just in time' Cannot be Asia's Energy Policy
+- Protecting International Energy Investments
 - The Supply Risk Behind the Energy and Compute Build-Out
 - Europe Fears Cold Winter Amid Russian LNG Ban, Low Gas Storage
 - Traders Rebuild Some Risk Premium in Oil Prices
-- Mideast Crisis: Oil Flows Improve But Remain Below Prewar Levels
 - Exports Resume at Mexico's First LNG Terminal
 
 ### World Oil
@@ -72,7 +71,7 @@ This dummy agent is for GitHub readiness testing only. It does not modify the da
 - Status: active
 - URL: https://worldoil.com/
 - HTTP status: 200
-- Relevant news count: 30
+- Relevant news count: 21
 - Scraping note: OK.
 
 - U.S. attacks on Havana’s military facilities bring into focus Cuba’s oil situation
@@ -81,30 +80,21 @@ This dummy agent is for GitHub readiness testing only. It does not modify the da
 - Policy issues dominate outlook for energy activity on the UKCS
 - Well control has left drilling: Why workover, intervention and P&A now demand drilling-level preparedness
 - Gabon awards Mounda gas block to OilServ subsidiary to feed six power plants
-- Sinopec Geophysical orders 80,000 Sercel land nodes for China exploration
-- Global land rig market to tighten as Middle East, Latin America drive demand, Westwood says
-- Barnett-Woodford emerges as major Midland basin oil target with 6,400 locations
-- Comstock, SOCAR advance $1.65-billion Haynesville partnership with framework agreement
-- INEOS’ U.S. shale ethane supply chain reaches 10-year milestone
-- SM Energy to sell South Texas assets to Caturus Energy for $950 million
-- Interoil exits Argentina conventional assets as operators continue retreat from mature basins
-- ADNOC Drilling secures five-year, $800 million contract for oilfield services
-- BP Prudhoe Bay Royalty Trust offers overriding royalty in prolific Alaska oil field
-- U.S. shale producers move to boost output as oil surges past $100
-- Continental Resources to boost U.S. oil output as crude tops $100
-- Elevating support technology to enhance energy production
-- Finder taps AGR for well engineering on Timor-Leste's KTJ oil development
-- Eureka wins COOEC subcontract for QatarEnergy's Bul Hanine offshore oilfield redevelopment
+- bp to sell North Sea business to Serica Energy for up to $3.6 billion
 - Sierra Leone courts frontier exploration with Shell, Eni and Marginal Energy deals
-- NMC Energy taps eserv digital twin technology for North Sea decommissioning
+- Amplitude Energy spuds Nestor-1 gas exploration well offshore Australia
+- Wood wins $68-million late-life services contract at Spirit Energy's Morecambe Hub
 - Mubadala Energy takes FID on Tangkulo deepwater gas development offshore Indonesia
 - Shell begins water injection at Vito to boost deepwater oil recovery
 - Paratus Energy's Seagems receives conditional Brazil subsea award for Jade
 - SLB OneSubsea to supply 55 km of umbilicals for ExxonMobil's Longtail development
-- Wood wins $68-million late-life services contract at Spirit Energy's Morecambe Hub
-- Veolia launches ToroJet™ to advance produced water treatment for oil and gas
-- Water management: Water and oil do mix
-- MYCELX wins contract with Middle East producer to treat water during enhanced oil recovery
+- TotalEnergies to take 25% of three new Rio Grande LNG trains with NextDecade
+- DNV, Wison Engineering sign cooperation agreement on energy project assurance
+- ExxonMobil, TotalEnergies take FID on $14-billion Papua LNG project
+- Golar refinances FLNG Hilli for $960 million, extends maturity to 2038
+- NMC Energy taps eserv digital twin technology for North Sea decommissioning
+- Texas RRC warns of AI-fueled cyber threats to oil and gas infrastructure
+- FlytBase launches Octane platform to scale oil and gas drone programs
 
 ### Oil & Gas Journal
 
@@ -150,31 +140,31 @@ This dummy agent is for GitHub readiness testing only. It does not modify the da
 - Status: active
 - URL: https://oilprice.com/rss/main
 - HTTP status: 200
-- Relevant news count: 8
+- Relevant news count: 9
 - Scraping note: OK.
 - Source note: RSS source for daily crude and geopolitics coverage.
 
+- US Petroleum Inventories See Major Growth As Year Ends
+- Nigeria Boosts Oil Production as It Targets 2 Million Bpd Next Year
+- Houthis Claim Attacks on Saudi Energy Facilities as Tanker Is Hit
+- Iran Says Two More Oil Tankers Explode Near the Strait of Hormuz
+- LNG Tankers Change Course After Trump’s Strikes on Cuba
+- India’s Oil Refiners Could Derail the Rupee’s Recovery
+- Oil Prices Slip as Massive U.S. Crude Build Overshadows Houthi Attacks
 - Why India Just Joined Trump’s Secretive 100-Year Venezuela Oil Power Play
 - Analysts Question Cuba's Threat to U.S. Oil and LNG Exports
-- Wars Cost Energy Importers $680 Billion in Extra Fuel Costs
-- Colombia Turns to More Imported LNG as Domestic Production Falls
-- Brent Near $90, Russian Oil Below $50 as Discounts Hit Records
-- Dangote Refinery Increasingly Relies on Domestic Nigerian Crude
-- Hormuz Tensions Keep Brent Above $90 Into Year-End
-- UAE’s Economy to Surge 9.4% in 2027 as Oil Output Jumps
 
 ### Rigzone
 
 - Status: active
 - URL: https://www.rigzone.com/
 - HTTP status: 200
-- Relevant news count: 3
+- Relevant news count: 2
 - Scraping note: OK.
 - Source note: Source for drilling, output, and industry news.
 
-- There's No Longer a Single Most Likely Future for Energy
-- JPM Launches USA Natural Gas Coverage
-- New Fortress Restarts Mexican LNG Facility after Malfunction
+- WoodMac Compares Domestic, Imported Oil Effects on UK
+- NGL Energy Partners Sells Crude Logistics Business
 
 ### Offshore Magazine
 
@@ -188,9 +178,9 @@ This dummy agent is for GitHub readiness testing only. It does not modify the da
 - Offshore Asia activity advances with Vietnam oil discovery, Oman production and Indonesia asset sale
 - Offshore readers see AI and oil and gas investment driving 2027 activity
 - UTM FLNG, NNPC take FID on $2.5-billion FLNG project
-- Mubadala sanctions first deepwater gas project offshore Indonesia
 - Brazil’s pre-salt boom makes it the world’s largest offshore oil producer
 - Video: Offshore's Top 5 oil and gas discoveries of 2026
+- Mubadala sanctions first deepwater gas project offshore Indonesia
 - Map showing the Papua LNG development
 - ExxonMobil-led venture sanctions $13.5B Papua LNG project
 - Prima Energy starts up Malampaya Phase 4 gas development offshore the Philippines
