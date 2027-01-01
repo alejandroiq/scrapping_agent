@@ -1,6 +1,6 @@
 # Market Watch Source Probe
 
-Generated: 2027-01-01 01:14 UTC
+Generated: 2027-01-01 17:57 UTC
 Lookback window: last 7 days
 
 This dummy agent is for GitHub readiness testing only. It does not modify the daily report, publish files, or send email.
@@ -12,10 +12,10 @@ This dummy agent is for GitHub readiness testing only. It does not modify the da
 | EIA Today in Energy | active | 403 | 0 | Access blocked or forbidden. Possible solutions: use an official RSS/API if available, replace with a public source, or keep this source as optional. |
 | IEA | excluded from daily report | 403 | 0 | Excluded from live daily report. Reason: Reachable source, but excluded from the live daily report because it often adds broader policy/transition coverage rather than short-cycle crude/products market signal. |
 | Energy Intelligence | active | 200 | 18 | OK. |
-| World Oil | active | 200 | 22 | OK. |
+| World Oil | active | 200 | 30 | OK. |
 | Oil & Gas Journal | active | 200 | 30 | OK. |
 | OilPrice.com | active | 200 | 10 | OK. |
-| Rigzone | active | 200 | 2 | OK. |
+| Rigzone | active | 200 | 3 | OK. |
 | Offshore Magazine | active | 200 | 10 | OK. |
 
 ## Titles By Source
@@ -73,7 +73,7 @@ This dummy agent is for GitHub readiness testing only. It does not modify the da
 - Status: active
 - URL: https://worldoil.com/
 - HTTP status: 200
-- Relevant news count: 22
+- Relevant news count: 30
 - Scraping note: OK.
 
 - U.S. attacks on Havana’s military facilities bring into focus Cuba’s oil situation
@@ -82,22 +82,30 @@ This dummy agent is for GitHub readiness testing only. It does not modify the da
 - Policy issues dominate outlook for energy activity on the UKCS
 - Well control has left drilling: Why workover, intervention and P&A now demand drilling-level preparedness
 - Gabon awards Mounda gas block to OilServ subsidiary to feed six power plants
-- Mubadala Energy takes FID on Tangkulo deepwater gas development offshore Indonesia
-- Amplitude Energy spuds Nestor-1 gas exploration well offshore Australia
+- Sinopec Geophysical orders 80,000 Sercel land nodes for China exploration
+- Global land rig market to tighten as Middle East, Latin America drive demand, Westwood says
+- Barnett-Woodford emerges as major Midland basin oil target with 6,400 locations
+- Comstock, SOCAR advance $1.65-billion Haynesville partnership with framework agreement
+- INEOS’ U.S. shale ethane supply chain reaches 10-year milestone
+- SM Energy to sell South Texas assets to Caturus Energy for $950 million
+- Interoil exits Argentina conventional assets as operators continue retreat from mature basins
+- ADNOC Drilling secures five-year, $800 million contract for oilfield services
+- BP Prudhoe Bay Royalty Trust offers overriding royalty in prolific Alaska oil field
+- U.S. shale producers move to boost output as oil surges past $100
+- Continental Resources to boost U.S. oil output as crude tops $100
+- Elevating support technology to enhance energy production
 - Shell begins water injection at Vito to boost deepwater oil recovery
+- Amplitude Energy spuds Nestor-1 gas exploration well offshore Australia
+- NMC Energy taps eserv digital twin technology for North Sea decommissioning
+- Mubadala Energy takes FID on Tangkulo deepwater gas development offshore Indonesia
 - Paratus Energy's Seagems receives conditional Brazil subsea award for Jade
 - SLB OneSubsea to supply 55 km of umbilicals for ExxonMobil's Longtail development
 - Sierra Leone courts frontier exploration with Shell, Eni and Marginal Energy deals
 - Wood wins $68-million late-life services contract at Spirit Energy's Morecambe Hub
-- Argentina LNG reaches FID as partners commit to 12-MMtpa Vaca Muerta export project
-- Woodside ships first LNG cargo from Scarborough Energy Project
-- DNV, Wison Engineering sign cooperation agreement on energy project assurance
-- TotalEnergies to take 25% of three new Rio Grande LNG trains with NextDecade
-- ExxonMobil, TotalEnergies take FID on $14-billion Papua LNG project
-- Golar refinances FLNG Hilli for $960 million, extends maturity to 2038
-- NMC Energy taps eserv digital twin technology for North Sea decommissioning
-- Texas RRC warns of AI-fueled cyber threats to oil and gas infrastructure
-- FlytBase launches Octane platform to scale oil and gas drone programs
+- Veolia launches ToroJet™ to advance produced water treatment for oil and gas
+- Water management: Water and oil do mix
+- MYCELX wins contract with Middle East producer to treat water during enhanced oil recovery
+- Ibom LNG hires Afreximbank to help raise $1.5 billion for Nigeria LNG project
 
 ### Oil & Gas Journal
 
@@ -163,12 +171,13 @@ This dummy agent is for GitHub readiness testing only. It does not modify the da
 - Status: active
 - URL: https://www.rigzone.com/
 - HTTP status: 200
-- Relevant news count: 2
+- Relevant news count: 3
 - Scraping note: OK.
 - Source note: Source for drilling, output, and industry news.
 
-- Analysts Explain Oil Price Rebound
-- New Stratus Energy to Acquire Majority Stake in 2 Venezuelan Licenses
+- China LNG Imports Set For 8-Year Low
+- USA Crude Oil Stocks Rise 5MM Barrels Week on Week
+- Mexico Pushes to Revive Cuba Oil Shipments
 
 ### Offshore Magazine
 
