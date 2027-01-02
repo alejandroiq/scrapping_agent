@@ -1,6 +1,6 @@
 # Market Watch Source Probe
 
-Generated: 2027-01-01 17:57 UTC
+Generated: 2027-01-02 01:06 UTC
 Lookback window: last 7 days
 
 This dummy agent is for GitHub readiness testing only. It does not modify the daily report, publish files, or send email.
@@ -11,10 +11,10 @@ This dummy agent is for GitHub readiness testing only. It does not modify the da
 |---|---:|---:|---:|---|
 | EIA Today in Energy | active | 403 | 0 | Access blocked or forbidden. Possible solutions: use an official RSS/API if available, replace with a public source, or keep this source as optional. |
 | IEA | excluded from daily report | 403 | 0 | Excluded from live daily report. Reason: Reachable source, but excluded from the live daily report because it often adds broader policy/transition coverage rather than short-cycle crude/products market signal. |
-| Energy Intelligence | active | 200 | 18 | OK. |
-| World Oil | active | 200 | 30 | OK. |
+| Energy Intelligence | active | 200 | 20 | OK. |
+| World Oil | active | 200 | 22 | OK. |
 | Oil & Gas Journal | active | 200 | 30 | OK. |
-| OilPrice.com | active | 200 | 10 | OK. |
+| OilPrice.com | active | 200 | 9 | OK. |
 | Rigzone | active | 200 | 3 | OK. |
 | Offshore Magazine | active | 200 | 10 | OK. |
 
@@ -46,18 +46,20 @@ This dummy agent is for GitHub readiness testing only. It does not modify the da
 - Status: active
 - URL: https://www.energyintel.com/
 - HTTP status: 200
-- Relevant news count: 18
+- Relevant news count: 20
 - Scraping note: OK.
 
-- Qatar's LNG Recovery Falters as Tanker Attacks Mount
-- Oil Majors' Share Performance Surges in 2026
 - Oil Ends Wild Year on High Note as War Drums Resume
-- EOG Expands LNG Feed Gas Portfolio With Rio Grande Deal
+- Qatar's LNG Recovery Falters as Tanker Attacks Mount
+- LNG Industry Weighs Shipping Risks After US Strike on Cuba
+- Oil Majors' Share Performance Surges in 2026
 - Oil Markets Enter 2027 Amply Supplied But Highly Uncertain
+- Trading Heavyweights Help Keep Oil Flowing Through Hormuz
 - Houthis Threaten Saudi Red Sea Ports as Tanker Hit
 - Iraq Eyes Oil Revenue Funding for Projects With Turkey
 - UAE Positions for More Oil, Gas Growth in 2027
-- Trading Heavyweights Help Keep Oil Flowing Through Hormuz
+- Iraq's Key Basrah Oil Exports Halt As Iran Steps Up Tanker Attacks
+- India Doubles Down on Fossil Fuels in Energy Security Drive
 - Greece’s Aktor LNG Sees Opportunity in Russian Gas Phaseout
 - Greek LNG Player Eyes Growth After EU Bans Russian Gas
 - Petronas CEO: 'Just in time' Cannot be Asia's Energy Policy
@@ -73,7 +75,7 @@ This dummy agent is for GitHub readiness testing only. It does not modify the da
 - Status: active
 - URL: https://worldoil.com/
 - HTTP status: 200
-- Relevant news count: 30
+- Relevant news count: 22
 - Scraping note: OK.
 
 - U.S. attacks on Havana’s military facilities bring into focus Cuba’s oil situation
@@ -82,30 +84,22 @@ This dummy agent is for GitHub readiness testing only. It does not modify the da
 - Policy issues dominate outlook for energy activity on the UKCS
 - Well control has left drilling: Why workover, intervention and P&A now demand drilling-level preparedness
 - Gabon awards Mounda gas block to OilServ subsidiary to feed six power plants
-- Sinopec Geophysical orders 80,000 Sercel land nodes for China exploration
-- Global land rig market to tighten as Middle East, Latin America drive demand, Westwood says
-- Barnett-Woodford emerges as major Midland basin oil target with 6,400 locations
-- Comstock, SOCAR advance $1.65-billion Haynesville partnership with framework agreement
-- INEOS’ U.S. shale ethane supply chain reaches 10-year milestone
-- SM Energy to sell South Texas assets to Caturus Energy for $950 million
-- Interoil exits Argentina conventional assets as operators continue retreat from mature basins
-- ADNOC Drilling secures five-year, $800 million contract for oilfield services
-- BP Prudhoe Bay Royalty Trust offers overriding royalty in prolific Alaska oil field
-- U.S. shale producers move to boost output as oil surges past $100
-- Continental Resources to boost U.S. oil output as crude tops $100
-- Elevating support technology to enhance energy production
-- Shell begins water injection at Vito to boost deepwater oil recovery
 - Amplitude Energy spuds Nestor-1 gas exploration well offshore Australia
-- NMC Energy taps eserv digital twin technology for North Sea decommissioning
 - Mubadala Energy takes FID on Tangkulo deepwater gas development offshore Indonesia
-- Paratus Energy's Seagems receives conditional Brazil subsea award for Jade
 - SLB OneSubsea to supply 55 km of umbilicals for ExxonMobil's Longtail development
 - Sierra Leone courts frontier exploration with Shell, Eni and Marginal Energy deals
 - Wood wins $68-million late-life services contract at Spirit Energy's Morecambe Hub
-- Veolia launches ToroJet™ to advance produced water treatment for oil and gas
-- Water management: Water and oil do mix
-- MYCELX wins contract with Middle East producer to treat water during enhanced oil recovery
-- Ibom LNG hires Afreximbank to help raise $1.5 billion for Nigeria LNG project
+- Shell begins water injection at Vito to boost deepwater oil recovery
+- Paratus Energy's Seagems receives conditional Brazil subsea award for Jade
+- Venture Global signs 20-year LNG supply deal with PetroChina
+- DNV, Wison Engineering sign cooperation agreement on energy project assurance
+- Woodside ships first LNG cargo from Scarborough Energy Project
+- TotalEnergies to take 25% of three new Rio Grande LNG trains with NextDecade
+- ExxonMobil, TotalEnergies take FID on $14-billion Papua LNG project
+- Golar refinances FLNG Hilli for $960 million, extends maturity to 2038
+- FlytBase launches Octane platform to scale oil and gas drone programs
+- NMC Energy taps eserv digital twin technology for North Sea decommissioning
+- Texas RRC warns of AI-fueled cyber threats to oil and gas infrastructure
 
 ### Oil & Gas Journal
 
@@ -151,10 +145,11 @@ This dummy agent is for GitHub readiness testing only. It does not modify the da
 - Status: active
 - URL: https://oilprice.com/rss/main
 - HTTP status: 200
-- Relevant news count: 10
+- Relevant news count: 9
 - Scraping note: OK.
 - Source note: RSS source for daily crude and geopolitics coverage.
 
+- Mexico Bets Billions on Renewables After Years of Oil and Gas Dominance
 - Libya’s Oil Revival Faces a Crisis of Confidence
 - Central Asia Courts Global Investors as Its Energy Crisis Deepens
 - Oil’s War Premium Returns With a Vengeance
@@ -163,8 +158,6 @@ This dummy agent is for GitHub readiness testing only. It does not modify the da
 - China’s Diesel Exports Set for 40% Jump in January
 - Russia's Biggest Arctic LNG Plant Slows Before EU Ban
 - Brazil's Pre-Salt Mero Oilfield Tops 800,000 Barrels a Day
-- US Petroleum Inventories See Major Growth As Year Ends
-- Nigeria Boosts Oil Production as It Targets 2 Million Bpd Next Year
 
 ### Rigzone
 
